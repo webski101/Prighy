@@ -7,7 +7,7 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-21T19:30:28.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "US",
   "category": "environment",
   "summary": "Environment news reported by Good News Network. Read the full story at the source.",
   "passItOn": {
@@ -131,7 +131,7 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-21T14:00:49.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "CZ",
   "category": "community",
   "summary": "Community news reported by Good News Network. Read the full story at the source.",
   "passItOn": {
@@ -468,46 +468,6 @@
   "score": 7.44
  },
  {
-  "slug": "your-positive-weekly-horoscope-free-will-astrology-1fafb",
-  "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-  "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-  "source": "Good News Network",
-  "domain": "goodnewsnetwork.org",
-  "publishedAt": "2026-12-19T20:54:38.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "achievement",
-  "summary": "Achievement news reported by Good News Network. Read the full story at the source.",
-  "passItOn": {
-   "title": "Celebrate someone's win",
-   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodnewsnetwork.org",
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-    "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 6.16
- },
- {
   "slug": "south-pole-telescope-reveals-the-clearest-map-3884c",
   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
@@ -552,90 +512,6 @@
   "score": 7.05
  },
  {
-  "slug": "safe-water-saved-3-8-million-lives-d7efc",
-  "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-  "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-  "source": "Good Good Good",
-  "domain": "goodgoodgood.co",
-  "publishedAt": "2026-12-19T13:00:00.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "achievement",
-  "summary": "Achievement news reported by Good Good Good. Read the full story at the source.",
-  "passItOn": {
-   "title": "Celebrate someone's win",
-   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodgoodgood.co",
-    "source": "Good Good Good",
-    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-    "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 6.02
- },
- {
-  "slug": "honeybee-semen-contains-a-secret-weapon-against-0639e",
-  "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-19T04:11:40.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "animals",
-  "summary": "Animals news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-    "title": "Honeybee semen contains a secret weapon against a deadly parasite"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://news.ucr.edu/articles/2026/12/16/honeybee-ejaculate-kills-deadly-fungus",
-    "http://dx.doi.org/10.1073/pnas.2637573123"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.86
- },
- {
   "slug": "prague-shoppers-snap-up-imperfect-christmas-trees-f1533",
   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
@@ -643,7 +519,7 @@
   "domain": "mongabay.com",
   "publishedAt": "2026-12-18T21:16:42.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "CZ",
   "category": "environment",
   "summary": "Environment news reported by Mongabay. Read the full story at the source.",
   "passItOn": {
@@ -816,7 +692,7 @@
   "domain": "reasonstobecheerful.world",
   "publishedAt": "2026-12-18T08:00:27.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "JO",
+  "country": "PS",
   "category": "environment",
   "summary": "Environment news reported by Reasons to be Cheerful (Jordan). Read the full story at the source.",
   "passItOn": {
@@ -987,135 +863,6 @@
   "score": 6.43
  },
  {
-  "slug": "mesoamerican-reef-hits-record-low-as-coral-eb1b5",
-  "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
-  "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-  "source": "Mongabay",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-18T01:59:57.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "BZ",
-  "category": "animals",
-  "summary": "Animals news reported by Mongabay (Belize). Read the full story at the source.",
-  "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-    "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://www.nature.com/articles/s41586-025-08674-z"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.4
- },
- {
-  "slug": "antibiotic-use-from-childhood-linked-to-higher-980f6",
-  "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-18T00:41:36.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-    "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://cordis.europa.eu/article/id/461074-better-diagnosis-prevention-and-treatment-of-irritable-bowel-syndrome"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.37
- },
- {
-  "slug": "uk-students-are-pushing-fossil-fuel-recruitment-5baf9",
-  "title": "UK students are pushing fossil fuel recruitment off campus",
-  "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
-  "source": "The Optimist Daily",
-  "domain": "optimistdaily.com",
-  "publishedAt": "2026-12-18T00:00:51.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "GB",
-  "category": "science",
-  "summary": "Science news reported by The Optimist Daily (United Kingdom). Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "optimistdaily.com",
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
-    "title": "UK students are pushing fossil fuel recruitment off campus"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 7.36
- },
- {
   "slug": "one-garment-one-material-inside-a-design-8eba1",
   "title": "One garment, one material: inside a design approach to recyclable clothing",
   "url": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
@@ -1215,7 +962,7 @@
   "domain": "goodgoodgood.co",
   "publishedAt": "2026-12-17T20:28:00.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "US",
   "category": "kindness",
   "summary": "Kindness news reported by Good Good Good. Read the full story at the source.",
   "passItOn": {
@@ -1291,50 +1038,6 @@
   "score": 5.28
  },
  {
-  "slug": "retreaded-tires-exempted-from-eu-deforestation-rules-aa5c2",
-  "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-  "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-  "source": "Mongabay",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-17T19:04:43.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by Mongabay. Read the full story at the source.",
-  "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-    "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://doi.org/10.1016/j.polymdegradstab.2021.109761",
-    "https://doi.org/10.66709/news-339751"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.27
- },
- {
   "slug": "meet-the-105-year-old-prom-queen-cdac6",
   "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
   "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
@@ -1373,49 +1076,6 @@
    ]
   },
   "score": 5.21
- },
- {
-  "slug": "vitamin-b3-offers-unexpected-hope-for-children-1bdd6",
-  "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-17T12:58:10.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-    "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://dx.doi.org/10.1002/jimd.70217"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.16
  },
  {
   "slug": "sistine-chapel-of-the-andes-and-its-f36d0",
@@ -1499,49 +1159,6 @@
    ]
   },
   "score": 6.15
- },
- {
-  "slug": "ancient-penis-worms-hold-genetic-secrets-from-d68da",
-  "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-17T11:43:09.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://dx.doi.org/10.1038/s41586-026-11425-3"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.14
  },
  {
   "slug": "offshore-wind-farms-are-quietly-reshaping-the-fdc7d",
@@ -1672,86 +1289,6 @@
    ]
   },
   "score": 6.04
- },
- {
-  "slug": "a-kangaroo-escaped-the-illegal-pet-trade-a19de",
-  "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
-  "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
-  "source": "Good Good Good",
-  "domain": "goodgoodgood.co",
-  "publishedAt": "2026-12-16T18:48:00.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "CA",
-  "category": "animals",
-  "summary": "Animals news reported by Good Good Good (Canada). Read the full story at the source.",
-  "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodgoodgood.co",
-    "source": "Good Good Good",
-    "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
-    "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.84
- },
- {
-  "slug": "first-responders-execute-daring-road-tunnel-rescue-50b0b",
-  "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-  "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-  "source": "Good News Network",
-  "domain": "goodnewsnetwork.org",
-  "publishedAt": "2026-12-16T16:44:29.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "animals",
-  "summary": "Animals news reported by Good News Network. Read the full story at the source.",
-  "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodnewsnetwork.org",
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.8
  },
  {
   "slug": "food-banks-nationwide-see-millions-of-dollars-5fea0",
@@ -1962,49 +1499,6 @@
    ]
   },
   "score": 5.72
- },
- {
-  "slug": "a-deadly-toxin-has-exposed-bacterias-hidden-26b77",
-  "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-16T11:12:40.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-    "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://dx.doi.org/10.1126/sciadv.aeg6278"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 5.7
  },
  {
   "slug": "spit-balls-silk-wrapped-bugs-and-other-0e65d",
@@ -2218,89 +1712,6 @@
   "score": 4.3
  },
  {
-  "slug": "simple-amino-acid-supplement-dramatically-reduces-alzheimers-86286",
-  "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-15T10:38:55.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://dx.doi.org/10.1016/j.neuint.2025.106082"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 5.27
- },
- {
-  "slug": "gift-shopping-for-a-loved-one-with-19d93",
-  "title": "Gift shopping for a loved one with cancer this holiday season? Here’s what actually helps",
-  "url": "https://www.optimistdaily.com/2026/12/gift-shopping-for-a-loved-one-with-cancer-this-holiday-season-heres-what-actually-helps/",
-  "source": "The Optimist Daily",
-  "domain": "optimistdaily.com",
-  "publishedAt": "2026-12-15T00:00:40.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "kindness",
-  "summary": "Kindness news reported by The Optimist Daily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "optimistdaily.com",
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/gift-shopping-for-a-loved-one-with-cancer-this-holiday-season-heres-what-actually-helps/",
-    "title": "Gift shopping for a loved one with cancer this holiday season? Here’s what actually helps"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.08
- },
- {
   "slug": "tennessee-mom-gets-new-car-and-a-ce34b",
   "title": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
   "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
@@ -2308,7 +1719,7 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-14T22:58:44.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "US",
   "category": "kindness",
   "summary": "Kindness news reported by Good News Network. Read the full story at the source.",
   "passItOn": {

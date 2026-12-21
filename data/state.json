@@ -5,8 +5,6 @@
   11,
   12,
   13,
-  33,
-  35,
   83,
   85,
   90,
@@ -14,8 +12,6 @@
   127,
   128,
   130,
-  186,
-  321,
   398
  ],
  "poidhNotKindness": [
@@ -49,7 +45,9 @@
   30,
   31,
   32,
+  33,
   34,
+  35,
   36,
   37,
   38,
@@ -193,6 +191,7 @@
   183,
   184,
   185,
+  186,
   187,
   188,
   189,
@@ -327,6 +326,7 @@
   318,
   319,
   320,
+  321,
   322,
   323,
   324,
@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-21",
- "gdeltRound": 2,
+ "gdeltRound": 3,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -935,17 +935,17 @@
   "67764b7014": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T19:46:59.255Z",
-  "durationSec": 749,
+  "at": "2026-12-21T20:04:09.045Z",
+  "durationSec": 167,
   "judge": "rules",
   "fetched": {
-   "The Optimist Daily": 10,
+   "Reasons to be Cheerful": 10,
+   "Good News Network": 50,
    "Good Good Good": 100,
    "Mongabay": 32,
    "Fix the News": 20,
-   "Reasons to be Cheerful": 10,
    "ScienceDaily": 60,
-   "Good News Network": 50,
+   "The Optimist Daily": 10,
    "gdelt": 0,
    "submissions": 0
   },
@@ -954,51 +954,22 @@
   ],
   "gdelt": [
    {
-    "country": "CV",
-    "status": "ok",
+    "country": "MG+LV+WS+UG",
+    "status": "bad response: Your query was too short or too long.\n",
     "items": 0
    },
    {
-    "country": "UY",
-    "status": "ok",
-    "items": 0
-   },
-   {
-    "country": "ET",
-    "status": "ok",
-    "items": 0
-   },
-   {
-    "country": "CD",
-    "status": "ok",
-    "items": 0
-   },
-   {
-    "country": "LS",
-    "status": "429 (gave up after 3 retries)",
-    "items": 0
-   },
-   {
-    "country": "GA",
-    "status": "429 (gave up after 3 retries)",
-    "items": 0
-   },
-   {
-    "country": "ML",
-    "status": "429 (gave up after 3 retries)",
-    "items": 0
-   },
-   {
-    "country": "LA",
-    "status": "429 (gave up after 3 retries)",
+    "country": "CY+RW+EE+BG",
+    "status": "bad response: Your query was too short or too long.\n",
     "items": 0
    }
   ],
   "candidates": 282,
-  "published": 55,
+  "published": 0,
   "merged": 0,
-  "rejected": 84,
+  "rejected": 14,
   "submissions": 0,
-  "poidh": "ok: 642 bounties, 15 kindness (0 llm-checked), 4 proven, 8 open"
- }
+  "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
+ },
+ "poidhJudge": "rules-2"
 }

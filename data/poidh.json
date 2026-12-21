@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-12-21T19:59:27.803Z",
+ "updatedAt": "2026-12-21T20:06:56.388Z",
  "minBountyAmountWei": "1000000000000000",
  "claims": [
-  {
-   "bountyId": 321,
-   "webId": 1307,
-   "bountyTitle": "Poetry x Postcards ",
-   "bountyDescription": "Here's another poetry bounty on poidh. This time we will celebrate the wonderful /postcards channel on Farcaster. To be eligible to win this bounty, you need to write a poem on a postcard and send it to someone you think can use a touch of kindness.\n\nYour POIDH claim should incl…",
-   "amountEth": "0.0194",
-   "claimId": 2124,
-   "claimTitle": "From Me, to Me 🫂💛",
-   "claimDescription": "All this time\nI was searching for arms\nthat would hold me and say\n“I see you”\n\nIt took me too long to realize\nmy own two arms\nhad been right here\nall along.\n\nFrom me, to me!\n“Mia”\n \n\nThis postcard is for someone I almost forgot to be kind to: myself.\n\nI chose myself because late…",
-   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmeLccdmEYKAtVesMSfkHQxoWQVXBxoRKoghHyJvUHeCYg",
-   "mediaType": "image",
-   "createdAt": "2026-08-08T01:38:53.000Z",
-   "url": "https://poidh.xyz/base/bounty/1307"
-  },
   {
    "bountyId": 118,
    "webId": 1104,
@@ -43,20 +29,6 @@
    "mediaType": "image",
    "createdAt": "2026-03-04T23:04:23.000Z",
    "url": "https://poidh.xyz/base/bounty/1069"
-  },
-  {
-   "bountyId": 35,
-   "webId": 1021,
-   "bountyTitle": "Play Where You Are: love.fútbol Juggling Challenge ⚽️",
-   "bountyDescription": "poidh and All in for Sport are teaming up with love.fútbol to celebrate the communities where the game lives! From perfect pitches to cracked concrete and everywhere in between.\n\nlove.fútbol works with local communities around the world to create and restore safe places to play,…",
-   "amountEth": "0.175",
-   "claimId": 179,
-   "claimTitle": "Sunday Ball in Port Harcourt: For the Love of the Game",
-   "claimDescription": "https://x.com/Defi_doc1/status/2021025164482486339?s=20\nEvery Sunday after church service, our community hits this pitch because of our pure love for the game. Whether we are 10 or 30, the energy is always high. We’re juggling to win gear for the squad—specifically boots for the…",
-   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmSWgS52EDyjsTgLN8o8MsVtrbE6ptxLLaPpv1CJfKfsSb",
-   "mediaType": "image",
-   "createdAt": "2026-02-10T05:38:07.000Z",
-   "url": "https://poidh.xyz/base/bounty/1021"
   }
  ],
  "open": [
