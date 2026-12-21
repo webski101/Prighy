@@ -50,7 +50,7 @@ A story is published only if every check passes. Every rejection is logged with 
 
 Score = corroboration + primary source + source tier + recency. The **morning edition** is built on the first run after 00:00 UTC: 7 stories, at least 4 continents, at most 2 per continent, at least 3 categories.
 
-> **About the LLM judge.** It was designed for GitHub Models, which GitHub [retired on 30 July 2026](https://github.blog/changelog/2026-07-01-github-models-is-being-fully-retired-on-july-30-2026/). It now works with any OpenAI-compatible endpoint; set `LLM_API_KEY`.
+> **About the LLM judge.** It was designed for GitHub Models, which GitHub [retired on 30 July 2026](https://github.blog/changelog/2026-07-01-github-models-is-being-fully-retired-on-july-30-2026/). It now works with any OpenAI-compatible endpoint; set `LLM_API_KEY`. Vercel AI Gateway, Google Gemini, OpenAI and OpenRouter keys are recognised automatically.
 
 ## Copyright
 
@@ -75,8 +75,8 @@ See [`.env.example`](.env.example). None are needed to browse or develop.
 | Variable | Where | Purpose |
 | --- | --- | --- |
 | `LLM_API_KEY` | GitHub Actions secret | LLM judge. Without it the rules fallback runs |
-| `LLM_BASE_URL` | GitHub Actions variable | OpenAI-compatible base URL (default: Vercel AI Gateway) |
-| `MODEL` | GitHub Actions variable | Default `openai/gpt-4.1-mini` |
+| `LLM_BASE_URL` | GitHub Actions variable | OpenAI-compatible base URL. Only needed if the key type isn't recognised |
+| `MODEL` | GitHub Actions variable | Optional. Default: a small OpenAI model, or the newest stable Gemini Flash |
 | `BASE_RPC_URL` | GitHub Actions variable | Default `https://mainnet.base.org` |
 | `GH_ISSUES_TOKEN` | Vercel | Fine-grained PAT, Issues: write on this repo only, for `/submit` |
 | `NEXT_PUBLIC_SITE_URL` | Vercel, Actions variable | Default `https://prighy.vercel.app` |

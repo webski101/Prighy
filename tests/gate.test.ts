@@ -6,7 +6,7 @@ import { freshnessReason } from "../scripts/ingest/gate/freshness";
 import { rulesJudge, defaultPassItOn } from "../scripts/ingest/gate/rules";
 import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
 import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
-import { describeKey, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
+import { describeKey, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
 import { buildEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
@@ -126,6 +126,7 @@ describe("rules-only fallback", () => {
 describe("LLM key detection", () => {
   it.each([
     ["vck_abc", "https://ai-gateway.vercel.sh/v1"],
+    ["AIzaSyabc", "https://generativelanguage.googleapis.com/v1beta/openai"],
     ["sk-proj-abc", "https://api.openai.com/v1"],
     ["sk-or-v1-abc", "https://openrouter.ai/api/v1"],
     ["sk-ant-abc", null],
@@ -133,6 +134,17 @@ describe("LLM key detection", () => {
   ])("%s", (key, base) => {
     expect(describeKey(key).base).toBe(base);
     expect(describeKey(key).kind).not.toContain(key);
+  });
+});
+
+describe("model ranking", () => {
+  it("prefers the configured model, then small OpenAI models", () => {
+    expect(rankModels(["openai/gpt-4o-mini", "openai/gpt-4.1-mini", "x/y"], "x/y")).toEqual(["x/y", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"]);
+    expect(rankModels(["gpt-4.1-mini"])).toEqual(["gpt-4.1-mini"]);
+  });
+  it("picks stable Gemini Flash models, newest first, never previews or image models", () => {
+    const ids = ["gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash-image", "gemini-2.5-pro", "gemini-flash-latest"];
+    expect(rankModels(ids)).toEqual(["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]);
   });
 });
 

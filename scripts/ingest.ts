@@ -182,7 +182,7 @@ async function main() {
       }
       Object.assign(s, { category: v.category, country: v.country, summary: v.summary, passItOn: v.pass_it_on.title ? v.pass_it_on : defaultPassItOn(v.category) });
       Object.assign(s.receipts, {
-        judge: judgeName,
+        judge: `llm:${v.model}`,
         confidence: Math.round(v.confidence * 100) / 100,
         checks: s.receipts.checks.map((c) => (c === "rules-judge" ? "llm-judge" : c)),
       });
@@ -262,7 +262,7 @@ async function main() {
       receipts: {
         outlets: outlets.length,
         primarySources: primary,
-        judge: v ? judgeName : "rules",
+        judge: v ? `llm:${v.model}` : "rules",
         confidence: v ? Math.round(v.confidence * 100) / 100 : 0.7,
         checks: ["dedupe", "blocklist", "bait", "freshness", v ? "llm-judge" : "rules-judge", "link-alive", ...(primary.length ? ["primary-source"] : []), ...(outlets.length > 1 ? ["corroborated"] : [])],
       },

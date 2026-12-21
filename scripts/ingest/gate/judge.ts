@@ -20,6 +20,7 @@ interface Provider {
 /** Which service a key belongs to, from its public prefix. Never logs the key itself. */
 export function describeKey(key: string): { kind: string; base: string | null } {
   if (key.startsWith("vck_")) return { kind: "Vercel AI Gateway key", base: "https://ai-gateway.vercel.sh/v1" };
+  if (/^(AIza|AQ\.)/.test(key)) return { kind: "Google Gemini key", base: "https://generativelanguage.googleapis.com/v1beta/openai" };
   if (key.startsWith("sk-or-")) return { kind: "OpenRouter key", base: "https://openrouter.ai/api/v1" };
   if (key.startsWith("sk-ant-")) return { kind: "Anthropic key (not supported: use an AI Gateway or OpenAI key)", base: null };
   if (key.startsWith("sk-")) return { kind: "OpenAI key", base: "https://api.openai.com/v1" };
@@ -41,7 +42,7 @@ function providers(): Provider[] {
       chat: `${base}/chat/completions`,
       catalog: `${base}/models`,
       token: key,
-      parseCatalog: (j) => ((j as { data?: { id: string }[] }).data ?? []).map((m) => m.id),
+      parseCatalog: (j) => ((j as { data?: { id: string }[] }).data ?? []).map((m) => m.id.replace(/^models\//, "")),
     });
   }
   if (process.env.GITHUB_TOKEN) {
@@ -80,6 +81,8 @@ export interface JudgeVerdict {
   summary: string;
   confidence: number;
   pass_it_on: PassItOn;
+  /** the model that gave this verdict */
+  model?: string;
 }
 
 export interface Judge {
@@ -194,8 +197,7 @@ export function verdictPasses(v: JudgeVerdict): string | null {
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Picks the configured model if the provider lists it, else a small fallback. Null = provider unusable. */
-async function pickModel(p: Provider): Promise<string | null> {
-  const wanted = process.env.MODEL || "openai/gpt-4.1-mini";
+async function pickModels(p: Provider): Promise<string[]> {
   let res: Response;
   try {
     res = await fetch(p.catalog, { headers: { Authorization: `Bearer ${p.token}`, Accept: "application/json" }, signal: AbortSignal.timeout(15_000) });
@@ -215,39 +217,63 @@ async function pickModel(p: Provider): Promise<string | null> {
     log(`judge: ${p.name} refused the key: HTTP ${res.status} ${text.replace(/\s+/g, " ").slice(0, 200)}`);
     return null;
   }
-  const ids = new Set(p.parseCatalog(json));
-  if (ids.has(wanted)) return wanted;
+  const models = rankModels(p.parseCatalog(json), process.env.MODEL);
+  if (!models.length) log(`judge: no suitable model in the ${p.name} catalog`);
+  return models;
+}
+
+/**
+ * Models to try, best first: the configured one, then small OpenAI models, then stable Gemini Flash
+ * (newest first, full Flash before Flash-Lite). The spares take over when a model's quota runs out.
+ */
+export function rankModels(ids: string[], wanted?: string): string[] {
+  const has = new Set(ids);
   // OpenAI itself lists bare ids ("gpt-4.1-mini"), gateways list "openai/gpt-4.1-mini"
-  const fb = [wanted, ...FALLBACKS].flatMap((m) => [m, m.replace(/^openai\//, "")]).find((m) => ids.has(m));
-  log(`judge: model ${wanted} not in ${p.name} catalog, falling back to ${fb ?? "none"}`);
-  return fb ?? null;
+  const named = [wanted, ...FALLBACKS].filter((m): m is string => !!m).flatMap((m) => [m, m.replace(/^openai\//, "")]).filter((m) => has.has(m));
+  if (named.length) return [...new Set(named)].slice(0, 5);
+  const gemini = ids
+    .map((id) => /^gemini-(\d+(?:\.\d+)?)-flash(-lite)?$/.exec(id))
+    .filter((m): m is RegExpExecArray => !!m)
+    .sort((a, b) => Number(b[1]) - Number(a[1]) || Number(!!a[2]) - Number(!!b[2]))
+    .map((m) => m[0]);
+  const aliases = ["gemini-flash-latest", "gemini-flash-lite-latest"].filter((m) => has.has(m));
+  return [...gemini, ...aliases].slice(0, 6);
 }
 
 /** Returns an LLM judge, or null when no provider is configured or reachable (rules fallback). */
 export async function createJudge(): Promise<Judge | null> {
   let provider: Provider | null = null;
-  let model: string | null = null;
+  let models: string[] = [];
   for (const p of providers()) {
-    model = await pickModel(p);
-    if (model) {
+    models = await pickModels(p);
+    if (models.length) {
       provider = p;
       break;
     }
   }
-  if (!provider || !model) {
+  if (!provider || !models.length) {
     log("judge: no LLM provider available, using rules-only fallback");
     return null;
   }
   const { chat: ENDPOINT, token } = provider;
-  log(`judge: using ${model} via ${provider.name}`);
+  let model = models[0];
+  log(`judge: using ${model} via ${provider.name}; spares: ${models.slice(1).join(", ") || "none"}`);
+  const nextModel = (why: string) => {
+    const next = models[models.indexOf(model) + 1];
+    if (!next) return false;
+    log(`judge: ${model} ${why}, switching to ${next}`);
+    model = next;
+    return true;
+  };
 
   let calls = 0;
   let schemaMode: "json_schema" | "json_object" = "json_schema";
 
   async function ask(system: string, user: string, schema: object): Promise<unknown> {
     if (calls >= MAX_CALLS) throw new Error("judge: call budget exhausted");
-    for (let attempt = 0; attempt < 3; attempt++) {
-      calls++;
+    calls++;
+    // room to back off, drop the schema, and move through the spare models
+    for (let attempt = 0, waits = 0; attempt < 10; attempt++) {
       const body = {
         model,
         temperature: 0.1,
@@ -267,13 +293,23 @@ export async function createJudge(): Promise<Judge | null> {
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(90_000),
       });
-      if (res.status === 429 && attempt < 2 && calls < MAX_CALLS) {
-        const wait = Number(res.headers.get("retry-after")) || 20 * (attempt + 1);
-        log(`judge: 429, waiting ${wait}s`);
-        await sleep(Math.min(wait, 60) * 1000);
-        continue;
+      if ([404, 429, 500, 503].includes(res.status)) {
+        const why = (await res.text()).replace(/\s+/g, " ");
+        const daily = /per ?day|limit: 0\b/i.test(why);
+        if (res.status !== 404 && !daily && waits < 2) {
+          waits++;
+          const wait = Math.min(Number(res.headers.get("retry-after")) || Number(/retry in (\d+)/i.exec(why)?.[1]) || 15 * waits, 60);
+          log(`judge: ${model} HTTP ${res.status}, waiting ${wait}s`);
+          await sleep(wait * 1000);
+          continue;
+        }
+        if (nextModel(`HTTP ${res.status}${daily ? " (daily quota used up)" : ""}`)) {
+          waits = 0;
+          continue;
+        }
+        throw new Error(`judge HTTP ${res.status}: ${why.slice(0, 300)}`);
       }
-      if (res.status === 400 && schemaMode === "json_schema" && calls < MAX_CALLS) {
+      if (res.status === 400 && schemaMode === "json_schema") {
         log(`judge: json_schema refused (${(await res.text()).slice(0, 160)}), retrying with json_object`);
         schemaMode = "json_object";
         continue;
@@ -293,7 +329,9 @@ export async function createJudge(): Promise<Judge | null> {
   }
 
   return {
-    model,
+    get model() {
+      return model;
+    },
     get calls() {
       return calls;
     },
@@ -319,7 +357,7 @@ export async function createJudge(): Promise<Judge | null> {
           const parsed = (await ask(SYSTEM, user, schemaFor())) as { items?: unknown[] };
           for (const raw of parsed.items ?? []) {
             const v = sanitizeVerdict(raw);
-            if (v && batch.some((b) => b.id === v.id)) out.set(v.id, v);
+            if (v && batch.some((b) => b.id === v.id)) out.set(v.id, { ...v, model });
           }
         } catch (e) {
           log(`judge: batch failed: ${(e as Error).message}`);
