@@ -14,7 +14,7 @@ import { baitReason } from "./ingest/gate/bait";
 import { isBlocked, loadBlocklist } from "./ingest/gate/blocklist";
 import { cluster, isNearDuplicate } from "./ingest/gate/dedupe";
 import { freshnessReason } from "./ingest/gate/freshness";
-import { BATCH_SIZE, createJudge, MAX_CALLS, verdictPasses, type JudgeVerdict } from "./ingest/gate/judge";
+import { BATCH_SIZE, createJudge, isProvisional, MAX_CALLS, verdictPasses, type JudgeVerdict } from "./ingest/gate/judge";
 import { extractPrimarySources } from "./ingest/gate/primary";
 import { canonicalUrl } from "./ingest/gate/url";
 import { defaultPassItOn, rulesJudge } from "./ingest/gate/rules";
@@ -152,7 +152,7 @@ async function main() {
     for (const { rep } of reps) if (rep.origin === "rss") verdicts.set(hash(rep.canonical, 8), { rules: rulesJudge(rep.title, rep.snippet) });
   }
 
-  // ---- 4b. stories the rules-only judge published earlier get a real edit once an LLM is available ----
+  // ---- 4b. stories published by the rules or a lite model get a second look from a stronger one ----
   const removed = new Set<string>();
   let upgraded = 0;
   // the rules judge gets stricter over time: retract anything it published that it would refuse today
@@ -167,7 +167,7 @@ async function main() {
   if (judge) {
     const inFeed = new Map(rss.items.map((c) => [c.canonical, c]));
     const room = Math.max(0, MAX_CALLS - 2 - judge.calls) * BATCH_SIZE;
-    const pending = index.filter((s) => s.receipts.judge === "rules" && !removed.has(s.slug) && inFeed.has(canonicalOf(s))).slice(0, room);
+    const pending = index.filter((s) => isProvisional(s.receipts.judge, judge.model) && !removed.has(s.slug) && inFeed.has(canonicalOf(s))).slice(0, room);
     const out = await judge.judge(
       pending.map((s) => ({ id: hash(canonicalOf(s), 8), title: s.title, source: s.source, domain: s.domain, publishedAt: s.publishedAt, snippet: inFeed.get(canonicalOf(s))!.snippet })),
     );
@@ -188,7 +188,7 @@ async function main() {
       });
       upgraded++;
     }
-    if (pending.length) log(`re-judged ${out.size} rules-only stories: ${upgraded} kept, ${removed.size} removed`);
+    if (pending.length) log(`re-judged ${out.size} provisional stories: ${upgraded} kept, ${removed.size} removed`);
   }
 
   // ---- 5. link + primary-source check, build stories ----------------------------------------

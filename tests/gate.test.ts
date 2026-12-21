@@ -6,7 +6,7 @@ import { freshnessReason } from "../scripts/ingest/gate/freshness";
 import { rulesJudge, defaultPassItOn } from "../scripts/ingest/gate/rules";
 import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
 import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
-import { createJudge, describeKey, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
+import { createJudge, describeKey, isProvisional, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
 import { buildEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
@@ -300,6 +300,15 @@ describe("country detection", () => {
     ["Corridor connects Belgium-Sized Area of Jaguar Habitat", null],
   ])("%s -> %s", (t, iso) => {
     expect(findCountryInText(t)).toBe(iso);
+  });
+});
+
+describe("provisional verdicts", () => {
+  it("re-checks rules and lite verdicts only when a stronger model is running", () => {
+    expect(isProvisional("rules", "gemini-3.5-flash-lite")).toBe(true);
+    expect(isProvisional("llm:gemini-3.5-flash-lite", "gemini-3.8-flash")).toBe(true);
+    expect(isProvisional("llm:gemini-3.5-flash-lite", "gemini-3.5-flash-lite")).toBe(false);
+    expect(isProvisional("llm:gemini-3.8-flash", "gemini-3.8-flash")).toBe(false);
   });
 });
 

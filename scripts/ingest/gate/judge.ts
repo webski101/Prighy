@@ -97,7 +97,7 @@ export interface Judge {
 const SYSTEM = `You are the fact-minded editor of "Prighy", a news site that only publishes real, verifiable good news.
 For each item decide, conservatively:
 - is_real_event: a concrete thing that actually happened (not an opinion piece, quiz, explainer, roundup, advice column, product review, or prediction).
-- is_positive: the event itself is genuinely good for people, animals or the planet (not merely "less bad", not a tragedy with a silver lining).
+- is_positive: the event itself is genuinely good for people, animals or the planet (not merely "less bad", not a tragedy with a silver lining). Judge it as a reader sees the headline: if the main news is harm, decline, danger, a risk or a threat, answer false even when the article mentions a bright side (e.g. "One of the biggest ozone holes in 50 years", "AI can predict your risk of death").
 - manufactured: "none" unless it is corporate_pr (company praising itself), product_launch, celebrity (celebrity gesture as the main point), sponsored, astroturf, or unverifiable_viral (anonymous social-media anecdote with no named people/places).
 - category: one of ${CATEGORIES.join(", ")}.
 - country: ISO-3166 alpha-2 code of where it happened (not where the outlet is), or null if global/unclear.
@@ -145,6 +145,12 @@ function schemaFor() {
 }
 
 const UNSAFE_ACTION = /\b(child|children|kid|kids|minor|minors|teen|teens|school ?girl|school ?boy|baby|babies|address|phone number|home address|wire|venmo|cashapp|paypal|send money|crypto|bank details|trespass|climb|jump|fire|weapon|drive fast)\b/i;
+
+/** Verdicts from the rules or from a "lite" model are provisional: a stronger model re-checks them when one is available. */
+export function isProvisional(judgedBy: string, model: string): boolean {
+  if (judgedBy === "rules") return true;
+  return /-lite\b/.test(judgedBy) && !/-lite\b/.test(model);
+}
 
 /** Validate and normalize one verdict; returns null when it is malformed. */
 export function sanitizeVerdict(v: unknown): JudgeVerdict | null {
