@@ -7,8 +7,22 @@ import { longDate } from "@/components/format";
 import { CONTINENT_NAMES, continentOf } from "@/lib/countries";
 import { getEdition, getIndex, getPoidh, getState } from "@/lib/data";
 import { pageMeta } from "@/lib/meta";
+import type { CardStory, Story } from "@/lib/types";
 
 export const metadata = pageMeta({ path: "/", fcImage: "/og/p/home/fc.png", button: "Read today's good news" });
+
+/** Only what a card shows crosses to the browser. */
+const toCard = (s: Story): CardStory => ({
+  slug: s.slug,
+  title: s.title,
+  source: s.source,
+  publishedAt: s.publishedAt,
+  country: s.country,
+  category: s.category,
+  summary: s.summary,
+  origin: s.origin,
+  receipts: { outlets: s.receipts.outlets, primarySources: s.receipts.primarySources.slice(0, 1) },
+});
 
 export default function Home() {
   const ed = getEdition();
@@ -90,7 +104,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="mt-4">
-          {latest.length ? <FeedWithFilters stories={latest.slice(0, 96)} /> : <p className="text-muted">The first stories arrive with the next hourly refresh.</p>}
+          {latest.length ? <FeedWithFilters stories={latest.slice(0, 72).map(toCard)} /> : <p className="text-muted">The first stories arrive with the next hourly refresh.</p>}
         </div>
       </section>
 

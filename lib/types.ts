@@ -71,6 +71,11 @@ export interface Story {
   score: number;
 }
 
+/** The subset of a story that a card renders. */
+export type CardStory = Pick<Story, "slug" | "title" | "source" | "publishedAt" | "country" | "category" | "summary" | "origin"> & {
+  receipts: Pick<Receipts, "outlets" | "primarySources">;
+};
+
 export interface Edition {
   number: number;
   date: string;

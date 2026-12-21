@@ -1,18 +1,18 @@
 import Link from "next/link";
 import { CATEGORY_STYLES } from "@/lib/categories";
 import { countryName, flag } from "@/lib/countries";
-import type { Story } from "@/lib/types";
+import type { CardStory } from "@/lib/types";
 import { CategoryIcon, CategoryPill } from "./CategoryIcon";
 import { ReceiptsBadge } from "./Receipts";
 import { fmtDate } from "./format";
 
 /** Generated card visual: category tint + icon + flag. Never publisher images. */
-function tintStyle(s: Story): React.CSSProperties {
+function tintStyle(s: CardStory): React.CSSProperties {
   const c = CATEGORY_STYLES[s.category];
   return { background: `light-dark(${c.tint}, ${c.tintDark})` };
 }
 
-export function StoryCard({ story, priority = false }: { story: Story; priority?: boolean }) {
+export function StoryCard({ story, priority = false }: { story: CardStory; priority?: boolean }) {
   return (
     <article className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-rule bg-card transition-shadow hover:shadow-md ${priority ? "" : ""}`}>
       <div className="flex items-center justify-between px-4 pt-4 pb-3" style={tintStyle(story)}>
@@ -39,7 +39,7 @@ export function StoryCard({ story, priority = false }: { story: Story; priority?
   );
 }
 
-export function EditionCard({ story, n, total }: { story: Story; n: number; total: number }) {
+export function EditionCard({ story, n, total }: { story: CardStory; n: number; total: number }) {
   const c = CATEGORY_STYLES[story.category];
   return (
     <article className="snap-card fade-up flex flex-col px-4 py-6 md:min-h-0 md:p-0">

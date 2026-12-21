@@ -1,11 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CATEGORIES, type Category, type Story } from "@/lib/types";
+import { CATEGORIES, type Category, type CardStory } from "@/lib/types";
 import { CATEGORY_STYLES } from "@/lib/categories";
 import { StoryCard } from "./StoryCard";
 
-export function FeedWithFilters({ stories, pageSize = 24 }: { stories: Story[]; pageSize?: number }) {
+export function FeedWithFilters({ stories, pageSize = 12 }: { stories: CardStory[]; pageSize?: number }) {
   const [cat, setCat] = useState<Category | "all">("all");
   const [shown, setShown] = useState(pageSize);
   const present = useMemo(() => CATEGORIES.filter((c) => stories.some((s) => s.category === c)), [stories]);

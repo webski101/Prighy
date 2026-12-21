@@ -1,13 +1,13 @@
-import type { Story } from "@/lib/types";
+import type { CardStory, Story } from "@/lib/types";
 
-export function receiptsLine(s: Story): string {
+export function receiptsLine(s: CardStory): string {
   const parts = [`${s.receipts.outlets} ${s.receipts.outlets === 1 ? "outlet" : "outlets"}`];
   if (s.receipts.primarySources.length) parts.push("primary source");
   if (s.origin === "community") parts.push("community");
   return parts.join(" · ");
 }
 
-export function ReceiptsBadge({ story }: { story: Story }) {
+export function ReceiptsBadge({ story }: { story: CardStory }) {
   return (
     <span className="inline-flex items-center gap-1.5 rounded-full border border-rule bg-card px-2.5 py-1 text-xs font-medium text-ink-2">
       <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
