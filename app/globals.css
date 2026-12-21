@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@custom-variant dark (@media (prefers-color-scheme: dark));
+
+:root {
+  color-scheme: light dark;
+  --paper: #f6f0e4;
+  --paper-2: #efe6d4;
+  --card: #fffaf0;
+  --ink: #1d1a16;
+  --ink-2: #4a4238;
+  --muted: #6b6155;
+  --rule: #d8ccb6;
+  --accent: #a63d17;
+  --accent-ink: #ffffff;
+  --focus: #1d4ed8;
+  --good: #166534;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15120e;
+    --paper-2: #1d1914;
+    --card: #211c16;
+    --ink: #f1e8d8;
+    --ink-2: #d4c8b4;
+    --muted: #b0a28c;
+    --rule: #3b3329;
+    --accent: #f08a5d;
+    --accent-ink: #1a0f08;
+    --focus: #93c5fd;
+    --good: #86efac;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-good: var(--good);
+  --font-serif: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse at top, color-mix(in oklab, var(--paper-2) 70%, transparent), transparent 60%),
+    var(--paper);
+  min-height: 100svh;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+/* Home page: snap through the morning edition on phones */
+@media (max-width: 767px) {
+  :root:has(.snap-home) {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 3.5rem;
+  }
+  .snap-card {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    min-height: calc(100svh - 3.5rem);
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rule-double {
+  border-top: 3px double var(--rule);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-up {
+    animation: fade-up 0.5s ease-out both;
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  :root:has(.snap-home) {
+    scroll-snap-type: none;
+  }
+}
