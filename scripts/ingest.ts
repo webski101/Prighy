@@ -60,11 +60,13 @@ async function main() {
   const rss = await fetchAllFeeds(feeds);
   const countries = pickCountries(state.gdeltRound, countryCounts);
   log(`gdelt: this run's countries: ${countries.map((c) => c.name).join(", ")}`);
-  const gdelt = await fetchGdelt(countries).catch((e) => {
+  // GDELT is uncurated, so its stories need the LLM judge: without one, don't spend minutes fetching them
+  if (!judge) log("gdelt: skipped, no LLM judge");
+  const gdelt = await fetchGdelt(judge ? countries : []).catch((e) => {
     log(`gdelt: failed entirely: ${(e as Error).message}`);
     return { items: [] as Candidate[], report: [] };
   });
-  state.gdeltRound++;
+  if (judge) state.gdeltRound++;
   const submissions: Submission[] = await fetchSubmissions();
 
   const subVerdicts = new Map<number, { accepted: boolean; reason: string; story?: Story }>();

@@ -6,7 +6,7 @@ import { freshnessReason } from "../scripts/ingest/gate/freshness";
 import { rulesJudge, defaultPassItOn } from "../scripts/ingest/gate/rules";
 import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
 import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
-import { sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
+import { describeKey, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
 import { buildEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
@@ -120,6 +120,19 @@ describe("rules-only fallback", () => {
   });
   it("default pass-it-on actions end with the poidh tagline", () => {
     expect(defaultPassItOn("environment").description).toMatch(/pics or it didn't happen$/);
+  });
+});
+
+describe("LLM key detection", () => {
+  it.each([
+    ["vck_abc", "https://ai-gateway.vercel.sh/v1"],
+    ["sk-proj-abc", "https://api.openai.com/v1"],
+    ["sk-or-v1-abc", "https://openrouter.ai/api/v1"],
+    ["sk-ant-abc", null],
+    ["github_pat_abc", null],
+  ])("%s", (key, base) => {
+    expect(describeKey(key).base).toBe(base);
+    expect(describeKey(key).kind).not.toContain(key);
   });
 });
 

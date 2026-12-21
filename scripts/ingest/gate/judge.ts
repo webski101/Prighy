@@ -17,15 +17,30 @@ interface Provider {
   parseCatalog: (j: unknown) => string[];
 }
 
+/** Which service a key belongs to, from its public prefix. Never logs the key itself. */
+export function describeKey(key: string): { kind: string; base: string | null } {
+  if (key.startsWith("vck_")) return { kind: "Vercel AI Gateway key", base: "https://ai-gateway.vercel.sh/v1" };
+  if (key.startsWith("sk-or-")) return { kind: "OpenRouter key", base: "https://openrouter.ai/api/v1" };
+  if (key.startsWith("sk-ant-")) return { kind: "Anthropic key (not supported: use an AI Gateway or OpenAI key)", base: null };
+  if (key.startsWith("sk-")) return { kind: "OpenAI key", base: "https://api.openai.com/v1" };
+  if (/^vc[a-z]_/.test(key)) return { kind: "Vercel account token, not an AI Gateway key", base: null };
+  if (/^(ghp_|github_pat_)/.test(key)) return { kind: "GitHub token, not an LLM key", base: null };
+  return { kind: "unrecognised key format", base: null };
+}
+
 function providers(): Provider[] {
   const out: Provider[] = [];
-  if (process.env.LLM_API_KEY) {
-    const base = (process.env.LLM_BASE_URL || "https://ai-gateway.vercel.sh/v1").replace(/\/$/, "");
+  // pasted secrets often pick up quotes, spaces or a trailing newline
+  const key = (process.env.LLM_API_KEY ?? "").trim().replace(/^["']|["']$/g, "");
+  if (key) {
+    const { kind, base: guessed } = describeKey(key);
+    log(`judge: LLM_API_KEY looks like: ${kind}`);
+    const base = (process.env.LLM_BASE_URL || guessed || "https://ai-gateway.vercel.sh/v1").replace(/\/$/, "");
     out.push({
       name: new URL(base).hostname,
       chat: `${base}/chat/completions`,
       catalog: `${base}/models`,
-      token: process.env.LLM_API_KEY,
+      token: key,
       parseCatalog: (j) => ((j as { data?: { id: string }[] }).data ?? []).map((m) => m.id),
     });
   }
@@ -197,7 +212,7 @@ async function pickModel(p: Provider): Promise<string | null> {
     return null;
   }
   if (!res.ok) {
-    log(`judge: ${p.name} catalog HTTP ${res.status}`);
+    log(`judge: ${p.name} refused the key: HTTP ${res.status} ${text.replace(/\s+/g, " ").slice(0, 200)}`);
     return null;
   }
   const ids = new Set(p.parseCatalog(json));
