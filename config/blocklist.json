@@ -1,0 +1,17 @@
+{
+  "pr_wires": [
+    "prnewswire.com", "prnewswire.co.uk", "businesswire.com", "globenewswire.com", "accesswire.com",
+    "einpresswire.com", "prweb.com", "newswire.com", "newswire.ca", "prlog.org", "openpr.com",
+    "issuewire.com", "pressreleasepoint.com", "24-7pressrelease.com", "newsfilecorp.com", "marketwatch.com/press-release",
+    "presswire.com", "realwire.com", "cision.com", "prfire.co.uk", "pr.com", "mynewsdesk.com"
+  ],
+  "content_farms": [
+    "msn.com", "yahoo.com", "newsbreak.com", "boredpanda.com", "upworthy.com", "viralnova.com", "distractify.com",
+    "littlethings.com", "faithit.com", "sunnyskyz.com", "ranker.com", "buzzfeed.com", "thechive.com", "providr.com",
+    "shareably.net", "goodfullness.com", "awm.com", "inspiremore.com", "hefty.co", "lifebuzz.com", "diply.com",
+    "newsbreakapp.com", "ground.news", "flipboard.com", "headtopics.com", "newsnow.co.uk", "dailyhunt.in",
+    "thedailyguardian.net", "opindia.com", "latestly.com", "devdiscourse.com", "newsverse.com", "menafn.com",
+    "zawya.com", "benzinga.com", "finance.yahoo.com", "investing.com", "seekingalpha.com", "fool.com",
+    "medium.com", "substack.com/p/sponsored", "blogspot.com", "wordpress.com", "tumblr.com", "patreon.com"
+  ]
+}

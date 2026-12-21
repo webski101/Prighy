@@ -1,0 +1,251 @@
+import { describe, expect, it } from "vitest";
+import { baitReason } from "../scripts/ingest/gate/bait";
+import { isBlocked, loadBlocklist } from "../scripts/ingest/gate/blocklist";
+import { cluster, isNearDuplicate, jaccard, normalizeTitle, titleTokens } from "../scripts/ingest/gate/dedupe";
+import { freshnessReason } from "../scripts/ingest/gate/freshness";
+import { rulesJudge, defaultPassItOn } from "../scripts/ingest/gate/rules";
+import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
+import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
+import { sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
+import { score } from "../scripts/ingest/gate/score";
+import { buildEdition, checkEdition } from "../scripts/ingest/edition";
+import { makeSlug } from "../scripts/ingest/store";
+import { cleanGdeltTitle, pickCountries } from "../scripts/ingest/sources/gdelt";
+import { keywordKind, resolveUri } from "../scripts/ingest/sources/poidh";
+import { safePublicUrl, pageInfo } from "../scripts/ingest/sources/submissions";
+import type { Story } from "../lib/types";
+
+describe("bait regex", () => {
+  it.each([
+    ["You won't believe what this dog did", "you won't believe"],
+    ["This reunion will make you cry", "will make you cry"],
+    ["The internet is losing it over this baby otter", "internet is losing it"],
+    ["Teacher's kind gesture goes viral", "goes viral"],
+    ["7 reasons to feel hopeful this week", "listicle"],
+    ["12 ways cities are getting greener", "listicle"],
+    ["Amazing!! Town saves its library!", "exclamation"],
+    ["VILLAGE BUILDS ITS OWN SOLAR GRID IN RECORD TIME", "ALL-CAPS"],
+  ])("rejects %s", (title, why) => {
+    expect(baitReason(title)).toMatch(new RegExp(why, "i"));
+  });
+
+  it.each([
+    "Kenya's mangrove restoration passes 1 million trees",
+    "NASA and UN team map clean water access in Chad",
+    "Bogotá took back its streets with paint and plants",
+    "Volunteers rebuild a flooded library in 3 weeks",
+    "WHO certifies Georgia malaria-free!",
+  ])("accepts %s", (title) => {
+    expect(baitReason(title)).toBeNull();
+  });
+});
+
+describe("blocklist", () => {
+  const list = loadBlocklist();
+  it("blocks PR wires and their subdomains", () => {
+    for (const d of ["prnewswire.com", "www.businesswire.com", "globenewswire.com", "accesswire.com", "einpresswire.com", "prweb.com", "newswire.com", "uk.prnewswire.com"]) {
+      expect(isBlocked(d, list)).toBe(true);
+    }
+  });
+  it("blocks content farms", () => {
+    expect(isBlocked("boredpanda.com", list)).toBe(true);
+    expect(isBlocked("msn.com", list)).toBe(true);
+  });
+  it("does not block real outlets or lookalikes", () => {
+    for (const d of ["goodnewsnetwork.org", "bbc.co.uk", "mongabay.com", "notprnewswire.com"]) expect(isBlocked(d, list)).toBe(false);
+  });
+});
+
+describe("dedupe", () => {
+  it("canonicalizes URLs: strips utm_*, fbclid, www, fragments, trailing slash", () => {
+    expect(canonicalUrl("http://www.Example.com/story/?utm_source=x&utm_medium=y&id=3&fbclid=abc#top")).toBe("https://example.com/story?id=3");
+    expect(canonicalUrl("https://example.com/a/")).toBe(canonicalUrl("https://example.com/a?utm_campaign=z"));
+  });
+  it("finds registrable domains", () => {
+    expect(registrableDomain("https://news.bbc.co.uk/x")).toBe("bbc.co.uk");
+    expect(registrableDomain("https://www.theguardian.com/a")).toBe("theguardian.com");
+    expect(registrableDomain("news.mongabay.com")).toBe("mongabay.com");
+    expect(registrableDomain("https://punchng.com.ng/x")).toBe("punchng.com.ng");
+  });
+  it("normalizes titles and drops trailing outlet names", () => {
+    expect(normalizeTitle("Turtles Return to Bali Beach! - Good News Network")).toBe("turtles return to bali beach");
+  });
+  it("Jaccard >= 0.6 clusters near-duplicates, not different stories", () => {
+    const a = "Rwanda plants 10 million trees in national restoration drive";
+    const b = "Rwanda plants 10 million trees in a national restoration drive this year";
+    const c = "Chile opens new marine reserve to protect blue whales";
+    expect(jaccard(titleTokens(a), titleTokens(b))).toBeGreaterThanOrEqual(0.6);
+    expect(isNearDuplicate(a, b)).toBe(true);
+    expect(isNearDuplicate(a, c)).toBe(false);
+    const items = [a, c, b].map((t, i) => ({ title: t, canonical: `https://x${i}.com/a` }));
+    expect(cluster(items)).toEqual([[0, 2], [1]]);
+  });
+  it("clusters identical canonical URLs even with different titles", () => {
+    const items = [
+      { title: "One", canonical: "https://a.com/x" },
+      { title: "Totally different", canonical: "https://a.com/x" },
+    ];
+    expect(cluster(items)).toEqual([[0, 1]]);
+  });
+});
+
+describe("freshness", () => {
+  const now = new Date("2026-12-21T12:00:00Z");
+  it("accepts stories from the last 7 days", () => {
+    expect(freshnessReason("2026-12-20T08:00:00Z", now)).toBeNull();
+    expect(freshnessReason("2026-12-15T12:00:00Z", now)).toBeNull();
+  });
+  it("rejects old, future, missing and garbage dates", () => {
+    expect(freshnessReason("2026-12-10T00:00:00Z", now)).toMatch(/older than 7 days/);
+    expect(freshnessReason("2026-12-25T00:00:00Z", now)).toMatch(/future/);
+    expect(freshnessReason("", now)).toMatch(/no publish date/);
+    expect(freshnessReason("yesterday-ish", now)).toMatch(/unparsable/);
+  });
+});
+
+describe("rules-only fallback", () => {
+  it("accepts curated headlines with a positive keyword and assigns a category", () => {
+    const v = rulesJudge("Volunteers plant 5,000 mangroves along Kenya's coast");
+    expect(v.pass).toBe(true);
+    expect(v.category).toBe("kindness");
+    expect(v.country).toBe("KE");
+  });
+  it("rejects negative or commercial headlines even with positive words", () => {
+    expect(rulesJudge("Volunteers rescued after flood kills 12").pass).toBe(false);
+    expect(rulesJudge("Solar panels 40% off in holiday sale").pass).toBe(false);
+  });
+  it("rejects headlines with no positive keyword", () => {
+    expect(rulesJudge("Quarterly earnings beat expectations").pass).toBe(false);
+  });
+  it("default pass-it-on actions end with the poidh tagline", () => {
+    expect(defaultPassItOn("environment").description).toMatch(/pics or it didn't happen$/);
+  });
+});
+
+describe("LLM verdict handling", () => {
+  const base = {
+    id: "a1", is_real_event: true, is_positive: true, manufactured: "none", category: "environment", country: "ke",
+    summary: "Coastal communities restored mangroves.", confidence: 0.82,
+    pass_it_on: { title: "Plant something local", description: "Plant a native shrub with a neighbor's permission" },
+  };
+  it("publishes only real, positive, unmanufactured, confident items", () => {
+    const v = sanitizeVerdict(base)!;
+    expect(v.country).toBe("KE");
+    expect(v.pass_it_on.description).toBe("Plant a native shrub with a neighbor's permission. pics or it didn't happen");
+    expect(verdictPasses(v)).toBeNull();
+    expect(verdictPasses({ ...v, manufactured: "corporate_pr" })).toMatch(/manufactured/);
+    expect(verdictPasses({ ...v, confidence: 0.69 })).toMatch(/low confidence/);
+    expect(verdictPasses({ ...v, is_positive: false })).toMatch(/not positive/);
+    expect(verdictPasses({ ...v, is_real_event: false })).toMatch(/not a real event/);
+  });
+  it("blanks unsafe pass-it-on actions (minors, money to strangers)", () => {
+    const v = sanitizeVerdict({ ...base, pass_it_on: { title: "Help kids", description: "Send money to a family via Venmo" } })!;
+    expect(v.pass_it_on.title).toBe("");
+  });
+  it("rejects malformed verdicts", () => {
+    expect(sanitizeVerdict({ ...base, manufactured: "maybe" })).toBeNull();
+    expect(sanitizeVerdict({ ...base, category: "sports" })).toBeNull();
+  });
+});
+
+describe("primary sources", () => {
+  it("detects .gov, .edu, doi and NGO links but not the outlet itself", () => {
+    const html = `<a href="https://doi.org/10.1038/x">paper</a> <a href="https://www.nih.gov/news">nih</a>
+      <a href="https://example.com/other">x</a> <a href="/local">l</a> <a href="https://www.unicef.org/press/1">u</a>
+      <a href="https://data.gov.uk/dataset/abc">uk</a>`;
+    const out = extractPrimarySources(html, "https://example.com/story");
+    expect(out).toContain("https://doi.org/10.1038/x");
+    expect(out).toContain("https://www.nih.gov/news");
+    expect(out).toContain("https://www.unicef.org/press/1");
+    expect(out).toContain("https://data.gov.uk/dataset/abc");
+    expect(out.some((u) => u.includes("example.com"))).toBe(false);
+    expect(isPrimaryHost("stanford.edu")).toBe(true);
+    expect(isPrimaryHost("ox.ac.uk")).toBe(true);
+    expect(isPrimaryHost("govtech.com")).toBe(false);
+  });
+});
+
+describe("score, slug, edition", () => {
+  const now = new Date("2026-12-21T12:00:00Z");
+  it("rewards corroboration, primary sources, tier and recency", () => {
+    const a = score({ outlets: 3, primary: 1, tier: 3, publishedAt: "2026-12-21T10:00:00Z", now });
+    const b = score({ outlets: 1, primary: 0, tier: 1, publishedAt: "2026-12-16T10:00:00Z", now });
+    expect(a).toBeGreaterThan(b);
+  });
+  it("makes short, readable, stable slugs", () => {
+    const s1 = makeSlug("Kenya's mangroves are coming back, thanks to villagers", "https://a.com/x", "env-ke");
+    expect(s1).toMatch(/^kenyas-mangroves-are-coming-back-thanks-to-[0-9a-f]{5}$/);
+    expect(makeSlug("Kenya's mangroves are coming back, thanks to villagers", "https://a.com/x", "env-ke")).toBe(s1);
+    expect(makeSlug("قرية تزرع ألف شجرة", "https://b.com/y", "environment-eg")).toMatch(/^environment-eg-[0-9a-f]{5}$/);
+  });
+  it("builds a diverse 7-story edition", () => {
+    const mk = (i: number, country: string, category: Story["category"], s: number) =>
+      ({ slug: `s${i}`, country, category, score: s }) as Story;
+    const pool = [
+      mk(1, "US", "science", 10), mk(2, "US", "science", 9.9), mk(3, "US", "health", 9.8), mk(4, "GB", "science", 9.7),
+      mk(5, "FR", "science", 9.6), mk(6, "KE", "animals", 5), mk(7, "NG", "community", 4), mk(8, "IN", "kindness", 3),
+      mk(9, "AU", "environment", 2), mk(10, "BR", "innovation", 1),
+    ];
+    const { stories, relaxed } = buildEdition(pool);
+    expect(stories).toHaveLength(7);
+    expect(relaxed).toBe(false);
+    const c = checkEdition(stories);
+    expect(c.continents).toBeGreaterThanOrEqual(4);
+    expect(c.categories).toBeGreaterThanOrEqual(3);
+    expect(stories.filter((s) => s.country === "US")).toHaveLength(2);
+  });
+});
+
+describe("sources", () => {
+  it("cleans GDELT's spaced punctuation", () => {
+    expect(cleanGdeltTitle("Nigeria : Firm Donates $6 . 16 Million , Three Aircraft")).toBe("Nigeria: Firm Donates $6.16 Million, Three Aircraft");
+  });
+  it("rotates 8 distinct countries, biased to quiet ones", () => {
+    const picks = pickCountries(3, { US: 50, GB: 40 });
+    expect(new Set(picks.map((p) => p.iso)).size).toBe(8);
+    let quiet = 0;
+    for (let r = 0; r < 20; r++) quiet += pickCountries(r, {}).filter((c) => c.quiet).length;
+    expect(quiet / 160).toBeGreaterThan(0.6);
+  });
+  it("classifies poidh kindness bounties by keyword", () => {
+    expect(keywordKind("Clean a local green space", "pick up litter in a park")).toBe(true);
+    expect(keywordKind("Random Act of Kindness - IRL Photo Bounty", "")).toBe(true);
+    expect(keywordKind("Best poidh Meme", "make a meme")).toBe(false);
+    expect(keywordKind("Build a Christmas theme", "snowflakes")).toBe(false);
+  });
+  it("resolves ipfs:// and ar:// token URIs", () => {
+    expect(resolveUri("ipfs://bafy123/1.json")).toBe("https://ipfs.io/ipfs/bafy123/1.json");
+    expect(resolveUri("ar://abc")).toBe("https://arweave.net/abc");
+  });
+  it("only accepts public http(s) submission URLs", () => {
+    expect(safePublicUrl("https://example.org/a")).toBe("https://example.org/a");
+    for (const u of ["http://localhost:3000", "http://127.0.0.1/x", "file:///etc/passwd", "https://user:pw@x.com", "javascript:alert(1)"]) {
+      expect(safePublicUrl(u)).toBeNull();
+    }
+  });
+  it("reads title, site and date from page meta", () => {
+    const i = pageInfo(`<meta property="og:title" content="Town &amp; gown plant trees"><meta property="og:site_name" content="Local News">
+      <meta property="article:published_time" content="2026-12-20T09:00:00Z"><title>x</title>`);
+    expect(i).toMatchObject({ title: "Town & gown plant trees", site: "Local News", publishedAt: "2026-12-20T09:00:00.000Z" });
+  });
+});
+
+describe("rules-only fallback is conservative", () => {
+  it.each([
+    "Host gifts, decoded: gifts to bring and gifts to ditch this season",
+    "Rising seas are quietly swallowing thousands of acres of American farmland",
+    "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+    "Scientists may have found a way to stop Parkinson's in its tracks",
+    "Why do some people develop an irregular heartbeat 40 years too early?",
+    "Good News in History, December 20",
+  ])("refuses %s", (t) => {
+    expect(rulesJudge(t).pass).toBe(false);
+  });
+  it.each([
+    "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+    "Critically-Endangered Crocodile Reintroduction Celebrated as 'Miracle on the Orinoco'",
+    "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
+  ])("accepts %s", (t) => {
+    expect(rulesJudge(t).pass).toBe(true);
+  });
+});
