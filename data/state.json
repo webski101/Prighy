@@ -648,9 +648,10 @@
   641
  ],
  "lastEditionDate": "2026-12-21",
- "gdeltRound": 7,
+ "gdeltRound": 8,
  "seen": {
   "1989790723": "2026-12-21",
+  "2509556271": "2026-12-21",
   "3560197888": "2026-12-21",
   "7ae6f5b178": "2026-12-21",
   "3de2b6f09f": "2026-12-21",
@@ -874,20 +875,39 @@
   "0639e98664": "2026-12-21",
   "f249588eee": "2026-12-21",
   "5e6db84b4c": "2026-12-21",
-  "c3e2a03e93": "2026-12-21"
+  "c3e2a03e93": "2026-12-21",
+  "1b03eddb57": "2026-12-21",
+  "ee8c64bd7d": "2026-12-21",
+  "cbd19fbb14": "2026-12-21",
+  "d780776743": "2026-12-21",
+  "44cfa5f45b": "2026-12-21",
+  "77ef98246c": "2026-12-21",
+  "6dd560da71": "2026-12-21",
+  "d9c1b4b73f": "2026-12-21",
+  "968e91e349": "2026-12-21",
+  "43f2758848": "2026-12-21",
+  "1fafb31aa6": "2026-12-21",
+  "d7efc7299e": "2026-12-21",
+  "a844a3fc60": "2026-12-21",
+  "7c360eb888": "2026-12-21",
+  "13076004b8": "2026-12-21",
+  "f34d141322": "2026-12-21",
+  "638580e3a6": "2026-12-21",
+  "c888ba628a": "2026-12-21",
+  "c829e6616f": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T22:11:08.072Z",
-  "durationSec": 340,
+  "at": "2026-12-21T22:18:17.888Z",
+  "durationSec": 350,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "Good News Network": 50,
-   "Reasons to be Cheerful": 10,
-   "Good Good Good": 100,
    "The Optimist Daily": 10,
+   "Good News Network": 50,
+   "Good Good Good": 100,
+   "Reasons to be Cheerful": 10,
    "Mongabay": 32,
-   "ScienceDaily": 60,
    "Fix the News": 20,
+   "ScienceDaily": 60,
    "gdelt": 0,
    "submissions": 1
   },
@@ -896,20 +916,20 @@
   ],
   "gdelt": [
    {
-    "country": "PE+VN+PL+TJ+SK+SD",
-    "status": "bad response: Invalid/Unsupported Country.\n",
+    "country": "BS+SS+SI+CV+VE",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "HR+BI",
-    "status": "ok",
+    "country": "TM+JO+KH",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    }
   ],
   "candidates": 283,
-  "published": 15,
+  "published": 6,
   "merged": 0,
-  "rejected": 20,
+  "rejected": 9,
   "submissions": 1,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },

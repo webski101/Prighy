@@ -3493,5 +3493,270 @@
    ]
   },
   "score": 7
+ },
+ {
+  "slug": "how-a-maasai-womens-finance-group-turned-25095",
+  "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+  "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+  "source": "Conservation news",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-21T19:27:20.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": "TZ",
+  "category": "environment",
+  "summary": "A Maasai women's collective in Tanzania shifted focus to grassland rehabilitation to combat droughts and protect their communities against severe livestock losses.",
+  "passItOn": {
+   "title": "Plant native vegetation locally",
+   "description": "Sow drought-resistant native plant seeds in your garden or community green space to help preserve local soil and moisture. pics or it didn't happen"
+  },
+  "origin": "community",
+  "issue": 1,
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Conservation news",
+    "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+    "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://link.springer.com/article/10.1007/s42452-020-04111-0",
+    "https://achpr.au.int/index.php/en/news/press-releases/2026-12-04/human-rights-situation-maasai-indigenous-peoples",
+    "https://doi.org/10.1007/s42452-020-04111-0",
+    "https://doi.org/10.66709/news-340053"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.95
+ },
+ {
+  "slug": "how-bogota-took-back-its-streets-with-13076",
+  "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+  "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+  "source": "Reasons to be Cheerful",
+  "domain": "reasonstobecheerful.world",
+  "publishedAt": "2026-12-21T08:00:20.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": "CO",
+  "category": "community",
+  "summary": "Bogotá redesigned neighborhood intersections using colorful street paint and plants to slow down traffic and make roads safer for pedestrians.",
+  "passItOn": {
+   "title": "Advocate for pedestrian safety",
+   "description": "Attend your local municipal council meeting or submit a proposal to install traffic-calming street art or planters in your neighborhood. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "reasonstobecheerful.world",
+    "source": "Reasons to be Cheerful",
+    "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+    "title": "How Bogotá Took Back Its Streets With Paint and Plants"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/administracion-distrital-hizo-entrega-de-primer-barrio-vital-de-bogota",
+    "https://www.worldbank.org/en/news/press-release/2021/09/23/city-climate-finance-gap-fund-completes-first-year-of-operation-with-support-to-33-cities",
+    "https://bogota.gov.co/mi-ciudad/habitat/revitaliza-tu-barrio-llega-la-localidad-de-barrios-unidos-en-bogota",
+    "https://www.movilidadbogota.gov.co/plan-de-movilidad-sostenible-y-segura",
+    "https://bogota.gov.co/mi-ciudad/movilidad/revitalizacion-urbana-en-bogota-casos-san-felipe-y-bosa-el-porvenir",
+    "https://doi.org/10.1016/j.cstp.2023.101124"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.74
+ },
+ {
+  "slug": "singing-amazon-driver-receives-more-than-5-f34d1",
+  "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+  "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-21T16:40:35.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "An Amazon delivery driver in Georgia received over five thousand dollars in donations from community members after a video of his carol singing spread online.",
+  "passItOn": {
+   "title": "Set out treats for delivery drivers",
+   "description": "Place a basket of packaged snacks and drinks on your front porch to show appreciation for local delivery drivers. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+    "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.9
+ },
+ {
+  "slug": "barbers-custom-hairpieces-help-over-200-kids-63858",
+  "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
+  "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-21T16:30:17.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": "BR",
+  "category": "kindness",
+  "summary": "A barber in São Paulo has crafted custom hair prosthetics for more than two hundred youths recovering from severe burns and hair loss conditions.",
+  "passItOn": {
+   "title": "Support hair donation organizations",
+   "description": "Research local charities that provide free wigs to people experiencing medical hair loss and donate hair or support their mission. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+    "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.al.sp.gov.br/noticia/?id=506623"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.9
+ },
+ {
+  "slug": "eating-walnuts-can-lower-cholesterol-alzheimers-risk-c888b",
+  "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+  "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-20T17:21:55.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": "US",
+  "category": "health",
+  "summary": "A Harvard study revealed that frequent consumption of walnuts promotes gut microbes associated with a reduced risk of diabetes.",
+  "passItOn": {
+   "title": "Incorporate walnuts into a meal",
+   "description": "Add a handful of raw walnuts to your morning cereal, oatmeal, or salad. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+    "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://gut.bmj.com/content/early/2026/12/07/gutjnl-2026-339515",
+    "https://hsph.harvard.edu/news/tree-nuts-linked-to-lower-diabetes-risk/"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.48
+ },
+ {
+  "slug": "seasons-greetings-earthlings-nasa-unveils-reindeer-angel-c829e",
+  "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+  "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-20T19:26:50.000Z",
+  "firstSeenAt": "2026-12-21T22:18:17.888Z",
+  "country": null,
+  "category": "science",
+  "summary": "NASA released telescope images showing four distant star-forming regions that resemble traditional holiday shapes.",
+  "passItOn": {
+   "title": "Stargaze tonight",
+   "description": "Spend twenty minutes outside on a clear night observing local constellations with your naked eye or binoculars. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+    "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://chandra.harvard.edu/photo/2026/winter/"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.52
  }
 ]
