@@ -196,14 +196,14 @@ export function verdictPasses(v: JudgeVerdict): string | null {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Picks the configured model if the provider lists it, else a small fallback. Null = provider unusable. */
+/** Models this provider can serve us, best first. Empty = provider unusable. */
 async function pickModels(p: Provider): Promise<string[]> {
   let res: Response;
   try {
     res = await fetch(p.catalog, { headers: { Authorization: `Bearer ${p.token}`, Accept: "application/json" }, signal: AbortSignal.timeout(15_000) });
   } catch (e) {
     log(`judge: ${p.name} catalog unreachable (${(e as Error).message})`);
-    return null;
+    return [];
   }
   const text = await res.text();
   let json: unknown;
@@ -211,11 +211,11 @@ async function pickModels(p: Provider): Promise<string[]> {
     json = JSON.parse(text);
   } catch {
     log(`judge: ${p.name} catalog did not return JSON (HTTP ${res.status}: ${text.slice(0, 40).trim()}): provider unavailable`);
-    return null;
+    return [];
   }
   if (!res.ok) {
     log(`judge: ${p.name} refused the key: HTTP ${res.status} ${text.replace(/\s+/g, " ").slice(0, 200)}`);
-    return null;
+    return [];
   }
   const models = rankModels(p.parseCatalog(json), process.env.MODEL);
   if (!models.length) log(`judge: no suitable model in the ${p.name} catalog`);
