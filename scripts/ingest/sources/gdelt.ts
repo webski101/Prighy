@@ -154,15 +154,25 @@ export async function fetchGdelt(countries: Country[]) {
   const items: Candidate[] = [];
   const report: { country: string; status: string; items: number }[] = [];
   const deadline = Date.now() + BUDGET_MS;
-  for (const [i, group] of groupCountries(countries).entries()) {
+  const queue = groupCountries(countries);
+  let first = true;
+  for (let group = queue.shift(); group; group = queue.shift()) {
     const isos = group.map((c) => c.iso).join("+");
     if (Date.now() > deadline) {
       report.push({ country: isos, status: "skipped: GDELT time budget used up", items: 0 });
       continue;
     }
-    if (i > 0) await sleep(GAP_MS);
+    if (!first) await sleep(GAP_MS);
+    first = false;
     try {
       const r = await fetchGroup(group);
+      if (/unsupported country/i.test(r.status) && group.length > 1) {
+        // GDELT rejects the whole query for one name it doesn't know: split to isolate it
+        const mid = Math.ceil(group.length / 2);
+        queue.push(group.slice(0, mid), group.slice(mid));
+        log(`gdelt: ${isos}: unknown country name in the group, splitting`);
+        continue;
+      }
       items.push(...r.items);
       report.push({ country: isos, status: r.status, items: r.items.length });
       log(`gdelt: ${group.map((c) => c.name).join(", ")}: ${r.status}, ${r.items.length} items`);

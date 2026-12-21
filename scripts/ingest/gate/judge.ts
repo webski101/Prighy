@@ -277,7 +277,7 @@ export async function createJudge(): Promise<Judge | null> {
     calls++;
     deadline ||= Date.now() + JUDGE_BUDGET_MS;
     // room to back off, drop the schema, and move through the spare models
-    for (let attempt = 0, waits = 0; attempt < 10; attempt++) {
+    for (let attempt = 0, waits = 0; attempt < 30; attempt++) {
       if (Date.now() > deadline) throw new Error("time budget used up");
       const body = {
         model,
@@ -309,7 +309,7 @@ export async function createJudge(): Promise<Judge | null> {
       if ([404, 429, 500, 503].includes(res.status)) {
         const why = (await res.text()).replace(/\s+/g, " ");
         const daily = /per ?day|limit: 0\b/i.test(why);
-        if (res.status !== 404 && !daily && waits < 2) {
+        if (res.status !== 404 && !daily && waits < (models.at(-1) === model ? 3 : 1)) {
           waits++;
           const wait = Math.min(Number(res.headers.get("retry-after")) || Number(/retry in (\d+)/i.exec(why)?.[1]) || 15 * waits, 60);
           log(`judge: ${model} HTTP ${res.status}, waiting ${wait}s`);
@@ -351,12 +351,14 @@ export async function createJudge(): Promise<Judge | null> {
     ask,
     async judge(items) {
       const out = new Map<string, JudgeVerdict>();
-      for (let i = 0; i < items.length; i += BATCH_SIZE) {
+      const queue: { batch: JudgeInput[]; retry: boolean }[] = [];
+      for (let i = 0; i < items.length; i += BATCH_SIZE) queue.push({ batch: items.slice(i, i + BATCH_SIZE), retry: false });
+      for (let job = queue.shift(); job; job = queue.shift()) {
+        const { batch, retry } = job;
         if (calls >= MAX_CALLS) {
-          log(`judge: budget reached, ${items.length - i} items left unjudged`);
+          log(`judge: budget reached, ${[job, ...queue].reduce((n, q) => n + q.batch.length, 0)} items left unjudged`);
           break;
         }
-        const batch = items.slice(i, i + BATCH_SIZE);
         const user = JSON.stringify(
           batch.map((b) => ({
             id: b.id,
@@ -373,7 +375,9 @@ export async function createJudge(): Promise<Judge | null> {
             if (v && batch.some((b) => b.id === v.id)) out.set(v.id, { ...v, model });
           }
         } catch (e) {
-          log(`judge: batch failed: ${(e as Error).message}`);
+          log(`judge: batch failed: ${(e as Error).message}${retry ? "" : ", will retry once"}`);
+          // a later batch may have found a model that answers
+          if (!retry) queue.push({ batch, retry: true });
         }
       }
       return out;

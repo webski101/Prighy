@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { baitReason } from "../scripts/ingest/gate/bait";
 import { isBlocked, loadBlocklist } from "../scripts/ingest/gate/blocklist";
 import { cluster, isNearDuplicate, jaccard, normalizeTitle, titleTokens } from "../scripts/ingest/gate/dedupe";
@@ -6,7 +6,7 @@ import { freshnessReason } from "../scripts/ingest/gate/freshness";
 import { rulesJudge, defaultPassItOn } from "../scripts/ingest/gate/rules";
 import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
 import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
-import { describeKey, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
+import { createJudge, describeKey, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
 import { buildEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
@@ -300,5 +300,40 @@ describe("country detection", () => {
     ["Corridor connects Belgium-Sized Area of Jaguar Habitat", null],
   ])("%s -> %s", (t, iso) => {
     expect(findCountryInText(t)).toBe(iso);
+  });
+});
+
+describe("judge resilience", () => {
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+    vi.unstubAllEnvs();
+  });
+  it("moves past overloaded and out-of-quota models and loses no batch", async () => {
+    vi.useFakeTimers();
+    vi.stubEnv("LLM_API_KEY", "AIzaTest");
+    vi.stubEnv("LLM_BASE_URL", "");
+    vi.stubEnv("GITHUB_TOKEN", "");
+    vi.stubEnv("MODEL", "");
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      if (String(url).endsWith("/models")) return Response.json({ data: ["3.8-flash", "3.7-flash", "3.5-flash-lite"].map((m) => ({ id: `models/gemini-${m}` })) });
+      const body = JSON.parse(String(init!.body));
+      if (body.model === "gemini-3.8-flash") return new Response("overloaded", { status: 503 });
+      if (body.model === "gemini-3.7-flash") return new Response("Quota exceeded: GenerateRequestsPerDay", { status: 429 });
+      const items = JSON.parse(body.messages[1].content).map((i: { id: string }) => ({
+        id: i.id, is_real_event: true, is_positive: true, manufactured: "none", category: "science", country: null,
+        summary: "ok", confidence: 0.9, pass_it_on: { title: "t", description: "d" },
+      }));
+      return Response.json({ choices: [{ message: { content: JSON.stringify({ items }) } }] });
+    });
+    const run = (async () => {
+      const judge = (await createJudge())!;
+      const input = Array.from({ length: 20 }, (_, i) => ({ id: `i${i}`, title: "t", source: "s", domain: "d", publishedAt: "2026-12-21T00:00:00Z", snippet: "" }));
+      return judge.judge(input);
+    })();
+    await vi.advanceTimersByTimeAsync(5 * 60_000);
+    const out = await run;
+    expect(out.size).toBe(20);
+    expect(out.get("i0")!.model).toBe("gemini-3.5-flash-lite");
   });
 });
