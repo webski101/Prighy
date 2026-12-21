@@ -2,6 +2,7 @@ name: refresh
 
 on:
   schedule:
+    # hourly; GitHub only runs schedules from the default branch and may start them late
     - cron: "17 * * * *"
   workflow_dispatch:
 
