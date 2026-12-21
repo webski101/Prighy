@@ -2,8 +2,44 @@ import { CATEGORIES, MANUFACTURED, type Category, type Manufactured, type PassIt
 import { COUNTRY_BY_ISO } from "../../../lib/countries";
 import { log } from "../log";
 
-const ENDPOINT = "https://models.github.ai/inference/chat/completions";
-const CATALOG = "https://models.github.ai/catalog/models";
+/**
+ * Providers, in order:
+ *  1. Any OpenAI-compatible endpoint: LLM_API_KEY (+ LLM_BASE_URL, default Vercel AI Gateway).
+ *  2. GitHub Models with GITHUB_TOKEN (the original design; GitHub retired the service on 2026-07-30,
+ *     so this is probed and skipped when it doesn't answer with JSON).
+ * With neither, the pipeline uses the rules-only fallback.
+ */
+interface Provider {
+  name: string;
+  chat: string;
+  catalog: string;
+  token: string;
+  parseCatalog: (j: unknown) => string[];
+}
+
+function providers(): Provider[] {
+  const out: Provider[] = [];
+  if (process.env.LLM_API_KEY) {
+    const base = (process.env.LLM_BASE_URL || "https://ai-gateway.vercel.sh/v1").replace(/\/$/, "");
+    out.push({
+      name: new URL(base).hostname,
+      chat: `${base}/chat/completions`,
+      catalog: `${base}/models`,
+      token: process.env.LLM_API_KEY,
+      parseCatalog: (j) => ((j as { data?: { id: string }[] }).data ?? []).map((m) => m.id),
+    });
+  }
+  if (process.env.GITHUB_TOKEN) {
+    out.push({
+      name: "github-models",
+      chat: "https://models.github.ai/inference/chat/completions",
+      catalog: "https://models.github.ai/catalog/models",
+      token: process.env.GITHUB_TOKEN,
+      parseCatalog: (j) => (Array.isArray(j) ? (j as { id: string }[]).map((m) => m.id) : []),
+    });
+  }
+  return out;
+}
 const FALLBACKS = ["openai/gpt-4.1-mini", "openai/gpt-4.1-nano", "openai/gpt-4o-mini", "openai/gpt-5-mini", "openai/gpt-5-nano"];
 
 export const BATCH_SIZE = 15;
@@ -38,7 +74,7 @@ export interface Judge {
   ask(system: string, user: string, schema: object): Promise<unknown>;
 }
 
-const SYSTEM = `You are the fact-minded editor of "Proof of Good", a news site that only publishes real, verifiable good news.
+const SYSTEM = `You are the fact-minded editor of "Prighy", a news site that only publishes real, verifiable good news.
 For each item decide, conservatively:
 - is_real_event: a concrete thing that actually happened (not an opinion piece, quiz, explainer, roundup, advice column, product review, or prediction).
 - is_positive: the event itself is genuinely good for people, animals or the planet (not merely "less bad", not a tragedy with a silver lining).
@@ -142,35 +178,52 @@ export function verdictPasses(v: JudgeVerdict): string | null {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function pickModel(token: string): Promise<string | null> {
+/** Picks the configured model if the provider lists it, else a small fallback. Null = provider unusable. */
+async function pickModel(p: Provider): Promise<string | null> {
   const wanted = process.env.MODEL || "openai/gpt-4.1-mini";
+  let res: Response;
   try {
-    const res = await fetch(CATALOG, {
-      headers: { Authorization: `Bearer ${token}`, Accept: "application/json" },
-      signal: AbortSignal.timeout(15_000),
-    });
-    if (!res.ok) throw new Error(`catalog HTTP ${res.status}`);
-    const list = (await res.json()) as { id: string }[];
-    const ids = new Set(list.map((m) => m.id));
-    if (ids.has(wanted)) return wanted;
-    const fb = FALLBACKS.find((m) => ids.has(m));
-    log(`judge: model ${wanted} not in catalog, falling back to ${fb ?? "none"}`);
-    return fb ?? null;
+    res = await fetch(p.catalog, { headers: { Authorization: `Bearer ${p.token}`, Accept: "application/json" }, signal: AbortSignal.timeout(15_000) });
   } catch (e) {
-    log(`judge: catalog check failed (${(e as Error).message}); trying ${wanted} directly`);
-    return wanted;
-  }
-}
-
-/** Returns a GitHub Models judge, or null when no token / no model is available (rules fallback). */
-export async function createJudge(): Promise<Judge | null> {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) {
-    log("judge: GITHUB_TOKEN not set, using rules-only fallback");
+    log(`judge: ${p.name} catalog unreachable (${(e as Error).message})`);
     return null;
   }
-  const model = await pickModel(token);
-  if (!model) return null;
+  const text = await res.text();
+  let json: unknown;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    log(`judge: ${p.name} catalog did not return JSON (HTTP ${res.status}: ${text.slice(0, 40).trim()}): provider unavailable`);
+    return null;
+  }
+  if (!res.ok) {
+    log(`judge: ${p.name} catalog HTTP ${res.status}`);
+    return null;
+  }
+  const ids = new Set(p.parseCatalog(json));
+  if (ids.has(wanted)) return wanted;
+  const fb = FALLBACKS.find((m) => ids.has(m));
+  log(`judge: model ${wanted} not in ${p.name} catalog, falling back to ${fb ?? "none"}`);
+  return fb ?? null;
+}
+
+/** Returns an LLM judge, or null when no provider is configured or reachable (rules fallback). */
+export async function createJudge(): Promise<Judge | null> {
+  let provider: Provider | null = null;
+  let model: string | null = null;
+  for (const p of providers()) {
+    model = await pickModel(p);
+    if (model) {
+      provider = p;
+      break;
+    }
+  }
+  if (!provider || !model) {
+    log("judge: no LLM provider available, using rules-only fallback");
+    return null;
+  }
+  const { chat: ENDPOINT, token } = provider;
+  log(`judge: using ${model} via ${provider.name}`);
 
   let calls = 0;
   let schemaMode: "json_schema" | "json_object" = "json_schema";
@@ -194,7 +247,6 @@ export async function createJudge(): Promise<Judge | null> {
           Authorization: `Bearer ${token}`,
           "Content-Type": "application/json",
           Accept: "application/json",
-          "X-GitHub-Api-Version": "2022-11-28",
         },
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(90_000),
@@ -211,7 +263,13 @@ export async function createJudge(): Promise<Judge | null> {
         continue;
       }
       if (!res.ok) throw new Error(`judge HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
-      const data = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+      const raw = await res.text();
+      let data: { choices?: { message?: { content?: string } }[] };
+      try {
+        data = JSON.parse(raw);
+      } catch {
+        throw new Error(`judge: non-JSON response (${raw.slice(0, 40).trim()})`);
+      }
       const content = data.choices?.[0]?.message?.content ?? "";
       return JSON.parse(content.replace(/^```(json)?|```$/g, "").trim());
     }

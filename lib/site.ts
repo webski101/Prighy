@@ -1,4 +1,4 @@
-export const SITE_NAME = "Proof of Good";
+export const SITE_NAME = "Prighy";
 export const TAGLINE = "Only good things, with receipts.";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://prighy.vercel.app").replace(/\/$/, "");
 export const REPO_URL = "https://github.com/webski101/prighy";

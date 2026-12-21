@@ -66,7 +66,25 @@ export interface Submission {
   problem?: string;
 }
 
+const LABELS: [string, string, string][] = [
+  ["submission", "c2410c", "Visitor-submitted story, judged by the hourly job"],
+  ["accepted", "15803d", "Passed the gate and was published"],
+  ["rejected", "6b6155", "Did not pass the gate"],
+];
+
+/** Create the labels the submission flow uses (422 = already exists). */
+async function ensureLabels() {
+  for (const [name, color, description] of LABELS) {
+    await gh(`/repos/${repo()}/labels`, { method: "POST", body: JSON.stringify({ name, color, description }) }).catch(() => undefined);
+  }
+}
+
 export async function fetchSubmissions(): Promise<Submission[]> {
+  if (!process.env.GITHUB_TOKEN) {
+    log("submissions: GITHUB_TOKEN not set, skipping");
+    return [];
+  }
+  await ensureLabels();
   let issues: { number: number; body: string | null; title: string; pull_request?: unknown }[];
   try {
     issues = (await gh(`/repos/${repo()}/issues?labels=submission&state=open&per_page=30`)) as typeof issues;

@@ -1,9 +1,10 @@
 /**
- * Proof of Good — hourly ingest.
+ * Prighy — hourly ingest.
  * Sources: curated RSS, GDELT DOC 2.0, poidh on Base, visitor submissions (GitHub issues).
  * Gate (fail-closed): dedupe → blocklist → bait → freshness → judge (LLM, or rules fallback) → link + primary-source check.
  * Run: npx tsx scripts/ingest.ts
  */
+import { EnvHttpProxyAgent, setGlobalDispatcher } from "undici";
 import { CATEGORY_STYLES } from "../lib/categories";
 import { COUNTRY_BY_ISO, countryName } from "../lib/countries";
 import { editionNumber, SITE_URL } from "../lib/site";
@@ -26,6 +27,9 @@ import { fetchAllFeeds, loadFeeds } from "./ingest/sources/rss";
 import { closeWithVerdict, fetchSubmissions, type Submission } from "./ingest/sources/submissions";
 import { day, defaultState, hash, listDaily, makeSlug, readJson, storiesByDay, writeJson } from "./ingest/store";
 import type { Candidate, RejectionRecord } from "./ingest/types";
+
+// Longer connect timeout than Node's 10s default (GDELT is slow to accept connections); honours HTTPS_PROXY when set.
+setGlobalDispatcher(new EnvHttpProxyAgent({ connect: { timeout: 30_000 }, headersTimeout: 60_000, bodyTimeout: 60_000 }));
 
 const started = Date.now();
 const now = new Date();
@@ -141,6 +145,36 @@ async function main() {
     for (const { rep } of reps) if (rep.origin === "rss") verdicts.set(hash(rep.canonical, 8), { rules: rulesJudge(rep.title, rep.snippet) });
   }
 
+  // ---- 4b. stories the rules-only judge published earlier get a real edit once an LLM is available ----
+  const removed = new Set<string>();
+  let upgraded = 0;
+  if (judge) {
+    const inFeed = new Map(rss.items.map((c) => [c.canonical, c]));
+    const room = Math.max(0, MAX_CALLS - 2 - judge.calls) * BATCH_SIZE;
+    const pending = index.filter((s) => s.receipts.judge === "rules" && inFeed.has(canonicalOf(s))).slice(0, room);
+    const out = await judge.judge(
+      pending.map((s) => ({ id: hash(canonicalOf(s), 8), title: s.title, source: s.source, domain: s.domain, publishedAt: s.publishedAt, snippet: inFeed.get(canonicalOf(s))!.snippet })),
+    );
+    for (const s of pending) {
+      const v = out.get(hash(canonicalOf(s), 8));
+      if (!v) continue;
+      const why = verdictPasses(v);
+      if (why) {
+        removed.add(s.slug);
+        reject(s, why);
+        continue;
+      }
+      Object.assign(s, { category: v.category, country: v.country, summary: v.summary, passItOn: v.pass_it_on.title ? v.pass_it_on : defaultPassItOn(v.category) });
+      Object.assign(s.receipts, {
+        judge: judgeName,
+        confidence: Math.round(v.confidence * 100) / 100,
+        checks: s.receipts.checks.map((c) => (c === "rules-judge" ? "llm-judge" : c)),
+      });
+      upgraded++;
+    }
+    if (pending.length) log(`re-judged ${out.size} rules-only stories: ${upgraded} kept, ${removed.size} removed`);
+  }
+
   // ---- 5. link + primary-source check, build stories ----------------------------------------
   const accepted: { rep: Candidate; members: Candidate[]; v: JudgeVerdict | null; category: Story["category"]; country: string | null }[] = [];
   for (const { rep, members } of reps) {
@@ -204,7 +238,7 @@ async function main() {
       firstSeenAt: now.toISOString(),
       country: iso,
       category,
-      summary: v?.summary || `A ${CATEGORY_STYLES[category].label.toLowerCase()} story reported by ${rep.source}${iso ? ` from ${countryName(iso)}` : ""}.`,
+      summary: v?.summary || `${CATEGORY_STYLES[category].label} news reported by ${rep.source}${iso ? ` (${countryName(iso)})` : ""}. Read the full story at the source.`,
       passItOn: pass,
       origin: rep.origin,
       ...(rep.issue ? { issue: rep.issue } : {}),
@@ -259,10 +293,11 @@ async function main() {
   // merged corroboration updates live in index; mirror them into their daily files
   const indexBySlug = new Map(index.map((s) => [s.slug, s]));
   for (const [d, list] of byDay) {
-    const updated = list.map((s) => indexBySlug.get(s.slug) ?? s);
+    const updated = list.filter((s) => !removed.has(s.slug)).map((s) => indexBySlug.get(s.slug) ?? s);
+    byDay.set(d, updated);
     writeJson(`stories/${d}.json`, updated);
   }
-  const allRecent = [...newStories, ...index];
+  const allRecent = [...newStories, ...index].filter((s) => !removed.has(s.slug));
   const nextIndex = [...new Map(allRecent.map((s) => [s.slug, s])).values()]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 500);
@@ -286,7 +321,7 @@ async function main() {
   });
 
   // morning edition: first run after 00:00 UTC
-  if (state.lastEditionDate !== today || !listDaily("editions").length) {
+  if (state.lastEditionDate !== today || !listDaily("editions").length || upgraded || removed.size) {
     let pool72 = nextIndex.filter((s) => now.getTime() - Date.parse(s.publishedAt) < 72 * 3_600_000);
     if (pool72.length < 20) pool72 = nextIndex.filter((s) => now.getTime() - Date.parse(s.publishedAt) < 7 * 86_400_000);
     if (pool72.length >= 1) {
@@ -356,7 +391,7 @@ function verdictComment(v: { accepted: boolean; reason: string; story?: Story })
   return [
     `🚫 **Not published** — ${v.reason}.`,
     "",
-    "Proof of Good only publishes real, recent (last 7 days), positive events from outlets that aren't PR wires, with headlines that aren't clickbait. Every story goes through the same gate; see " +
+    "Prighy only publishes real, recent (last 7 days), positive events from outlets that aren't PR wires, with headlines that aren't clickbait. Every story goes through the same gate; see " +
       `${SITE_URL}/about for the rules and ${SITE_URL}/filtered for what else was kept out today.`,
     "",
     "Thanks for submitting: feel free to send another.",

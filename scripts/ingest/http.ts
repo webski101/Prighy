@@ -1,5 +1,5 @@
 export const USER_AGENT =
-  "ProofOfGoodBot/1.0 (+https://github.com/webski101/prighy; good-news aggregator, reads headlines and links only)";
+  "PrighyBot/1.0 (+https://github.com/webski101/prighy; good-news aggregator, reads headlines and links only)";
 
 export async function fetchText(url: string, timeoutMs = 8000, accept = "*/*"): Promise<{ status: number; text: string; finalUrl: string }> {
   const res = await fetch(url, {

@@ -1,3 +1,4 @@
+import { EnvHttpProxyAgent, fetch as ufetch } from "undici";
 import { COUNTRIES, type Country } from "../../../lib/countries";
 import { canonicalUrl, registrableDomain } from "../gate/url";
 import { USER_AGENT } from "../http";
@@ -8,6 +9,9 @@ const API = "https://api.gdeltproject.org/api/v2/doc/doc";
 const KEYWORDS =
   '(volunteers OR donated OR rescued OR "clean water" OR planted OR restored OR breakthrough OR kindness OR reforestation OR "first ever" OR recovered OR graduates OR celebrates)';
 export const GAP_MS = 6_500;
+// GDELT's TLS handshake often takes ~10s, which is exactly Node's default connect timeout
+const TLS_TIMEOUT = { timeout: 30_000 };
+const dispatcher = new EnvHttpProxyAgent({ connect: TLS_TIMEOUT, requestTls: TLS_TIMEOUT });
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** mulberry32: tiny deterministic PRNG so rotation is reproducible per round */
@@ -76,11 +80,16 @@ interface GdeltArticle {
 
 async function fetchCountry(country: Country): Promise<{ items: Candidate[]; status: string }> {
   for (let attempt = 0; attempt <= 3; attempt++) {
-    let res: Response;
+    let res: Awaited<ReturnType<typeof ufetch>>;
     try {
-      res = await fetch(gdeltUrl(country), { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(30_000) });
+      res = await ufetch(gdeltUrl(country), { dispatcher, headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(45_000) });
     } catch (e) {
-      return { items: [], status: `error: ${(e as Error).message}` };
+      if (attempt === 0) {
+        await sleep(GAP_MS); // one retry for a dropped connection
+        continue;
+      }
+      const err = e as Error & { cause?: { code?: string; message?: string } };
+      return { items: [], status: `error: ${err.message}${err.cause ? ` (${err.cause.code ?? err.cause.message})` : ""}` };
     }
     if (res.status === 429) {
       if (attempt === 3) return { items: [], status: "429 (gave up after 3 retries)" };
