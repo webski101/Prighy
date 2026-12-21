@@ -937,13 +937,13 @@
   "e44374d4fb": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T21:42:10.526Z",
-  "durationSec": 303,
+  "at": "2026-12-21T21:48:27.803Z",
+  "durationSec": 3,
   "judge": "rules",
   "fetched": {
-   "Good News Network": 50,
-   "Reasons to be Cheerful": 10,
    "The Optimist Daily": 10,
+   "Reasons to be Cheerful": 10,
+   "Good News Network": 50,
    "Good Good Good": 100,
    "Mongabay": 32,
    "Fix the News": 20,
@@ -954,22 +954,11 @@
   "failedFeeds": [
    "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
-  "gdelt": [
-   {
-    "country": "SB+VE+UY+TJ+PY",
-    "status": "ok",
-    "items": 0
-   },
-   {
-    "country": "GN+QA+PE",
-    "status": "ok",
-    "items": 0
-   }
-  ],
+  "gdelt": [],
   "candidates": 283,
-  "published": 1,
+  "published": 0,
   "merged": 0,
-  "rejected": 1,
+  "rejected": 0,
   "submissions": 1,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
