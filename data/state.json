@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-21",
- "gdeltRound": 4,
+ "gdeltRound": 5,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -932,43 +932,45 @@
   "8a44f93053": "2026-12-21",
   "8628644534": "2026-12-21",
   "8acedd04fd": "2026-12-21",
-  "67764b7014": "2026-12-21"
+  "67764b7014": "2026-12-21",
+  "7f39eea2a3": "2026-12-21",
+  "e44374d4fb": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T20:10:28.479Z",
-  "durationSec": 291,
+  "at": "2026-12-21T21:42:10.526Z",
+  "durationSec": 303,
   "judge": "rules",
   "fetched": {
-   "The Optimist Daily": 10,
    "Good News Network": 50,
+   "Reasons to be Cheerful": 10,
+   "The Optimist Daily": 10,
    "Good Good Good": 100,
    "Mongabay": 32,
    "Fix the News": 20,
-   "Reasons to be Cheerful": 10,
    "ScienceDaily": 60,
    "gdelt": 0,
-   "submissions": 0
+   "submissions": 1
   },
   "failedFeeds": [
    "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
   "gdelt": [
    {
-    "country": "DO+BR+TD+RO+ET+YE",
-    "status": "429 (gave up after 3 retries)",
+    "country": "SB+VE+UY+TJ+PY",
+    "status": "ok",
     "items": 0
    },
    {
-    "country": "MT+AF",
-    "status": "429 (gave up after 3 retries)",
+    "country": "GN+QA+PE",
+    "status": "ok",
     "items": 0
    }
   ],
-  "candidates": 282,
-  "published": 0,
+  "candidates": 283,
+  "published": 1,
   "merged": 0,
-  "rejected": 0,
-  "submissions": 0,
+  "rejected": 1,
+  "submissions": 1,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
  "poidhJudge": "rules-2"

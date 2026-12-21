@@ -1750,5 +1750,45 @@
    ]
   },
   "score": 7.87
+ },
+ {
+  "slug": "a-potluck-brought-500-new-yorkers-together-e4437",
+  "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+  "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+  "source": "Good Good Good",
+  "domain": "goodgoodgood.co",
+  "publishedAt": "2026-12-21T20:32:00.000Z",
+  "firstSeenAt": "2026-12-21T21:42:10.526Z",
+  "country": null,
+  "category": "kindness",
+  "summary": "Kindness news reported by Good Good Good. Read the full story at the source.",
+  "passItOn": {
+   "title": "Do one quiet kind thing today",
+   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodgoodgood.co",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+    "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
  }
 ]
