@@ -8,7 +8,7 @@ import { USER_AGENT } from "../http";
 import { log } from "../log";
 
 const KIND =
-  /\b(donat\w*|clean(ing)? ?up|pick(ing)? up (litter|trash)|litter|plant(ing|ed)? (a |some )?(tree|trees|flowers|garden)|tree planting|volunteer\w*|feed(ing)? (the |a )?(homeless|hungry|unhoused|stray|birds|animals|neighbou?r)|food (bank|drive|pantry)|free meals?|hot meals?|soup kitchen|homeless|unhoused|shelter|random acts? of kindness|act of kindness|kindness|good deed|pay it forward|charity|elderly|nursing home|senior (center|home|citizen)|blood (drive|donation)|donate blood|recycl\w+|rescue\w*|adopt(ed|ing)? (a |an )?(pet|dog|cat|animal)|foster\w*|care packages?|(help|helping|helped) (a |an |your |the |local |someone|people|neighbou?r|stranger|elderly|homeless|community)|neighbou?rs?|thank(ing)? (a |your )?(nurse|teacher|doctor|firefighter|worker|veteran|volunteer)|community (garden|service|cleanup|fridge)|coat drive|clothing drive|warm clothes|gift(s|ing)? (to|for) (a |an )?(stranger|neighbou?r|homeless|child(ren)? in need|kids in need|family in need))\b/i;
+  /\b(donat\w*|clean(ing)? ?up|clean (a|the|your|our)|pick(ing)? up (litter|trash)|litter|plant(ing|ed)? (a |some )?(tree|trees|flowers|garden)|tree planting|volunteer\w*|feed(ing)? (the |a )?(homeless|hungry|unhoused|stray|birds|animals|neighbou?r)|food (bank|drive|pantry)|free meals?|hot meals?|soup kitchen|homeless|unhoused|shelter|random acts? of kindness|act of kindness|kindness|good deed|pay it forward|charity|elderly|nursing home|senior (center|home|citizen)|blood (drive|donation)|donate blood|recycl\w+|rescue\w*|adopt(ed|ing)? (a |an )?(pet|dog|cat|animal)|foster\w*|care packages?|(help|helping|helped) (a |an |your |the |local |someone|people|neighbou?r|stranger|elderly|homeless|community)|neighbou?rs?|thank(ing)? (a |your )?(nurse|teacher|doctor|firefighter|worker|veteran|volunteer)|community (garden|service|cleanup|fridge)|coat drive|clothing drive|warm clothes|gift(s|ing)? (to|for) (a |an )?(stranger|neighbou?r|homeless|child(ren)? in need|kids in need|family in need))\b/i;
 const NOT_KIND = /\b(prank|dare|drunk|drink|shots?|beer|nsfw|onlyfans|gamble|casino|bet|degen|meme ?coin|token launch|airdrop|shill|fight|tattoo|nude|naked|memes?|mint\w*|crypto|nft|midterms?|workflow|build (a|an|the)|key purchase|preach)\b/i;
 
 const CLASSIFY_SYSTEM = `You classify poidh bounties (people pay strangers to do something and post photo proof).
@@ -38,8 +38,11 @@ const CLASSIFY_SCHEMA = {
 };
 
 export function keywordKind(name: string, description: string): boolean {
-  const t = `${name} ${description}`;
-  return KIND.test(t) && !NOT_KIND.test(t);
+  if (NOT_KIND.test(`${name} ${description}`)) return false;
+  if (KIND.test(name)) return true;
+  // a passing mention isn't enough: the description has to be about it
+  const hits = new Set((description.match(new RegExp(KIND.source, "gi")) ?? []).map((h) => h.toLowerCase()));
+  return hits.size >= 2;
 }
 
 type BountyTuple = readonly [bigint, Address, string, string, bigint, Address, bigint, bigint];
@@ -95,6 +98,10 @@ export async function syncPoidh(state: State, prev: PoidhData | null, judge: Jud
     transport: http(process.env.BASE_RPC_URL || DEFAULT_BASE_RPC, { timeout: 20_000, retryCount: 2 }),
     batch: { multicall: { batchSize: 1024 * 64 } },
   });
+  const classifier = judge ? "llm" : "rules-2";
+  if (state.poidhJudge !== classifier && state.poidhJudge !== "llm") {
+    Object.assign(state, { poidhNextBountyId: 0, poidhKnownKindness: [], poidhNotKindness: [], poidhJudge: classifier });
+  }
   const contract = { address: POIDH_ADDRESS, abi: poidhAbi } as const;
 
   const [counter, minAmount, nftAddress] = await Promise.all([
@@ -234,7 +241,7 @@ export async function syncPoidh(state: State, prev: PoidhData | null, judge: Jud
   }
 
   // keep claims from earlier runs that we didn't re-read this time
-  for (const c of prev?.claims ?? []) if (!claims.some((x) => x.claimId === c.claimId)) claims.push(c);
+  for (const c of prev?.claims ?? []) if (known.has(c.bountyId) && !claims.some((x) => x.claimId === c.claimId)) claims.push(c);
   claims.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   open.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 

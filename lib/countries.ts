@@ -93,16 +93,33 @@ export function flag(iso: string | null | undefined): string {
   return String.fromCodePoint(...[...iso].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
 }
 
-/** Match a country by name inside free text (used by the rules-only judge). */
+/** Adjectives, cities and states that pin a headline to a country when its name isn't spelled out. */
+const PLACES: Record<string, string> = {
+  AU: "australian|outback|queensland|tasmania|sydney|melbourne", BD: "bangladeshi|dhaka", BE: "belgian|brussels|flanders", BO: "bolivian", BR: "brazilian|amazonas|sao paulo",
+  CA: "canadian|ontario|quebec|british columbia|toronto|vancouver", CH: "swiss|zurich", CL: "chilean", CN: "chinese|beijing|shanghai", CO: "colombian|bogota|orinoco",
+  CZ: "czech|prague", DE: "german|berlin|munich", DK: "danish|copenhagen", EC: "ecuadorian|galapagos", EG: "egyptian|cairo", ES: "spanish|barcelona|madrid",
+  FI: "finnish|helsinki", FR: "french|paris", GB: "uk|u\\.k\\.|britain|british|england|english|scotland|scottish|wales|welsh|london", GH: "ghanaian", GR: "greek|athens",
+  ID: "indonesian|sumatra|borneo|jakarta|bali", IE: "irish|dublin", IN: "indian|mumbai|delhi|kerala|bengaluru", IT: "italian|rome|venice|milan", JP: "japanese|tokyo|kyoto",
+  KE: "kenyan|nairobi", KR: "south korean|seoul", LK: "sri lankan", MX: "mexican|oaxaca|yucatan", MY: "malaysian", NG: "nigerian|lagos", NL: "dutch|amsterdam",
+  NO: "norwegian|oslo", NP: "nepali|nepalese|kathmandu", NZ: "maori|auckland|wellington", PE: "peruvian|lima", PH: "filipino|philippine|manila", PK: "pakistani|karachi",
+  PL: "polish|warsaw", PS: "palestinian|gaza", PT: "portuguese|lisbon", RW: "rwandan", SE: "swedish|stockholm", SN: "senegalese", TH: "thai|bangkok", TR: "turkish|istanbul",
+  TZ: "tanzanian|zanzibar", UA: "ukrainian|kyiv", UG: "ugandan", VN: "vietnamese|hanoi", ZA: "south african|cape town",
+  US: "u\\.s\\.|usa|us|american|americans|alabama|alaska|arizona|california|colorado|florida|hawaii|illinois|iowa|kansas|kentucky|louisiana|maryland|massachusetts|michigan|minnesota|missouri|montana|nevada|new jersey|new york|north carolina|ohio|oklahoma|oregon|pennsylvania|tennessee|texas|utah|vermont|wisconsin|wyoming|chicago|seattle",
+};
+const plain = (t: string) => t.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+const matcher = (alts: string, flags = "i") => new RegExp(`(^|[^\\p{L}])(${alts})(?![\\p{L}])`, `${flags}u`);
+const NAME_RE = COUNTRIES.map((c) => [c.iso, matcher(plain(c.name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))] as const);
+const PLACE_RE = Object.entries(PLACES).map(([iso, alts]) => [iso, matcher(alts)] as const);
+/** "us" the pronoun is not a country: only the capitalised form counts. */
+const US_PRONOUN = /\bus\b/g;
+
+/** Match a country by name, adjective, city or state inside free text (used by the rules-only judge). Earliest mention wins. */
 export function findCountryInText(text: string): string | null {
-  const t = ` ${text.toLowerCase()} `;
-  const aliases: Record<string, string> = {
-    " uk ": "GB", " britain": "GB", " england": "GB", " scotland": "GB", " wales": "GB", " u.s.": "US", " usa ": "US",
-    " america's": "US", " american ": "US", "new york": "US", "california": "US", "texas": "US",
-  };
-  for (const c of COUNTRIES) {
-    if (t.includes(` ${c.name.toLowerCase()}`)) return c.iso;
+  const t = plain(text).replace(US_PRONOUN, " ").replace(/\p{L}+-(sized?|based)\b/giu, " "); // "Belgium-sized" and "UK-based" say nothing about where
+  let best: { iso: string; at: number } | null = null;
+  for (const [iso, re] of [...NAME_RE, ...PLACE_RE]) {
+    const m = re.exec(t);
+    if (m && (!best || m.index < best.at)) best = { iso, at: m.index };
   }
-  for (const [k, v] of Object.entries(aliases)) if (t.includes(k)) return v;
-  return null;
+  return best?.iso ?? null;
 }

@@ -15,7 +15,7 @@ const POSITIVE: [RegExp, Category][] = [
 
 /** Words that make a rules-only judge refuse (it cannot read tone, so it stays conservative). */
 const NEGATIVE =
-  /\b(dead|death|deaths|dies|died|kill\w*|murder\w*|war|attack\w*|bomb\w*|shoot\w*|crash\w*|disaster|crisis|fraud|scam|arrest\w*|lawsuit|sued|threat\w*|warn\w*|fear\w*|collapse\w*|extinct|outbreak|flood\w*|wildfire|earthquake|abuse\w*|victim\w*|controvers\w*|trump|election|sponsored|partner content|deal|sale|% off|discount|buy now|alarm\w*|wary|worr\w*|concern\w*|risk\w*|swallow\w*|losing|loss|lost|memoriam|declin\w*|aging|ageing|dementia|pollut\w*|seized|traffick\w*|constraint\w*|struggl\w*|decoded|guide|tips|recipe|gift ideas|best .* (gifts|books|products))\b/i;
+  /\b(dead|death|deaths|dies|died|kill\w*|murder\w*|war|attack\w*|bomb\w*|shoot\w*|crash\w*|disaster|crisis|fraud|scam|arrest\w*|lawsuit|sued|threat\w*|warn\w*|fear\w*|collapse\w*|extinct|outbreak|flood\w*|wildfire|earthquake|abuse\w*|victim\w*|controvers\w*|trump|election|sponsored|partner content|deal|sale|% off|discount|buy now|alarm\w*|wary|worr\w*|concern\w*|risk\w*|swallow\w*|losing|loss|lost|memoriam|declin\w*|aging|ageing|dementia|pollut\w*|seized|traffick\w*|constraint\w*|struggl\w*|decoded|guide|tips|recipe|gift ideas|gift shopping|record low|falls?|linked to|odds|despite|lobbying|horoscope|astrology|illegal|cancer|deadly|toxin|escaped|disorder|lawmakers?|protest\w*|damage|deforestation|plastic pollution|fossil fuel\w*|fireball|penis|supplement|more good news|best .* (gifts|books|products))\b/i;
 
 /** Explainers, opinion and speculation are not events: the rules judge can't tell, so it refuses. */
 const NOT_AN_EVENT = /^(how|why|what|when|where|these|this is|here['’]s|here are|is |are |can |should |do |does |opinion|op-ed|good news in history|in memoriam)\b|\?$|\b(may|might|could|would)\b/i;
@@ -33,7 +33,7 @@ export function rulesJudge(title: string, snippet = ""): RulesVerdict {
   if (NOT_AN_EVENT.test(title.trim())) return { pass: false, reason: "rules: explainer, opinion or speculation" };
   const hit = POSITIVE.find(([re]) => re.test(title)) ?? POSITIVE.find(([re]) => re.test(text));
   if (!hit) return { pass: false, reason: "rules: no positive keyword" };
-  return { pass: true, category: hit[1], country: findCountryInText(text) };
+  return { pass: true, category: hit[1], country: findCountryInText(title) ?? findCountryInText(snippet) };
 }
 
 const DEFAULT_ACTIONS: Record<Category, PassItOn> = {

@@ -139,6 +139,8 @@ export interface State {
   poidhNextBountyId: number;
   poidhKnownKindness: number[];
   poidhNotKindness: number[];
+  /** who classified poidh bounties: a better judge (or stricter rules) triggers a full re-check */
+  poidhJudge?: string;
   lastEditionDate: string | null;
   gdeltRound: number;
   /** canonical-url hash -> ISO date first seen (pruned after 10 days) */

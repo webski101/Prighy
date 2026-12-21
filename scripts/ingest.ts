@@ -6,7 +6,7 @@
  */
 import { EnvHttpProxyAgent, setGlobalDispatcher } from "undici";
 import { CATEGORY_STYLES } from "../lib/categories";
-import { COUNTRY_BY_ISO, countryName } from "../lib/countries";
+import { COUNTRY_BY_ISO, countryName, findCountryInText } from "../lib/countries";
 import { editionNumber, SITE_URL } from "../lib/site";
 import type { Edition, Outlet, PoidhData, Rejection, State, Story } from "../lib/types";
 import { buildEdition } from "./ingest/edition";
@@ -148,10 +148,19 @@ async function main() {
   // ---- 4b. stories the rules-only judge published earlier get a real edit once an LLM is available ----
   const removed = new Set<string>();
   let upgraded = 0;
+  // the rules judge gets stricter over time: retract anything it published that it would refuse today
+  for (const s of index) {
+    if (s.receipts.judge !== "rules") continue;
+    const again = rulesJudge(s.title);
+    if (!again.pass && again.reason !== "rules: no positive keyword") {
+      removed.add(s.slug);
+      reject(s, again.reason!);
+    } else s.country = findCountryInText(s.title) ?? s.country;
+  }
   if (judge) {
     const inFeed = new Map(rss.items.map((c) => [c.canonical, c]));
     const room = Math.max(0, MAX_CALLS - 2 - judge.calls) * BATCH_SIZE;
-    const pending = index.filter((s) => s.receipts.judge === "rules" && inFeed.has(canonicalOf(s))).slice(0, room);
+    const pending = index.filter((s) => s.receipts.judge === "rules" && !removed.has(s.slug) && inFeed.has(canonicalOf(s))).slice(0, room);
     const out = await judge.judge(
       pending.map((s) => ({ id: hash(canonicalOf(s), 8), title: s.title, source: s.source, domain: s.domain, publishedAt: s.publishedAt, snippet: inFeed.get(canonicalOf(s))!.snippet })),
     );

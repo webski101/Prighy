@@ -14,6 +14,7 @@ import { cleanGdeltTitle, pickCountries } from "../scripts/ingest/sources/gdelt"
 import { keywordKind, resolveUri } from "../scripts/ingest/sources/poidh";
 import { safePublicUrl, pageInfo } from "../scripts/ingest/sources/submissions";
 import type { Story } from "../lib/types";
+import { findCountryInText } from "../lib/countries";
 
 describe("bait regex", () => {
   it.each([
@@ -238,6 +239,9 @@ describe("rules-only fallback is conservative", () => {
     "Scientists may have found a way to stop Parkinson's in its tracks",
     "Why do some people develop an irregular heartbeat 40 years too early?",
     "Good News in History, December 20",
+    "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+    "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+    "Your Positive Weekly Horoscope: 'Free Will Astrology' by Rob Brezsny",
   ])("refuses %s", (t) => {
     expect(rulesJudge(t).pass).toBe(false);
   });
@@ -247,5 +251,21 @@ describe("rules-only fallback is conservative", () => {
     "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
   ])("accepts %s", (t) => {
     expect(rulesJudge(t).pass).toBe(true);
+  });
+});
+
+describe("country detection", () => {
+  it.each([
+    ["Solar Panels Power Ohio Water Treatment Plant", "US"],
+    ["Prague shoppers snap up imperfect Christmas trees", "CZ"],
+    ["Afro-Brazilian sacred groves can help cities", "BR"],
+    ["How a Galápagos flycatcher is winning", "EC"],
+    ["The Traveling Museum of Palestinian Nature", "PS"],
+    ["Papua New Guinea protects a reef", "PG"],
+    ["A gift for all of us this winter", null],
+    ["Nigerian students build a clinic", "NG"],
+    ["Corridor connects Belgium-Sized Area of Jaguar Habitat", null],
+  ])("%s -> %s", (t, iso) => {
+    expect(findCountryInText(t)).toBe(iso);
   });
 });
