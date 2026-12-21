@@ -1750,5 +1750,23 @@
   "domain": "goodgoodgood.co",
   "reason": "judge: not positive",
   "at": "2026-12-21T22:18:17.888Z"
+ },
+ {
+  "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+  "domain": "sciencedaily.com",
+  "reason": "judge: not positive",
+  "at": "2026-12-21T22:26:04.466Z"
+ },
+ {
+  "title": "AI can predict your risk of death from just one photo of your face",
+  "domain": "sciencedaily.com",
+  "reason": "judge: not positive",
+  "at": "2026-12-21T22:26:04.466Z"
+ },
+ {
+  "title": "When the Amazon is your aquarium",
+  "domain": "mongabay.com",
+  "reason": "judge: not a real event",
+  "at": "2026-12-21T22:26:04.466Z"
  }
 ]

@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-21",
- "gdeltRound": 8,
+ "gdeltRound": 9,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -897,40 +897,40 @@
   "c829e6616f": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T22:18:17.888Z",
-  "durationSec": 350,
+  "at": "2026-12-21T22:26:04.466Z",
+  "durationSec": 237,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "The Optimist Daily": 10,
-   "Good News Network": 50,
-   "Good Good Good": 100,
    "Reasons to be Cheerful": 10,
+   "Good Good Good": 100,
+   "Good News Network": 50,
    "Mongabay": 32,
    "Fix the News": 20,
    "ScienceDaily": 60,
    "gdelt": 0,
-   "submissions": 1
+   "submissions": 0
   },
   "failedFeeds": [
    "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
   "gdelt": [
    {
-    "country": "BS+SS+SI+CV+VE",
+    "country": "LS+VE+VU+IT+AL+XK",
     "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "TM+JO+KH",
-    "status": "429 (gave up after 3 retries)",
+    "country": "TH+MR",
+    "status": "ok",
     "items": 0
    }
   ],
-  "candidates": 283,
-  "published": 6,
+  "candidates": 282,
+  "published": 0,
   "merged": 0,
-  "rejected": 9,
-  "submissions": 1,
+  "rejected": 3,
+  "submissions": 0,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
  "poidhJudge": "llm"
