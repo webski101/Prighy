@@ -1,0 +1,7 @@
+import { iconImage } from "@/lib/og";
+
+export const dynamic = "force-static";
+
+export function GET() {
+  return iconImage(1024);
+}
