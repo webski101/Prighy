@@ -60,6 +60,8 @@ const FALLBACKS = ["openai/gpt-4.1-mini", "openai/gpt-4.1-nano", "openai/gpt-4o-
 
 export const BATCH_SIZE = 15;
 export const MAX_CALLS = 12;
+/** Stop asking after this long, so a slow provider can't run the job into its time limit. Unjudged items wait for the next run. */
+const JUDGE_BUDGET_MS = 9 * 60_000;
 export const MIN_CONFIDENCE = 0.7;
 
 export interface JudgeInput {
@@ -267,23 +269,30 @@ export async function createJudge(): Promise<Judge | null> {
   };
 
   let calls = 0;
+  let deadline = 0;
   let schemaMode: "json_schema" | "json_object" = "json_schema";
 
   async function ask(system: string, user: string, schema: object): Promise<unknown> {
     if (calls >= MAX_CALLS) throw new Error("judge: call budget exhausted");
     calls++;
+    deadline ||= Date.now() + JUDGE_BUDGET_MS;
     // room to back off, drop the schema, and move through the spare models
     for (let attempt = 0, waits = 0; attempt < 10; attempt++) {
+      if (Date.now() > deadline) throw new Error("time budget used up");
       const body = {
         model,
         temperature: 0.1,
+        // Gemini Flash "thinks" by default, which is slow and not needed for this
+        ...(/^gemini-/.test(model) ? { reasoning_effort: "low" } : {}),
         messages: [
           { role: "system", content: system },
           { role: "user", content: user },
         ],
         response_format: schemaMode === "json_schema" ? { type: "json_schema", json_schema: schema } : { type: "json_object" },
       };
-      const res = await fetch(ENDPOINT, {
+      let res: Response;
+      try {
+        res = await fetch(ENDPOINT, {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,
@@ -291,8 +300,12 @@ export async function createJudge(): Promise<Judge | null> {
           Accept: "application/json",
         },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(90_000),
-      });
+        signal: AbortSignal.timeout(120_000),
+        });
+      } catch (e) {
+        if (nextModel(`did not answer (${(e as Error).message})`)) continue;
+        throw e;
+      }
       if ([404, 429, 500, 503].includes(res.status)) {
         const why = (await res.text()).replace(/\s+/g, " ");
         const daily = /per ?day|limit: 0\b/i.test(why);

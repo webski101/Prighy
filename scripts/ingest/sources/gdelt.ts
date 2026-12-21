@@ -11,7 +11,7 @@ const KEYWORDS = "(volunteers OR donated OR rescued OR restored OR planted OR ki
 export const MAX_QUERY = 250;
 export const GAP_MS = 6_500;
 /** GDELT is best-effort: past this, remaining countries wait for a later run. */
-const BUDGET_MS = 5 * 60_000;
+const BUDGET_MS = 3 * 60_000;
 // GDELT's TLS handshake often takes ~10s, which is exactly Node's default connect timeout
 const TLS_TIMEOUT = { timeout: 30_000 };
 const dispatcher = new EnvHttpProxyAgent({ connect: TLS_TIMEOUT, requestTls: TLS_TIMEOUT });

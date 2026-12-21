@@ -29,7 +29,7 @@ import { day, defaultState, hash, listDaily, makeSlug, readJson, storiesByDay, w
 import type { Candidate, RejectionRecord } from "./ingest/types";
 
 // Longer connect timeout than Node's 10s default (GDELT is slow to accept connections); honours HTTPS_PROXY when set.
-setGlobalDispatcher(new EnvHttpProxyAgent({ connect: { timeout: 30_000 }, headersTimeout: 60_000, bodyTimeout: 60_000 }));
+setGlobalDispatcher(new EnvHttpProxyAgent({ connect: { timeout: 30_000 }, headersTimeout: 130_000, bodyTimeout: 60_000 }));
 
 const started = Date.now();
 const now = new Date();
