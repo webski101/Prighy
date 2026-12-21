@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-21",
- "gdeltRound": 6,
+ "gdeltRound": 7,
  "seen": {
   "1989790723": "2026-12-21",
   "3560197888": "2026-12-21",
@@ -839,20 +839,55 @@
   "b2ae0620fe": "2026-12-21",
   "aa37d699ca": "2026-12-21",
   "32277f0bcc": "2026-12-21",
-  "b84d84c08c": "2026-12-21"
+  "b84d84c08c": "2026-12-21",
+  "4d6c55c673": "2026-12-21",
+  "8eba1084e0": "2026-12-21",
+  "0e65d2a459": "2026-12-21",
+  "19d93df6b4": "2026-12-21",
+  "ce34b53b87": "2026-12-21",
+  "7749198d0f": "2026-12-21",
+  "e3064901b3": "2026-12-21",
+  "1795f81dd7": "2026-12-21",
+  "e63a333b10": "2026-12-21",
+  "ac2099995a": "2026-12-21",
+  "02f4a3bf62": "2026-12-21",
+  "6566b877f7": "2026-12-21",
+  "16a67adf77": "2026-12-21",
+  "f589032bdb": "2026-12-21",
+  "e7a1188883": "2026-12-21",
+  "0057d9054f": "2026-12-21",
+  "749d574b34": "2026-12-21",
+  "9a8a5f1d8d": "2026-12-21",
+  "99966b3ba5": "2026-12-21",
+  "fdc7dca57f": "2026-12-21",
+  "7f39eea2a3": "2026-12-21",
+  "c3c26e0556": "2026-12-21",
+  "041fff8bb0": "2026-12-21",
+  "d0662000b5": "2026-12-21",
+  "e635b89dae": "2026-12-21",
+  "ca1e413b90": "2026-12-21",
+  "5b98cac306": "2026-12-21",
+  "3a00a1f9ba": "2026-12-21",
+  "7239e3ec38": "2026-12-21",
+  "3383813bfa": "2026-12-21",
+  "fd6ab94732": "2026-12-21",
+  "0639e98664": "2026-12-21",
+  "f249588eee": "2026-12-21",
+  "5e6db84b4c": "2026-12-21",
+  "c3e2a03e93": "2026-12-21"
  },
  "lastRun": {
-  "at": "2026-12-21T21:52:19.143Z",
-  "durationSec": 907,
+  "at": "2026-12-21T22:11:08.072Z",
+  "durationSec": 340,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "Good News Network": 50,
    "Reasons to be Cheerful": 10,
-   "The Optimist Daily": 10,
    "Good Good Good": 100,
+   "The Optimist Daily": 10,
    "Mongabay": 32,
-   "Fix the News": 20,
    "ScienceDaily": 60,
+   "Fix the News": 20,
    "gdelt": 0,
    "submissions": 1
   },
@@ -861,22 +896,22 @@
   ],
   "gdelt": [
    {
-    "country": "GH+ZM+KI+ME+IS+TL",
-    "status": "429 (gave up after 3 retries)",
+    "country": "PE+VN+PL+TJ+SK+SD",
+    "status": "bad response: Invalid/Unsupported Country.\n",
     "items": 0
    },
    {
-    "country": "AM+LR",
-    "status": "429 (gave up after 3 retries)",
+    "country": "HR+BI",
+    "status": "ok",
     "items": 0
    }
   ],
   "candidates": 283,
-  "published": 30,
+  "published": 15,
   "merged": 0,
-  "rejected": 165,
+  "rejected": 20,
   "submissions": 1,
-  "poidh": "ok: 642 bounties, 11 kindness (11 llm-checked), 2 proven, 8 open"
+  "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
  "poidhJudge": "llm"
 }
