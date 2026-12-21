@@ -10,7 +10,7 @@ import { sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
 import { buildEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
-import { cleanGdeltTitle, pickCountries } from "../scripts/ingest/sources/gdelt";
+import { cleanGdeltTitle, gdeltQuery, groupCountries, MAX_QUERY, pickCountries } from "../scripts/ingest/sources/gdelt";
 import { keywordKind, resolveUri } from "../scripts/ingest/sources/poidh";
 import { safePublicUrl, pageInfo } from "../scripts/ingest/sources/submissions";
 import type { Story } from "../lib/types";
@@ -207,6 +207,14 @@ describe("sources", () => {
     let quiet = 0;
     for (let r = 0; r < 20; r++) quiet += pickCountries(r, {}).filter((c) => c.quiet).length;
     expect(quiet / 160).toBeGreaterThan(0.6);
+  });
+  it("keeps every GDELT query under the length limit without losing a country", () => {
+    for (let r = 0; r < 200; r++) {
+      const picks = pickCountries(r, {});
+      const groups = groupCountries(picks);
+      expect(groups.flat()).toEqual(picks);
+      for (const g of groups) expect(gdeltQuery(g).length).toBeLessThanOrEqual(MAX_QUERY);
+    }
   });
   it("classifies poidh kindness bounties by keyword", () => {
     expect(keywordKind("Clean a local green space", "pick up litter in a park")).toBe(true);

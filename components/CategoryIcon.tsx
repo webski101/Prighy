@@ -12,7 +12,7 @@ export function CategoryIcon({ category, size = 20, className = "" }: { category
 export function CategoryPill({ category }: { category: Category }) {
   const s = CATEGORY_STYLES[category];
   return (
-    <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em]" style={{ color: `light-dark(${s.color}, color-mix(in oklab, ${s.color} 55%, white))` }}>
+    <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em]" style={{ color: `light-dark(${s.color}, color-mix(in oklab, ${s.color} 45%, white))` }}>
       <CategoryIcon category={category} size={16} />
       {s.label}
     </span>

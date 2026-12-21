@@ -44,7 +44,7 @@ export function EditionCard({ story, n, total }: { story: Story; n: number; tota
   return (
     <article className="snap-card fade-up flex flex-col px-4 py-6 md:min-h-0 md:p-0">
       <div className="relative flex flex-1 flex-col overflow-hidden rounded-3xl border border-rule bg-card shadow-sm">
-        <div className="relative flex min-h-[38svh] flex-col justify-between p-5 md:min-h-44" style={tintStyle(story)}>
+        <div className="relative flex min-h-[20svh] flex-col justify-between p-5 md:min-h-44" style={tintStyle(story)}>
           <div className="flex items-start justify-between">
             <CategoryPill category={story.category} />
             <span className="font-serif text-sm text-ink-2 tabular-nums">

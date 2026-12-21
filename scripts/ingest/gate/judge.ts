@@ -202,7 +202,8 @@ async function pickModel(p: Provider): Promise<string | null> {
   }
   const ids = new Set(p.parseCatalog(json));
   if (ids.has(wanted)) return wanted;
-  const fb = FALLBACKS.find((m) => ids.has(m));
+  // OpenAI itself lists bare ids ("gpt-4.1-mini"), gateways list "openai/gpt-4.1-mini"
+  const fb = [wanted, ...FALLBACKS].flatMap((m) => [m, m.replace(/^openai\//, "")]).find((m) => ids.has(m));
   log(`judge: model ${wanted} not in ${p.name} catalog, falling back to ${fb ?? "none"}`);
   return fb ?? null;
 }

@@ -30,7 +30,7 @@ export function FeedWithFilters({ stories, pageSize = 24 }: { stories: Story[]; 
               }`}
             >
               {c === "all" ? "All" : CATEGORY_STYLES[c].label}
-              <span className="ml-1.5 text-xs opacity-70">{c === "all" ? stories.length : stories.filter((s) => s.category === c).length}</span>
+              <span className="ml-1.5 text-xs">{c === "all" ? stories.length : stories.filter((s) => s.category === c).length}</span>
             </button>
           );
         })}

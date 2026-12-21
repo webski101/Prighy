@@ -6,8 +6,9 @@ import { log } from "../log";
 import type { Candidate } from "../types";
 
 const API = "https://api.gdeltproject.org/api/v2/doc/doc";
-const KEYWORDS =
-  '(volunteers OR donated OR rescued OR "clean water" OR planted OR restored OR breakthrough OR kindness OR reforestation OR "first ever" OR recovered OR graduates OR celebrates)';
+const KEYWORDS = "(volunteers OR donated OR rescued OR restored OR planted OR kindness OR breakthrough)";
+/** GDELT rejects longer queries ("too short or too long"); 250 characters is known to work. */
+export const MAX_QUERY = 250;
 export const GAP_MS = 6_500;
 /** GDELT is best-effort: past this, remaining countries wait for a later run. */
 const BUDGET_MS = 5 * 60_000;
@@ -49,13 +50,24 @@ export function pickCountries(round: number, counts: Record<string, number>, n =
   return out;
 }
 
-/** GDELT allows one request every 5s per IP (CI runners share IPs), so countries are OR-ed four to a request. */
-export const GROUP = 4;
+export function gdeltQuery(countries: Country[]): string {
+  const where = countries.map((c) => `sourcecountry:${c.gdelt}`).join(" OR ");
+  return `${KEYWORDS} ${countries.length > 1 ? `(${where})` : where} tone>5`;
+}
+
+/** GDELT allows one request every 5s per IP (CI runners share IPs), so OR as many countries as fit into each request. */
+export function groupCountries(countries: Country[]): Country[][] {
+  const groups: Country[][] = [];
+  for (const c of countries) {
+    const last = groups.at(-1);
+    if (last && gdeltQuery([...last, c]).length <= MAX_QUERY) last.push(c);
+    else groups.push([c]);
+  }
+  return groups;
+}
 
 export function gdeltUrl(countries: Country[]): string {
-  const where = countries.map((c) => `sourcecountry:${c.gdelt}`).join(" OR ");
-  const q = `${KEYWORDS} ${countries.length > 1 ? `(${where})` : where} tone>5`;
-  const p = new URLSearchParams({ query: q, mode: "artlist", format: "json", maxrecords: "75", timespan: "24h", sort: "hybridrel" });
+  const p = new URLSearchParams({ query: gdeltQuery(countries), mode: "artlist", format: "json", maxrecords: "75", timespan: "24h", sort: "hybridrel" });
   return `${API}?${p}`;
 }
 
@@ -142,8 +154,7 @@ export async function fetchGdelt(countries: Country[]) {
   const items: Candidate[] = [];
   const report: { country: string; status: string; items: number }[] = [];
   const deadline = Date.now() + BUDGET_MS;
-  for (let i = 0; i < countries.length; i += GROUP) {
-    const group = countries.slice(i, i + GROUP);
+  for (const [i, group] of groupCountries(countries).entries()) {
     const isos = group.map((c) => c.iso).join("+");
     if (Date.now() > deadline) {
       report.push({ country: isos, status: "skipped: GDELT time budget used up", items: 0 });

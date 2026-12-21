@@ -50,6 +50,11 @@ async function main() {
   const judge = await createJudge();
   const judgeName = judge ? `llm:${judge.model}` : "rules";
   log(`judge: ${judgeName}`);
+  if (judge && state.lastRun?.judge === "rules") {
+    // the rules judge is blunt: give everything it turned away a fair hearing
+    state.seen = {};
+    log("judge: LLM is back, reconsidering items the rules judge turned away");
+  }
 
   // ---- 1. collect -------------------------------------------------------------------------
   const rss = await fetchAllFeeds(feeds);
@@ -313,9 +318,10 @@ async function main() {
   writeJson("index.json", nextIndex);
 
   const rejectedToday = readJson<Rejection[]>(`rejected/${today}.json`, []);
+  const logged = new Set(rejectedToday.map((r) => `${r.title}|${r.domain}|${r.reason}`));
   writeJson(`rejected/${today}.json`, [
     ...rejectedToday,
-    ...rejections.map((r) => ({ title: r.title, domain: r.domain, reason: r.reason, at: now.toISOString() })),
+    ...rejections.filter((r) => !logged.has(`${r.title}|${r.domain}|${r.reason}`)).map((r) => ({ title: r.title, domain: r.domain, reason: r.reason, at: now.toISOString() })),
   ]);
 
   // countries: per-ISO counts over the last 30 days
