@@ -8,11 +8,11 @@
   "publishedAt": "2026-12-21T19:30:28.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "US",
-  "category": "environment",
-  "summary": "Environment news reported by Good News Network. Read the full story at the source.",
+  "category": "innovation",
+  "summary": "An Ohio water treatment facility installed a two-megawatt floating solar array on its reservoir to generate clean power while saving municipal land.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Check your municipal energy mix",
+   "description": "Review your town utility bill or website to see if renewable energy options or community solar programs exist locally. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -26,14 +26,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -49,10 +49,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "CZ",
   "category": "community",
-  "summary": "Community news reported by Good News Network. Read the full story at the source.",
+  "summary": "Streets in Prague's third district were decorated for the holidays with illuminated festive light installations based directly on drawings by local kindergarteners.",
   "passItOn": {
-   "title": "Make your block a little better",
-   "description": "Organize or join a small community activity: a book swap, a tidy-up, or a shared meal. pics or it didn't happen"
+   "title": "Display neighborhood art",
+   "description": "Turn a cheerful sketch or drawing into an illuminated window display for your neighbors to enjoy at night. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -66,14 +66,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -89,10 +89,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "CO",
   "category": "animals",
-  "summary": "Animals news reported by Good News Network (Colombia). Read the full story at the source.",
+  "summary": "Colombian wildlife officials released nineteen mature Orinoco crocodiles into the river system to help revitalize the critically endangered species in the wild.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Support native reptile conservation",
+   "description": "Check your local wildlife preservation society's website and sign up for a wetland cleanup session or educational tour. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -108,106 +108,19 @@
    "primarySources": [
     "https://www.minambiente.gov.co/milagro-en-el-orinoco-19-cocodrilos-regresan-a-su-habitat-en-una-apuesta-del-gobierno-de-la-espriella-por-recuperar-a-la-especie/"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
   },
   "score": 7.61
- },
- {
-  "slug": "seasons-greetings-earthlings-nasa-unveils-reindeer-angel-c829e",
-  "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
-  "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-  "source": "Good News Network",
-  "domain": "goodnewsnetwork.org",
-  "publishedAt": "2026-12-20T19:26:50.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by Good News Network. Read the full story at the source.",
-  "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodnewsnetwork.org",
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-    "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://chandra.harvard.edu/photo/2026/winter/"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 8.57
- },
- {
-  "slug": "one-garment-one-material-inside-a-design-8eba1",
-  "title": "One garment, one material: inside a design approach to recyclable clothing",
-  "url": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
-  "source": "The Optimist Daily",
-  "domain": "optimistdaily.com",
-  "publishedAt": "2026-12-18T00:00:37.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by The Optimist Daily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "optimistdaily.com",
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
-    "title": "One garment, one material: inside a design approach to recyclable clothing"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://www.eea.europa.eu/en/analysis/publications/circularity-of-the-eu-textiles-value-chain-in-numbers/",
-    "https://environment.ec.europa.eu/strategy/textiles-strategy_en"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 7.36
  },
  {
   "slug": "the-traveling-museum-of-palestinian-nature-07b64",
@@ -218,11 +131,11 @@
   "publishedAt": "2026-12-18T08:00:27.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "PS",
-  "category": "environment",
-  "summary": "Environment news reported by Reasons to be Cheerful (Jordan). Read the full story at the source.",
+  "category": "community",
+  "summary": "A mobile museum travels across the West Bank educating communities and raising awareness about local biodiversity and natural heritage.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Share local nature facts",
+   "description": "Borrow a regional field guide from your library and identify three native flora or fauna species in your neighborhood park. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -238,14 +151,14 @@
    "primarySources": [
     "https://press.un.org/en/2026/sc16430.doc.htm"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -261,11 +174,11 @@
   "publishedAt": "2026-12-17T20:28:00.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "US",
-  "category": "kindness",
-  "summary": "Kindness news reported by Good Good Good. Read the full story at the source.",
+  "category": "community",
+  "summary": "A new report reveals that volunteer participation in the United States reached an unprecedented twenty-four-year high, with nearly eighty-four million participants.",
   "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+   "title": "Pledge an hour of service",
+   "description": "Reach out to a nearby food pantry or community garden to sign up for an upcoming weekend volunteer shift. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -281,14 +194,14 @@
    "primarySources": [
     "https://www.americorps.gov/newsroom/press-release/americorps-reports-more-838-million-americans-volunteered-2025"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -303,12 +216,12 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-17T19:30:42.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "BE",
-  "category": "animals",
-  "summary": "Animals news reported by Good News Network (Belgium). Read the full story at the source.",
+  "country": "BR",
+  "category": "environment",
+  "summary": "A newly designated wildlife reserve in Brazil connects millions of acres in the Pantanal, safeguarding a massive corridor for over a thousand jaguars.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Map a mini wildlife corridor",
+   "description": "Coordinate with your adjacent neighbors to keep small gaps in boundary fences so small local animals can travel safely between yards. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -322,14 +235,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -344,11 +257,11 @@
   "publishedAt": "2026-12-17T12:30:08.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "BO",
-  "category": "environment",
-  "summary": "Environment news reported by Good News Network (Bolivia). Read the full story at the source.",
+  "category": "achievement",
+  "summary": "A historic seventeenth-century Bolivian church reopened to the public after skilled conservators completed years of meticulous restoration on its colonial murals.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Tour a local historic landmark",
+   "description": "Visit a local preservation site or historical marker in your town to learn about nearby architectural heritage. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -362,14 +275,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -383,12 +296,12 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-17T15:22:24.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "achievement",
-  "summary": "Achievement news reported by Good News Network. Read the full story at the source.",
+  "country": "US",
+  "category": "kindness",
+  "summary": "Care facility staff in Pennsylvania threw a festive winter wonderland prom to celebrate a resident's one hundred and fifth birthday.",
   "passItOn": {
-   "title": "Celebrate someone's win",
-   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
+   "title": "Send cheer to an elder",
+   "description": "Drop off a cheerful handwritten birthday or holiday greeting card at a local senior living facility. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -402,14 +315,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -423,12 +336,12 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-16T16:05:41.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "kindness",
-  "summary": "Kindness news reported by Good News Network. Read the full story at the source.",
+  "country": "US",
+  "category": "community",
+  "summary": "Hunger-relief network Feeding America received a record one billion dollar philanthropic gift to distribute resources directly to regional food banks nationwide.",
   "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+   "title": "Donate staples to a neighborhood pantry",
+   "description": "Drop off a box of unexpired dry pasta or canned beans at a local food pantry collection bin. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -442,14 +355,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -464,11 +377,11 @@
   "publishedAt": "2026-12-18T16:30:28.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "ES",
-  "category": "science",
-  "summary": "Science news reported by Good News Network (Spain). Read the full story at the source.",
+  "category": "achievement",
+  "summary": "Archival records discovered in Spain indicate that Galileo designed a four-lens telescope decades before the instrument became widely utilized.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Visit a local science museum",
+   "description": "Spend an afternoon exploring historic scientific instruments or optical exhibits at a nearby museum. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -484,64 +397,19 @@
    "primarySources": [
     "https://galileo.library.rice.edu/sci/instruments/telescope.html"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
   },
   "score": 7.66
- },
- {
-  "slug": "spit-balls-silk-wrapped-bugs-and-other-0e65d",
-  "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other",
-  "url": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
-  "source": "The Optimist Daily",
-  "domain": "optimistdaily.com",
-  "publishedAt": "2026-12-16T00:00:55.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "kindness",
-  "summary": "Kindness news reported by The Optimist Daily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "optimistdaily.com",
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
-    "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://resjournals.onlinelibrary.wiley.com/doi/10.1111/j.1365-2311.2006.00835.x",
-    "https://link.springer.com/article/10.1186/1471-2148-11-329",
-    "https://www.pnas.org/doi/full/10.1073/pnas.1206109109"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.5
  },
  {
   "slug": "archeologists-follow-old-looters-tunnels-to-a-65edb",
@@ -552,11 +420,11 @@
   "publishedAt": "2026-12-15T14:30:33.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "GT",
-  "category": "science",
-  "summary": "Science news reported by Good News Network (Guatemala). Read the full story at the source.",
+  "category": "achievement",
+  "summary": "Researchers in Guatemala entered two unlooted Maya burial chambers, uncovering ancient artifacts that illuminate historic relations with the metropolis Teotihuacan.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Read about an ancient civilization",
+   "description": "Borrow a book from your local library detailing pre-Columbian Mesoamerican history and architecture. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -570,14 +438,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -591,12 +459,12 @@
   "domain": "goodnewsnetwork.org",
   "publishedAt": "2026-12-15T19:30:52.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by Good News Network. Read the full story at the source.",
+  "country": "DK",
+  "category": "health",
+  "summary": "Biochemists at the University of Copenhagen successfully altered a tobacco plant species to synthesize paclitaxel, an essential cancer chemotherapy medication.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Sign up for a charity walk",
+   "description": "Register for an upcoming local charity 5K walk that supports cancer research initiatives. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -612,14 +480,14 @@
    "primarySources": [
     "https://www.nature.com/articles/s41589-026-02376-x"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -635,11 +503,11 @@
   "publishedAt": "2026-12-21T12:00:56.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "AU",
-  "category": "environment",
-  "summary": "Environment news reported by Good News Network (Australia). Read the full story at the source.",
+  "category": "kindness",
+  "summary": "An Australian man collected and recycled one million containers through his grassroots venture, generating tens of thousands of dollars for local charities.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Recycle containers for a cause",
+   "description": "Gather refundable bottles and cans from your home and donate the return deposit to a neighborhood charity. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -653,14 +521,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -675,11 +543,11 @@
   "publishedAt": "2026-12-16T12:30:31.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "AU",
-  "category": "kindness",
-  "summary": "Kindness news reported by Good News Network (Australia). Read the full story at the source.",
+  "category": "environment",
+  "summary": "A historic pastoral station in the Australian outback is being transformed into a permanent reserve to protect vulnerable native species.",
   "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+   "title": "Plant a native flower patch",
+   "description": "Buy a packet of wildflower seeds indigenous to your region and sow them in a pot or garden border. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -693,14 +561,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -716,10 +584,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "AU",
   "category": "animals",
-  "summary": "Animals news reported by Good News Network (Australia). Read the full story at the source.",
+  "summary": "A driver in rural Australia helped unearth an infant dingo after the pup's mother approached his vehicle and guided him to the burrow.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Replenish your car emergency kit",
+   "description": "Inspect your car's roadside emergency supplies and add a flashlight, basic first aid, and bottled water. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -733,58 +601,18 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.75,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 4.3
- },
- {
-  "slug": "tennessee-mom-gets-new-car-and-a-ce34b",
-  "title": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
-  "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
-  "source": "Good News Network",
-  "domain": "goodnewsnetwork.org",
-  "publishedAt": "2026-12-14T22:58:44.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": "US",
-  "category": "kindness",
-  "summary": "Kindness news reported by Good News Network. Read the full story at the source.",
-  "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "goodnewsnetwork.org",
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
-    "title": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.06
  },
  {
   "slug": "tiny-colorado-shrew-is-the-first-new-1d873",
@@ -795,11 +623,11 @@
   "publishedAt": "2026-12-21T18:59:31.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "US",
-  "category": "science",
-  "summary": "Science news reported by Mongabay (United States). Read the full story at the source.",
+  "category": "animals",
+  "summary": "Researchers in southwestern Colorado identified and described a new tiny shrew, marking the first newly recognized native US land mammal in 88 years.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Log local wildlife observations",
+   "description": "Take a quiet nature walk and record local small creatures you spot using a community biodiversity app. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -816,14 +644,14 @@
     "https://doi.org/10.1093/jmammal/gyag112",
     "https://doi.org/10.66709/news-340086"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -840,10 +668,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "CN",
   "category": "science",
-  "summary": "Science news reported by Mongabay (China). Read the full story at the source.",
+  "summary": "Researchers analyzed fossilized katydids unearthed in Inner Mongolia to digitally reconstruct the acoustic landscape of ancient Jurassic forests.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Record natural soundscapes",
+   "description": "Step outside to a local park and record the ambient bird and insect sounds around you. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -857,14 +685,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -880,10 +708,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "animals",
-  "summary": "Animals news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Scientists developed an improved nutritional feed that replenishes vital missing nutrients for honeybees, significantly boosting brood survival and colony health.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Plant pollinator-friendly flowers",
+   "description": "Add native flowering plants rich in nectar and pollen to your garden or balcony planter. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -903,14 +731,14 @@
     "http://dx.doi.org/10.3390/insects17030243",
     "http://dx.doi.org/10.1016/j.isci.2026.115264"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -927,10 +755,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Biologists identified a nematode species that discards over sixty percent of its genetic material during early development, offering potential gene-editing insights.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Read about cellular biology",
+   "description": "Borrow an introductory book on genomics or cellular biology from your local library. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -946,14 +774,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1073/pnas.2632821123"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -968,12 +796,12 @@
   "domain": "sciencedaily.com",
   "publishedAt": "2026-12-19T14:39:40.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
+  "country": "AQ",
   "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Astrophysicists using the South Pole Telescope produced the most precise map yet charting invisible matter distribution across the cosmos.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Explore deep space imagery",
+   "description": "Visit a free public observatory archive online and view recent cosmic deep-field surveys. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -990,14 +818,14 @@
     "https://www.anl.gov/article/south-pole-telescope-releases-clearest-map-ever-of-matter-in-the-distant-universe",
     "http://dx.doi.org/10.48550/arXiv.2608.31136"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1013,11 +841,11 @@
   "publishedAt": "2026-12-21T04:01:18.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "category": "innovation",
+  "summary": "Researchers discovered an organic chemical approach to manufacture long-lasting glow-in-the-dark materials without requiring rare earth elements.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Audit your home emergency lighting",
+   "description": "Check and refresh the photoluminescent markers or emergency flashlights stored in your home. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1034,14 +862,14 @@
     "https://www.nature.com/articles/nature24010",
     "http://dx.doi.org/10.1038/s41467-026-80034-5"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1058,10 +886,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "BR",
   "category": "environment",
-  "summary": "Environment news reported by Mongabay (Brazil). Read the full story at the source.",
+  "summary": "Researchers found that sacred groves preserved by Candomblé religious communities in Brazilian cities significantly reduce urban heat and maintain biodiversity.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Plant shade for your street",
+   "description": "Contact your municipality or local neighborhood group to request planting native shade trees on public verges. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1081,14 +909,14 @@
     "https://doi.org/10.1371/journal.pclm.0000953",
     "https://doi.org/10.66709/news-339801"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1105,10 +933,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "CZ",
   "category": "environment",
-  "summary": "Environment news reported by Mongabay. Read the full story at the source.",
+  "summary": "Shoppers in Prague embraced naturally asymmetrical conifers harvested during routine forest thinning, providing an ecological alternative to farmed Christmas trees.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Source local seasonal greenery",
+   "description": "Gather fallen evergreen boughs from your own yard or local sustainable trims for seasonal decor. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1122,14 +950,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -1145,10 +973,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "AU",
   "category": "science",
-  "summary": "Science news reported by ScienceDaily (Australia). Read the full story at the source.",
+  "summary": "Researchers discovered that an endangered Australian frog possesses iridescent skin capable of shifting between blue and green to avoid predators.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Build a backyard frog retreat",
+   "description": "Set out a shallow, unglazed terracotta saucer filled with clean dechlorinated water and smooth river rocks in a shaded corner. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1165,14 +993,14 @@
     "https://www.newcastle.edu.au/news/2026/07/rare-colour-shifting-discovered-in-iconic-australian-frog",
     "http://dx.doi.org/10.1111/aec.70259"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1189,10 +1017,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "BD",
   "category": "environment",
-  "summary": "Environment news reported by Mongabay (Bangladesh). Read the full story at the source.",
+  "summary": "Rohingya refugees in Bangladesh are using ancestral agroforestry practices to replant and stabilize degraded hillsides around their settlements.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Prevent local soil erosion",
+   "description": "Add organic mulch or plant deep-rooting native groundcover along sloped bare dirt patches in your garden. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1210,14 +1038,14 @@
     "https://www.fao.org/emergencies/resources-repository/news/detail/Bangladesh-FAO-and-Rohingya-refugees-restore-forests-in-and-around-once-barren-camps-/en",
     "https://reliefweb.int/report/bangladesh/annual-report-2025-sustainable-land-management-and-environmental-rehabilitation-sulmer"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1233,11 +1061,11 @@
   "publishedAt": "2026-12-18T04:03:28.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "ID",
-  "category": "community",
-  "summary": "Community news reported by Mongabay (Indonesia). Read the full story at the source.",
+  "category": "environment",
+  "summary": "Indonesia's Supreme Court ruled against three timber firms, holding them accountable for damaging peatland fires and ordering extensive environmental restoration.",
   "passItOn": {
-   "title": "Make your block a little better",
-   "description": "Organize or join a small community activity: a book swap, a tidy-up, or a shared meal. pics or it didn't happen"
+   "title": "Check your paper certifications",
+   "description": "Look through your home or office paper supplies and ensure future purchases carry sustainable forestry certification logos like FSC. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1256,14 +1084,14 @@
     "https://www.kehutanan.go.id/news/kemenhut-perkuat-penegakan-hukum-karhutla-32-perusahaan-dikenai-sanksi-administratif-dan-125-subjek-hukum-diproses-pidana",
     "https://doi.org/10.66709/news-339853"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1280,10 +1108,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "AU",
   "category": "science",
-  "summary": "Science news reported by Mongabay (Australia). Read the full story at the source.",
+  "summary": "Scientists successfully deployed environmental DNA sampling techniques to track elusive, endangered southern cassowaries across Australian rainforests.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Record local wildlife signs",
+   "description": "Go on a nature walk, take notes on animal tracks or feathers you spot, and log them into a community biodiversity app. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1304,62 +1132,19 @@
     "https://nla.gov.au/nla.obj-1203519062/view",
     "https://doi.org/10.66709/news-339527"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.92,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
   },
   "score": 6.3
- },
- {
-  "slug": "offshore-wind-farms-are-quietly-reshaping-the-fdc7d",
-  "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-  "source": "ScienceDaily",
-  "domain": "sciencedaily.com",
-  "publishedAt": "2026-12-17T11:24:06.000Z",
-  "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
-  "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "sciencedaily.com",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-    "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://dx.doi.org/10.1038/s43247-026-03390-6"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.14
  },
  {
   "slug": "scientists-discover-a-strange-arctic-microbe-that-83551",
@@ -1371,10 +1156,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Scientists discovered an Arctic bacterium that harnesses sunlight, absorbs carbon dioxide using acetone, and obtains nutrients like an animal.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Learn about microbial life",
+   "description": "Borrow a popular science book or documentary on deep sea or polar extremophiles from your local library. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1390,14 +1175,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1038/s41467-026-78082-y"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1414,10 +1199,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Astronomers found an extremely pristine galaxy composed almost entirely of original Big Bang elements, offering unprecedented insight into early cosmic history.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Stargaze tonight",
+   "description": "Step outside after dusk with a free sky map app and identify two constellations visible from your yard. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1434,14 +1219,14 @@
     "https://noirlab.edu/public/news/noirlab2632/",
     "http://dx.doi.org/10.1038/s41586-026-11349-y"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1456,12 +1241,12 @@
   "domain": "sciencedaily.com",
   "publishedAt": "2026-12-16T12:50:50.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
-  "country": null,
-  "category": "health",
-  "summary": "Health news reported by ScienceDaily. Read the full story at the source.",
+  "country": "SG",
+  "category": "innovation",
+  "summary": "Food scientists at the National University of Singapore enriched bread using discarded dragon fruit skins to boost antioxidant levels and improve digestion.",
   "passItOn": {
-   "title": "Thank a local health worker",
-   "description": "Write and deliver a thank-you card to a nurse, pharmacist or clinic team near you. pics or it didn't happen"
+   "title": "Cook with edible food scraps",
+   "description": "Save your vegetable stems and peelings in the freezer to boil into a flavorful homemade vegetable stock. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1478,14 +1263,14 @@
     "https://news.nus.edu.sg/dragon-fruit-lowers-glycaemic-potential/",
     "http://dx.doi.org/10.1016/j.foodchem.2025.146943"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1501,11 +1286,11 @@
   "publishedAt": "2026-12-17T05:50:58.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "category": "innovation",
+  "summary": "Researchers engineered microbes to create a tough, biodegradable material that matches the strength of metals while remaining lightweight and pliable.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Audit your single-use plastics",
+   "description": "Count the single-use plastic items in your kitchen and replace at least one with a reusable container or cloth wrap today. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1521,14 +1306,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1038/s41467-025-60242-1"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1545,10 +1330,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "health",
-  "summary": "Health news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "A global economic study revealed that immunization campaigns against COVID-19 yielded over eight hundred dollars in economic benefits for each dollar spent.",
   "passItOn": {
-   "title": "Thank a local health worker",
-   "description": "Write and deliver a thank-you card to a nurse, pharmacist or clinic team near you. pics or it didn't happen"
+   "title": "Check your immunization record",
+   "description": "Log into your medical portal to confirm you are fully up to date on recommended booster shots. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1564,14 +1349,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1371/journal.pmed.1004772"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1587,11 +1372,11 @@
   "publishedAt": "2026-12-15T12:52:46.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by ScienceDaily. Read the full story at the source.",
+  "category": "science",
+  "summary": "Paleontologists confirmed that a meter-long fossil organism was the largest prehistoric scorpion ever identified, solving a mystery dating back to the nineteenth century.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Look up local geological history",
+   "description": "Search a geological survey map to discover what types of prehistoric rocks and fossils exist under your town. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1607,14 +1392,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1111/pala.70064"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1631,10 +1416,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": "CN",
   "category": "science",
-  "summary": "Science news reported by ScienceDaily (China). Read the full story at the source.",
+  "summary": "Archaeologists discovered sophisticated stone tools in central China dated to 146,000 years ago, demonstrating early human ingenuity during a glacial period.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Explore local history online",
+   "description": "Visit your regional museum's website or public digital archive to learn about the earliest known inhabitants of your area. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1650,14 +1435,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1016/j.jhevol.2026.103841"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1674,10 +1459,10 @@
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
   "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "summary": "Chemists pinpointed the specific thermal breakdown reactions of persistent PFAS compounds, paving the way for more efficient environmental remediation.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Phase out non-stick cookware",
+   "description": "Replace a worn non-stick pan with seasoned cast iron or stainless steel. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1694,14 +1479,14 @@
     "https://news.njit.edu/new-research-uncovers-hidden-steps-breaking-down-forever-chemicals",
     "http://dx.doi.org/10.1038/s41467-026-80229-w"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1717,11 +1502,11 @@
   "publishedAt": "2026-12-21T12:46:52.000Z",
   "firstSeenAt": "2026-12-21T19:46:59.255Z",
   "country": null,
-  "category": "science",
-  "summary": "Science news reported by ScienceDaily. Read the full story at the source.",
+  "category": "health",
+  "summary": "Researchers uncovered genetic mutations in non-coding DNA that disrupt hundreds of genes, uncovering a novel biological path behind infantile diabetes.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Learn your family health history",
+   "description": "Spend thirty minutes documenting family health backgrounds to keep proactive wellness records. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1737,14 +1522,14 @@
    "primarySources": [
     "http://dx.doi.org/10.1016/j.ajhg.2026.02.017"
    ],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive",
     "primary-source"
    ]
@@ -1759,12 +1544,12 @@
   "domain": "goodgoodgood.co",
   "publishedAt": "2026-12-21T20:32:00.000Z",
   "firstSeenAt": "2026-12-21T21:42:10.526Z",
-  "country": null,
-  "category": "kindness",
-  "summary": "Kindness news reported by Good Good Good. Read the full story at the source.",
+  "country": "US",
+  "category": "community",
+  "summary": "A grassroots communal dining movement begun in New York has expanded across thirty cities, gathering tens of thousands of neighbors at shared tables.",
   "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+   "title": "Host a neighborhood potluck",
+   "description": "Coordinate with your neighbors to share a meal outdoors on your street or common courtyard. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1778,17 +1563,1299 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 6.98
+ },
+ {
+  "slug": "uk-students-are-pushing-fossil-fuel-recruitment-5baf9",
+  "title": "UK students are pushing fossil fuel recruitment off campus",
+  "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-18T00:00:51.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "GB",
+  "category": "environment",
+  "summary": "Nineteen universities across the United Kingdom banned fossil fuel corporations from campus recruitment fairs and career advertising.",
+  "passItOn": {
+   "title": "Encourage clean career options",
+   "description": "Share green career and sustainability job boards with a friend currently hunting for employment. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
+    "title": "UK students are pushing fossil fuel recruitment off campus"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.32
+ },
+ {
+  "slug": "she-received-500-000-christmas-cards-as-342f2",
+  "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+  "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-18T11:30:12.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "A woman who was critically ill as a child in 1960 and received half a million cards has reconnected with the public decades later.",
+  "passItOn": {
+   "title": "Send greeting cards to seniors",
+   "description": "Mail a warm holiday or greeting card to residents at a nearby nursing home. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+    "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.53
+ },
+ {
+  "slug": "a-kangaroo-escaped-the-illegal-pet-trade-a19de",
+  "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
+  "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
+  "source": "Good Good Good",
+  "domain": "goodgoodgood.co",
+  "publishedAt": "2026-12-16T18:48:00.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "CA",
+  "category": "animals",
+  "summary": "A young kangaroo rescued from an illegal facility in Quebec was safely rehomed to an expansive wildlife sanctuary.",
+  "passItOn": {
+   "title": "Support wildlife rescues",
+   "description": "Find a certified wildlife rehab facility in your area and donate needed paper towels or towels. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodgoodgood.co",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
+    "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.8
+ },
+ {
+  "slug": "food-allergy-rates-have-fallen-by-one-4b3ac",
+  "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+  "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-16T14:00:25.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "AU",
+  "category": "health",
+  "summary": "Early introduction of allergenic foods to babies led to a one-third reduction in Australian childhood food allergies.",
+  "passItOn": {
+   "title": "Learn about allergy safety",
+   "description": "Review basic allergy symptoms and how to safely respond to an allergic reaction. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+    "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.mcri.edu.au/news/childhood-food-allergy-rates-declining"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.72
+ },
+ {
+  "slug": "christmas-lights-were-this-pest-control-boss-0fb4c",
+  "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+  "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-18T12:30:50.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "community",
+  "summary": "A New Jersey pest control business owner transitioned his workers to hanging holiday lights to maintain year-round employment for his team.",
+  "passItOn": {
+   "title": "Support off-season services",
+   "description": "Check in on a local seasonal service worker or small business and hire them for an off-season task. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+    "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.55
+ },
+ {
+  "slug": "congress-clears-way-for-pet-shelters-to-e0979",
+  "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+  "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-17T14:00:31.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "animals",
+  "summary": "United States lawmakers passed legislation providing liability protections so businesses can donate surplus pet supplies directly to animal shelters.",
+  "passItOn": {
+   "title": "Donate pet supplies",
+   "description": "Drop off unopened pet food or clean blankets at your local municipal animal shelter. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+    "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.15
+ },
+ {
+  "slug": "this-apple-award-winning-app-creates-real-87b58",
+  "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
+  "url": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
+  "source": "Good Good Good",
+  "domain": "goodgoodgood.co",
+  "publishedAt": "2026-12-15T20:42:00.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "innovation",
+  "summary": "A creator with hearing impairment developed an award-winning smartphone application that provides real-time spoken conversation captioning.",
+  "passItOn": {
+   "title": "Enable captions on your media",
+   "description": "Turn on automatic closed captions on your phone and video accounts to normalize accessibility. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodgoodgood.co",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
+    "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.41
+ },
+ {
+  "slug": "teen-cancer-survivor-gives-away-make-a-687f5",
+  "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+  "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-15T20:19:17.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "A teenage cancer survivor used his Make-A-Wish opportunity to supply food and daily essentials to hundreds of unhoused individuals.",
+  "passItOn": {
+   "title": "Pack care bags for neighbors",
+   "description": "Pack a bag with socks, snacks, and toiletries to hand directly to someone in need on your street. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+    "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.4
+ },
+ {
+  "slug": "a-traditional-sri-lankan-salt-pot-may-caf5d",
+  "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
+  "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-18T13:54:38.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "LK",
+  "category": "science",
+  "summary": "A study showed traditional Sri Lankan coconut-shell salt pots help minimize microplastic exposure compared to modern plastic kitchen containers.",
+  "passItOn": {
+   "title": "Swap one plastic container for natural materials",
+   "description": "Replace a plastic spice jar or food container in your pantry with glass, wood, or ceramic. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+    "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://doi.org/10.4038/cjs.v55i5.9956",
+    "https://doi.org/10.66709/news-339950"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.57
+ },
+ {
+  "slug": "new-interactive-map-shows-how-el-nino-c5c19",
+  "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+  "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-18T15:37:13.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "innovation",
+  "summary": "Researchers launched an interactive online map projecting global El Niño rainfall and temperature trends across four continents through mid-2027.",
+  "passItOn": {
+   "title": "Check your regional climate projections",
+   "description": "Look up long-range seasonal weather trends for your area to better prepare your garden or home rainwater catchment. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+    "title": "New interactive map shows how El Niño could reshape rainfall and temperatures"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.6
+ },
+ {
+  "slug": "in-the-peruvian-andes-women-farmers-protect-72c07",
+  "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+  "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-18T12:47:59.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "PE",
+  "category": "environment",
+  "summary": "Women farmers in northern Peru actively preserve native medicinal plants and high-altitude wetland ecosystems from industrial mining encroachment.",
+  "passItOn": {
+   "title": "Identify and protect local native herbs",
+   "description": "Find a native medicinal or wild plant growing in your area and document its habitat for conservation. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+    "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://geocatmin.ingemmet.gob.pe/geocatmin/",
+    "https://revistas.unitru.edu.pe/index.php/scientiaagrop/es/article/view/6552",
+    "https://www.gob.pe/institucion/ana/institucional",
+    "https://www.idep.gob.pe/geovisor/VisorDeMapas-3D/",
+    "https://cdn.www.gob.pe/uploads/document/file/10819189/8737012-bem-agosto-2026.pdf?v=1792442925",
+    "https://pad.minem.gob.pe/REINFO_WEB/Index.aspx",
+    "https://doi.org/10.66709/news-339832"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.55
+ },
+ {
+  "slug": "one-of-earths-toughest-creatures-could-survive-f27f8",
+  "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-18T12:40:54.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Laboratory experiments revealed dormant microscopic tardigrades could endure Martian conditions for over a millennium if shielded from ultraviolet light.",
+  "passItOn": {
+   "title": "Inspect moss for micro-life",
+   "description": "Collect a small patch of garden moss, soak it in rainwater, and inspect it with a magnifier to observe micro-invertebrates. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+    "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://doi.org/10.1017/S1473550425100220",
+    "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+    "http://dx.doi.org/10.1177/15311074261507683"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.55
+ },
+ {
+  "slug": "ai-could-spot-early-signs-of-alzheimers-e9ef9",
+  "title": "AI could spot early signs of Alzheimer’s in under a minute",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-18T12:53:19.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "health",
+  "summary": "Scientists created an artificial intelligence tool that analyzes brief speech patterns to identify early signs of cognitive decline within sixty seconds.",
+  "passItOn": {
+   "title": "Read a story aloud to a friend",
+   "description": "Read an article or book chapter out loud together to practice vocal clarity and cognitive engagement. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+    "title": "AI could spot early signs of Alzheimer’s in under a minute"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.psu.edu/news/research/story/qa-can-ai-understand-human-brain-better-humans",
+    "http://dx.doi.org/10.3389/fnagi.2025.1681124",
+    "http://dx.doi.org/10.1177/25424823251407989"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.55
+ },
+ {
+  "slug": "engineers-create-revolutionary-new-sound-technology-that-2c901",
+  "title": "Engineers create revolutionary new sound technology that could transform music",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-18T11:53:27.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "innovation",
+  "summary": "Engineers developed a speaker system that shapes acoustic waves directly in the air without mechanical moving components.",
+  "passItOn": {
+   "title": "Build a passive acoustic amplifier",
+   "description": "Cut a slot in a clean cardboard paper towel roll to create an electricity-free phone speaker. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+    "title": "Engineers create revolutionary new sound technology that could transform music"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.17743/jaes.2026.0285"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.54
+ },
+ {
+  "slug": "how-prehistoric-poop-may-have-changed-life-0169f",
+  "title": "How prehistoric poop may have changed life on Earth forever",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-18T11:32:48.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Researchers proposed that ancient animal waste enriched ocean nutrients and helped spark the massive diversification of complex animal life.",
+  "passItOn": {
+   "title": "Start a backyard compost bin",
+   "description": "Set up a simple organic compost pile in your yard to turn food scraps into rich soil amendments. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+    "title": "How prehistoric poop may have changed life on Earth forever"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1016/j.tree.2026.06.013"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.53
+ },
+ {
+  "slug": "first-responders-execute-daring-road-tunnel-rescue-50b0b",
+  "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+  "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-16T16:44:29.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "community",
+  "summary": "Emergency responders safely evacuated drivers from a multi-car tunnel collision in Nevada moments before a major explosion.",
+  "passItOn": {
+   "title": "Refresh your car emergency kit",
+   "description": "Check your car emergency kit to ensure flashlights, flares, and first-aid supplies are working and stocked. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.77
+ },
+ {
+  "slug": "your-voice-may-reveal-how-fast-your-d024c",
+  "title": "Your voice may reveal how fast your brain and body are aging",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-18T10:47:39.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "health",
+  "summary": "Scientists built a diagnostic voice tool that estimates biological aging and detects cognitive decline from speech sample evaluations.",
+  "passItOn": {
+   "title": "Practice deep vocal exercises",
+   "description": "Spend ten minutes practicing deep breathing and vocal warm-up exercises to strengthen your vocal cords and lungs. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "title": "Your voice may reveal how fast your brain and body are aging"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1126/sciadv.aef9864"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.52
+ },
+ {
+  "slug": "vitamin-b3-offers-unexpected-hope-for-children-1bdd6",
+  "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-17T12:58:10.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "health",
+  "summary": "Scientists discovered that high-dose vitamin B3 can help children survive dangerous complications caused by a rare, severe genetic disorder.",
+  "passItOn": {
+   "title": "Learn about rare disease resources",
+   "description": "Explore an educational portal about rare childhood disorders to understand ongoing medical research. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+    "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1002/jimd.70217"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.13
+ },
+ {
+  "slug": "ancient-roman-scrolls-buried-by-mount-vesuvius-19897",
+  "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T12:15:43.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "IT",
+  "category": "innovation",
+  "summary": "Scientists are using modern X-ray imaging and machine learning to decipher ancient carbonized scrolls preserved during the eruption of Mount Vesuvius.",
+  "passItOn": {
+   "title": "Explore digital archives",
+   "description": "Visit an online museum exhibit featuring ancient Roman artifacts and manuscript conservation. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+    "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1371/journal.pone.0353485"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.69
+ },
+ {
+  "slug": "ancient-penis-worms-hold-genetic-secrets-from-d68da",
+  "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-17T11:43:09.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Researchers analyzed well-preserved genomes of ancient marine worms, revealing surprising insights into how animal evolution unfolded over half a billion years.",
+  "passItOn": {
+   "title": "Explore evolutionary biology",
+   "description": "Read a public science article on early Cambrian marine life at your local library. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41586-026-11425-3"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.1
+ },
+ {
+  "slug": "nasas-hubble-peers-into-a-dazzling-ocean-35601",
+  "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T12:03:20.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "The Hubble Space Telescope captured a detailed view of crowded star fields near the galactic core to assist future exoplanet searches.",
+  "passItOn": {
+   "title": "Stargaze in your backyard",
+   "description": "Step outside after dark and locate a prominent constellation using a free star chart application. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+    "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://archive.stsci.edu/prepds/wfc3bulge/",
+    "https://science.nasa.gov/missions/hubble/hubble-uncovers-fading-cinders-of-some-of-our-galaxys-earliest-homesteaders/",
+    "https://archive.stsci.edu/proposal_search.php?mission=hst&amp;id=17776",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.68
+ },
+ {
+  "slug": "henry-viiis-trusted-enforcer-may-have-secretly-ae947",
+  "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T11:41:05.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "GB",
+  "category": "science",
+  "summary": "Historians discovered that a Tudor enforcer secretly preserved prohibited manuscript pages during sixteenth-century religious reforms.",
+  "passItOn": {
+   "title": "Preserve a piece of history",
+   "description": "Scan and digitize an old family letter or document to preserve your own history for the future;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+    "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1093/notesj/gjag103"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.68
+ },
+ {
+  "slug": "the-secret-to-a-longer-life-may-9e1c5",
+  "title": "The secret to a longer life may involve less protein, not fewer calories",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T10:42:12.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "US",
+  "category": "health",
+  "summary": "Researchers found that restricting dietary protein triggers a hormonal survival response that could help support metabolic health and longevity.",
+  "passItOn": {
+   "title": "Cook a plant-forward meal",
+   "description": "Prepare a balanced dinner centered on colorful vegetables and whole grains tonight;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+    "title": "The secret to a longer life may involve less protein, not fewer calories"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.pbrc.edu/news/media/2026/cell-metabolism.aspx",
+    "http://dx.doi.org/10.1016/j.cmet.2026.08.005"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.66
+ },
+ {
+  "slug": "a-deadly-toxin-has-exposed-bacterias-hidden-26b77",
+  "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T11:12:40.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Scientists identified a cellular nutrient gateway in bacteria that lets antibiotics enter, offering new avenues to combat bacterial infections.",
+  "passItOn": {
+   "title": "Clean high-touch surfaces",
+   "description": "Disinfect doorknobs and kitchen handles in your home to reduce harmful bacteria;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+    "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1126/sciadv.aeg6278"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.67
+ },
+ {
+  "slug": "fish-chicken-or-beef-one-is-linked-a45b4",
+  "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-16T04:25:00.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "health",
+  "summary": "A review of twenty-two studies linked eating fish with a seventeen percent lower risk of depression.",
+  "passItOn": {
+   "title": "Incorporate fish into your diet",
+   "description": "Cook a meal featuring fish like salmon or sardines to support your brain health;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+    "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review",
+    "http://dx.doi.org/10.1038/s41387-026-00475-1"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.55
+ },
+ {
+  "slug": "simple-amino-acid-supplement-dramatically-reduces-alzheimers-86286",
+  "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-15T10:38:55.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": "JP",
+  "category": "health",
+  "summary": "Japanese researchers found that the common amino acid arginine significantly decreased toxic amyloid protein accumulation in mice.",
+  "passItOn": {
+   "title": "Stimulate your brain",
+   "description": "Complete a challenging puzzle or crossword today to keep your cognitive pathways active;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1016/j.neuint.2025.106082"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.23
+ },
+ {
+  "slug": "scientists-discover-the-secret-behind-the-tiny-b2ae0",
+  "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-17T05:57:12.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Physicists identified how microscopic molecular coatings regulate electrical charge transfer between particles, shedding light on the possible origins of life.",
+  "passItOn": {
+   "title": "Do a static electricity experiment",
+   "description": "Demonstrate static charge using a simple comb and small scraps of paper at home. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+    "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41586-025-10088-w"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6
+ },
+ {
+  "slug": "chemistry-textbooks-may-need-rewriting-after-scientists-aa37d",
+  "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-15T02:53:57.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "science",
+  "summary": "Chemists used advanced computer modeling to correct a century-old scientific theory explaining how electrons behave within molecules.",
+  "passItOn": {
+   "title": "Learn something new today",
+   "description": "Read an article about a recent scientific breakthrough to expand your knowledge;. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+    "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1021/acs.jchemed.6c00141"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.09
+ },
+ {
+  "slug": "lebanon-and-sierra-leone-show-how-free-32277",
+  "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
+  "url": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-17T00:00:34.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "health",
+  "summary": "Providing free maternal healthcare helped Lebanon and Sierra Leone achieve record decreases in maternal mortality rates.",
+  "passItOn": {
+   "title": "Support maternal care kits",
+   "description": "Assemble hygiene items and donate them to a local women's health shelter. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+    "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.moph.gov.lb/en",
+    "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+    "https://www.worldbank.org/en/country/lebanon/overview",
+    "https://www.worldbank.org/en/news/press-release/2024/12/10/lebanon-s-economic-contraction-deepens-highlighting-critical-need-for-reforms-and-key-investments"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.9
+ },
+ {
+  "slug": "europes-drivers-are-going-electric-evs-beat-b84d8",
+  "title": "Europe’s drivers are going electric: EVs beat gas in 12 EU countries",
+  "url": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-16T00:00:26.000Z",
+  "firstSeenAt": "2026-12-21T21:52:19.143Z",
+  "country": null,
+  "category": "innovation",
+  "summary": "Battery electric cars outsold gasoline vehicles across twelve European Union nations during the preceding twelve months.",
+  "passItOn": {
+   "title": "Choose clean transit",
+   "description": "Swap one car trip this week for a bicycle ride, train journey, or walk. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
+    "title": "Europe’s drivers are going electric: EVs beat gas in 12 EU countries"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.47
  }
 ]
