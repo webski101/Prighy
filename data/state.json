@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-22",
- "gdeltRound": 26,
+ "gdeltRound": 27,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1165,50 +1165,50 @@
   "189a430616": "2026-12-22"
  },
  "lastRun": {
-  "at": "2026-12-22T17:00:38.767Z",
-  "durationSec": 335,
+  "at": "2026-12-22T18:00:36.081Z",
+  "durationSec": 395,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
+   "The Optimist Daily": 10,
    "Good News Network": 50,
    "Reasons to be Cheerful": 10,
-   "The Optimist Daily": 10,
    "Good Good Good": 100,
    "Mongabay": 32,
+   "Mongabay Latam": 30,
    "Fix the News": 20,
    "ScienceDaily": 60,
-   "Mongabay Latam": 30,
    "Mongabay Brasil": 20,
-   "The Better India": 50,
    "Mongabay India": 20,
+   "The Better India": 50,
    "Mongabay Indonesia": 20,
-   "How We Made It In Africa": 20,
    "Dialogue Earth": 10,
-   "RNZ Pacific": 17,
-   "Global Voices": 15,
+   "How We Made It In Africa": 20,
    "Eco-Business": 20,
+   "RNZ Pacific": 17,
    "BirdLife International": 9,
-   "gdelt": 4,
+   "gdelt": 0,
    "submissions": 0
   },
   "failedFeeds": [
-   "Positive News (https://www.positive.news/feed/): HTTP 403"
+   "Positive News (https://www.positive.news/feed/): HTTP 403",
+   "Global Voices (https://globalvoices.org/feed/): The operation was aborted due to timeout"
   ],
   "gdelt": [
    {
-    "country": "CV+GA+KH+GH+NA+BZ",
-    "status": "ok",
-    "items": 4
+    "country": "MU+ZA+FI+BS+TN+MT",
+    "status": "429 (gave up after 3 retries)",
+    "items": 0
    },
    {
-    "country": "CM+QA",
+    "country": "VU+BF",
     "status": "ok",
     "items": 0
    }
   ],
-  "candidates": 517,
+  "candidates": 498,
   "published": 0,
   "merged": 0,
-  "rejected": 0,
+  "rejected": 1,
   "submissions": 0,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
