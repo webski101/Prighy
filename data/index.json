@@ -1,5 +1,85 @@
 [
  {
+  "slug": "instead-of-burning-dry-leaves-this-scientist-0cc0b",
+  "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+  "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-22T06:26:33.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "An Indian scientist developed a method to convert agricultural waste into clean cooking fuel, reducing stubble burning and air pollution.",
+  "passItOn": {
+   "title": "Support Local Clean Energy",
+   "description": "Research local initiatives promoting agricultural waste recycling and share your findings online,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+    "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
+ },
+ {
+  "slug": "at-22-she-learned-to-stop-laughing-d91a8",
+  "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
+  "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-22T02:30:37.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "A senior female police officer champions empowerment, encouraging women to express themselves freely without societal pressure.",
+  "passItOn": {
+   "title": "Mentor Someone Today",
+   "description": "Offer words of encouragement to a young person starting their professional journey,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+    "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.91
+ },
+ {
   "slug": "new-flying-frog-species-discovered-at-a-53e4a",
   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
@@ -43,6 +123,100 @@
    ]
   },
   "score": 7.98
+ },
+ {
+  "slug": "the-science-of-surviving-holiday-sleep-loss-91786",
+  "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
+  "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-22T00:00:33.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": null,
+  "category": "health",
+  "summary": "Research shows that short naps or brisk walks can significantly improve memory and cognitive function after severe sleep deprivation.",
+  "passItOn": {
+   "title": "Take a Refreshing Walk",
+   "description": "Go for a ten-minute brisk walk outdoors during your break today,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
+    "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.pnas.org/doi/10.1073/pnas.2528246123",
+    "https://pubmed.ncbi.nlm.nih.gov/16796222/",
+    "https://www.sciencedirect.com/science/article/pii/S0031938426002623",
+    "https://pubmed.ncbi.nlm.nih.gov/37977251/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/",
+    "https://onlinelibrary.wiley.com/doi/10.1111/jsr.14117",
+    "https://www.cdc.gov/sleep/about/index.html"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.86
+ },
+ {
+  "slug": "this-food-packaging-breaks-down-like-an-7108a",
+  "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+  "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-22T00:00:31.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "CA",
+  "category": "innovation",
+  "summary": "A Canadian company is launching biodegradable food packaging made from seaweed that breaks down easily in backyard compost bins.",
+  "passItOn": {
+   "title": "Compost Organic Waste",
+   "description": "Start a small countertop compost bin for your daily fruit and vegetable peels,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+    "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.worldwildlife.org/our-work/oceans/sustainable-seafood/farmed-seafood/farmed-seaweed/",
+    "https://www.worldbank.org/en/news/press-release/2023/08/16/new-farmed-seaweed-markets-could-reach-11-8-billion-by-2030",
+    "https://iucn.org/resources/issues-brief/plastic-pollution"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.86
  },
  {
   "slug": "combatting-trafficking-giant-african-rats-demonstrate-scent-7f39e",
@@ -1513,6 +1687,86 @@
    ]
   },
   "score": 8.52
+ },
+ {
+  "slug": "pacific-races-to-find-drought-proof-crops-621ec",
+  "title": "Pacific races to find drought-proof crops before the next El Niño",
+  "url": "https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-20T18:40:37.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": null,
+  "category": "science",
+  "summary": "Regional organizations in the Pacific are testing resilient crop varieties to withstand upcoming drought conditions.",
+  "passItOn": {
+   "title": "Plant Drought-Resistant Flora",
+   "description": "Add a hardy, low-water succulent or native plant to your garden,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino",
+    "title": "Pacific races to find drought-proof crops before the next El Niño"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.34
+ },
+ {
+  "slug": "fijians-spared-increase-in-power-bills-in-247ef",
+  "title": "Fijians spared increase in power bills in 2027, inflation remains high",
+  "url": "https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-20T18:40:37.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "FJ",
+  "category": "community",
+  "summary": "The Fijian government announced that household and business electricity bills will not increase in the upcoming year.",
+  "passItOn": {
+   "title": "Audit Home Energy Use",
+   "description": "Unplug idle household appliances to reduce unnecessary energy consumption,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high",
+    "title": "Fijians spared increase in power bills in 2027, inflation remains high"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.34
  },
  {
   "slug": "eating-walnuts-can-lower-cholesterol-alzheimers-risk-c888b",
@@ -3439,6 +3693,86 @@
    ]
   },
   "score": 7.32
+ },
+ {
+  "slug": "bougainville-leadership-reaffirms-roadmap-to-independence-403c5",
+  "title": "Bougainville leadership reaffirms roadmap to independence",
+  "url": "https://www.rnz.co.nz/news/pacific/3266515/bougainville-leadership-reaffirms-roadmap-to-independence",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-17T23:40:10.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "PG",
+  "category": "community",
+  "summary": "Regional leaders confirmed their ongoing political plan for self-governance.",
+  "passItOn": {
+   "title": "Learn about regional histories",
+   "description": "Read a public library book regarding autonomous regions. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3266515/bougainville-leadership-reaffirms-roadmap-to-independence",
+    "title": "Bougainville leadership reaffirms roadmap to independence"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.14
+ },
+ {
+  "slug": "rabuka-secures-crucial-votes-to-secure-fijis-74611",
+  "title": "Rabuka secures crucial votes to secure Fiji's first-ever national referendum",
+  "url": "https://www.rnz.co.nz/news/pacific/3257445/rabuka-secures-crucial-votes-to-secure-fiji-s-first-ever-national-referendum",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-17T20:53:58.000Z",
+  "firstSeenAt": "2026-12-22T07:41:09.639Z",
+  "country": "FJ",
+  "category": "community",
+  "summary": "Lawmakers successfully passed legislation enabling the nation's inaugural public vote on constitutional matters.",
+  "passItOn": {
+   "title": "Register to vote locally",
+   "description": "Check your voter registration status online today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3257445/rabuka-secures-crucial-votes-to-secure-fiji-s-first-ever-national-referendum",
+    "title": "Rabuka secures crucial votes to secure Fiji's first-ever national referendum"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.09
  },
  {
   "slug": "australian-researchers-use-environmental-dna-to-detect-3286b",
