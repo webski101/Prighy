@@ -1,5 +1,128 @@
 [
  {
+  "slug": "new-york-becomes-second-us-city-to-1ec70",
+  "title": "New York Becomes Second US City to Ban Surveillance Pricing",
+  "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-22T12:00:45.000Z",
+  "firstSeenAt": "2026-12-22T13:00:45.028Z",
+  "country": "US",
+  "category": "innovation",
+  "summary": "New York City enacted legislation prohibiting online retailers from using personal data to dynamically inflate prices for individual shoppers.",
+  "passItOn": {
+   "title": "Clear your browser cookies",
+   "description": "Clear your browser history and cookies to prevent online stores from tracking your shopping habits. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+    "title": "New York Becomes Second US City to Ban Surveillance Pricing"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
+ },
+ {
+  "slug": "a-new-shark-species-has-been-identified-a9194",
+  "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
+  "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-22T11:30:37.000Z",
+  "firstSeenAt": "2026-12-22T13:00:45.028Z",
+  "country": "IN",
+  "category": "science",
+  "summary": "Researchers identified a distinct new species of deep-sea bramble shark inhabiting the waters off the coast of Kerala.",
+  "passItOn": {
+   "title": "Learn about marine species",
+   "description": "Read an educational article about ocean wildlife and share a fun fact with a friend today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
+    "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334975&amp;reg=48&amp;lang=2"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.97
+ },
+ {
+  "slug": "17-yo-maharashtra-boy-builds-scrap-robot-b9059",
+  "title": "17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier",
+  "url": "https://thebetterindia.com/web-stories/young-achievers/krushibot-farming-robot-teen-innovator-aditiya-pingalemaharastra-kisan-diwas-12936282",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-22T09:13:45.000Z",
+  "firstSeenAt": "2026-12-22T13:00:45.028Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "A teenager in Maharashtra constructed an agricultural robot out of discarded scrap materials to assist local farmers.",
+  "passItOn": {
+   "title": "Repurpose household scrap",
+   "description": "Find an unused household item and turn it into something useful for your home garden. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/web-stories/young-achievers/krushibot-farming-robot-teen-innovator-aditiya-pingalemaharastra-kisan-diwas-12936282",
+    "title": "17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.93
+ },
+ {
   "slug": "10-notable-books-on-conservation-and-the-c0724",
   "title": "10 notable books on conservation and the environment published in 2026",
   "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
