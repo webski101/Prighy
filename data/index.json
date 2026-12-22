@@ -85,55 +85,6 @@
   "score": 7.98
  },
  {
-  "slug": "the-science-of-surviving-holiday-sleep-loss-91786",
-  "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
-  "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
-  "source": "The Optimist Daily",
-  "domain": "optimistdaily.com",
-  "publishedAt": "2026-12-22T00:00:33.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": null,
-  "category": "health",
-  "summary": "Research shows that short naps or brisk walks can significantly improve memory and cognitive function after severe sleep deprivation.",
-  "passItOn": {
-   "title": "Take a Refreshing Walk",
-   "description": "Go for a ten-minute brisk walk outdoors during your break today,. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "optimistdaily.com",
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
-    "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://www.pnas.org/doi/10.1073/pnas.2528246123",
-    "https://pubmed.ncbi.nlm.nih.gov/16796222/",
-    "https://www.sciencedirect.com/science/article/pii/S0031938426002623",
-    "https://pubmed.ncbi.nlm.nih.gov/37977251/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/",
-    "https://onlinelibrary.wiley.com/doi/10.1111/jsr.14117",
-    "https://www.cdc.gov/sleep/about/index.html"
-   ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 8.86
- },
- {
   "slug": "this-food-packaging-breaks-down-like-an-7108a",
   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
@@ -1527,86 +1478,6 @@
    ]
   },
   "score": 8.52
- },
- {
-  "slug": "pacific-races-to-find-drought-proof-crops-621ec",
-  "title": "Pacific races to find drought-proof crops before the next El Niño",
-  "url": "https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-20T18:40:37.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": null,
-  "category": "science",
-  "summary": "Regional organizations are testing drought-resistant crop varieties to improve food security against climate variability.",
-  "passItOn": {
-   "title": "Start a Small Garden",
-   "description": "Plant a few drought-tolerant herbs or vegetables in a pot at home. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino",
-    "title": "Pacific races to find drought-proof crops before the next El Niño"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.34
- },
- {
-  "slug": "fijians-spared-increase-in-power-bills-in-247ef",
-  "title": "Fijians spared increase in power bills in 2027, inflation remains high",
-  "url": "https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-20T18:40:37.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": "FJ",
-  "category": "community",
-  "summary": "The government announced that electricity rates will remain unchanged for households and businesses in the coming year.",
-  "passItOn": {
-   "title": "Conserve Energy",
-   "description": "Turn off lights and unplug electronics when not in use to reduce your energy consumption. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high",
-    "title": "Fijians spared increase in power bills in 2027, inflation remains high"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.95,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.34
  },
  {
   "slug": "eating-walnuts-can-lower-cholesterol-alzheimers-risk-c888b",
@@ -3365,50 +3236,6 @@
   "score": 5.31
  },
  {
-  "slug": "as-record-el-nino-nears-its-peak-f6982",
-  "title": "As record El Niño nears its peak, early action brings outsized returns: report",
-  "url": "https://www.eco-business.com/news/as-record-el-nino-nears-its-peak-early-action-brings-outsized-returns-report/",
-  "source": "Eco-Business",
-  "domain": "eco-business.com",
-  "publishedAt": "2026-12-18T02:22:00.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": null,
-  "category": "science",
-  "summary": "A report confirms that early disaster preparation investments in Southeast Asia yielded significant financial returns during the 2023-2024 period.",
-  "passItOn": {
-   "title": "Prepare an emergency kit",
-   "description": "Assemble a basic emergency supply kit for your home with water, non-perishable food, and a first-aid kit. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "eco-business.com",
-    "source": "Eco-Business",
-    "url": "https://www.eco-business.com/news/as-record-el-nino-nears-its-peak-early-action-brings-outsized-returns-report/",
-    "title": "As record El Niño nears its peak, early action brings outsized returns: report"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://openknowledge.fao.org/items/f743a79e-2b0d-41c1-805b-bf3b66c4f6bd",
-    "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en"
-   ],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.31
- },
- {
   "slug": "uk-students-are-pushing-fossil-fuel-recruitment-5baf9",
   "title": "UK students are pushing fossil fuel recruitment off campus",
   "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
@@ -3450,46 +3277,6 @@
    ]
   },
   "score": 7.32
- },
- {
-  "slug": "rabuka-secures-crucial-votes-to-secure-fijis-74611",
-  "title": "Rabuka secures crucial votes to secure Fiji's first-ever national referendum",
-  "url": "https://www.rnz.co.nz/news/pacific/3257445/rabuka-secures-crucial-votes-to-secure-fiji-s-first-ever-national-referendum",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-17T20:53:58.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": "FJ",
-  "category": "community",
-  "summary": "Fiji's legislature passed a bill to hold the nation's first-ever constitutional referendum early next year.",
-  "passItOn": {
-   "title": "Register to vote",
-   "description": "Check your local voter registration status and ensure your information is up to date for upcoming elections. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3257445/rabuka-secures-crucial-votes-to-secure-fiji-s-first-ever-national-referendum",
-    "title": "Rabuka secures crucial votes to secure Fiji's first-ever national referendum"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 3.09
  },
  {
   "slug": "australian-researchers-use-environmental-dna-to-detect-3286b",
@@ -5550,49 +5337,6 @@
    ]
   },
   "score": 5.23
- },
- {
-  "slug": "how-filipino-internet-users-pushed-back-against-11792",
-  "title": "How Filipino internet users pushed back against the Discord platform ban",
-  "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
-  "source": "Global Voices",
-  "domain": "globalvoices.org",
-  "publishedAt": "2026-12-15T08:27:37.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "PH",
-  "category": "community",
-  "summary": "Filipino internet users successfully campaigned against a proposed ban on the Discord platform.",
-  "passItOn": {
-   "title": "Support digital literacy",
-   "description": "Share a helpful guide on how to use online platforms safely and responsibly with a friend. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "globalvoices.org",
-    "source": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
-    "title": "How Filipino internet users pushed back against the Discord platform ban"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://dict.gov.ph/news-and-updates/27843"
-   ],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 5.13
  },
  {
   "slug": "todays-cooking-oil-could-become-tomorrows-soap-e635b",

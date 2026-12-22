@@ -15,6 +15,7 @@ function group(reason: string): string {
 }
 
 const GROUP_LABELS: Record<string, string> = {
+  editor: "Removed on review",
   bait: "Clickbait headline",
   blocklist: "PR wire or content farm",
   stale: "Too old or undated",

@@ -1144,5 +1144,41 @@
   "domain": "mongabay.com",
   "reason": "judge: not a real event",
   "at": "2026-12-22T08:00:47.870Z"
+ },
+ {
+  "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
+  "domain": "optimistdaily.com",
+  "reason": "editor: advice article, not an event",
+  "at": "2026-12-22T08:42:03.348Z"
+ },
+ {
+  "title": "Pacific races to find drought-proof crops before the next El Niño",
+  "domain": "rnz.co.nz",
+  "reason": "editor: not a completed good event",
+  "at": "2026-12-22T08:42:03.349Z"
+ },
+ {
+  "title": "Fijians spared increase in power bills in 2027, inflation remains high",
+  "domain": "rnz.co.nz",
+  "reason": "editor: not good news (inflation remains high)",
+  "at": "2026-12-22T08:42:03.349Z"
+ },
+ {
+  "title": "As record El Niño nears its peak, early action brings outsized returns: report",
+  "domain": "eco-business.com",
+  "reason": "editor: report about a threat",
+  "at": "2026-12-22T08:42:03.349Z"
+ },
+ {
+  "title": "Rabuka secures crucial votes to secure Fiji's first-ever national referendum",
+  "domain": "rnz.co.nz",
+  "reason": "editor: politics",
+  "at": "2026-12-22T08:42:03.349Z"
+ },
+ {
+  "title": "How Filipino internet users pushed back against the Discord platform ban",
+  "domain": "globalvoices.org",
+  "reason": "editor: political dispute",
+  "at": "2026-12-22T08:42:03.349Z"
  }
 ]

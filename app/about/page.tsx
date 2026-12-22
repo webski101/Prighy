@@ -49,7 +49,7 @@ export default function About() {
           <li>
             <strong className="text-ink">The whole world</strong> via the <a href="https://www.gdeltproject.org/" className="underline hover:text-accent">GDELT</a> news index,
             which translates coverage in 65 languages. Each hour we ask about 8 countries for very positive-toned coverage, rotating toward countries
-            that rarely make international headlines.
+            that rarely make international headlines. This is a best-effort extra: GDELT is often rate-limited, and most stories come from the outlets above.
           </li>
           <li>
             <strong className="text-ink">poidh on Base</strong>: accepted kindness bounties (people paid on-chain for real-world good, with photo proof)

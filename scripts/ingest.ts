@@ -148,6 +148,18 @@ async function main() {
     const out = await judge.judge(toJudge);
     for (const [id, v] of out) verdicts.set(id, v);
     log(`judge: ${out.size}/${toJudge.length} verdicts in ${judge.calls} calls`);
+    if (!out.size && toJudge.length) {
+      // every model is overloaded or out of quota: let the strict rules pass what they can. Those stories are
+      // provisional and get re-judged; whatever the rules refuse stays unjudged and waits for the LLM.
+      let n = 0;
+      for (const { rep } of reps) {
+        if (rep.origin !== "rss") continue;
+        const v = rulesJudge(rep.title, rep.snippet);
+        if (v.pass) verdicts.set(hash(rep.canonical, 8), { rules: v });
+        if (v.pass) n++;
+      }
+      log(`judge: LLM unavailable this run, rules fallback passed ${n}`);
+    }
   } else {
     for (const { rep } of reps) if (rep.origin === "rss") verdicts.set(hash(rep.canonical, 8), { rules: rulesJudge(rep.title, rep.snippet) });
   }
