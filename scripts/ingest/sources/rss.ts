@@ -38,6 +38,16 @@ function link(v: unknown): string {
   return text(v);
 }
 
+// Spanish, Portuguese and Indonesian month abbreviations that differ from English
+const MONTHS: Record<string, string> = {
+  ene: "Jan", fev: "Feb", abr: "Apr", mai: "May", mei: "May", ago: "Aug", agu: "Aug", set: "Sep", out: "Oct", okt: "Oct", dic: "Dec", dez: "Dec", des: "Dec",
+};
+
+/** Some feeds localise pubDate ("21 Dic 2026"), which Date.parse can't read. */
+export function englishMonths(date: string): string {
+  return date.replace(/^(?:\p{L}+,\s*)?(\d{1,2}) (\p{L}{3})\p{L}* (\d{4})/u, (_, d, m, y) => `${d} ${MONTHS[m.toLowerCase()] ?? m} ${y}`);
+}
+
 /** Parse RSS 2.0, RSS 1.0 (RDF) or Atom into raw items. */
 export function parseFeed(xml: string): { title: string; url: string; date: string; snippet: string }[] {
   const doc = parser.parse(xml);
@@ -49,7 +59,7 @@ export function parseFeed(xml: string): { title: string; url: string; date: stri
     .map((it: Record<string, unknown>) => ({
       title: decodeEntities(stripTags(text(it.title))),
       url: link(it.link ?? it.guid).trim(),
-      date: text(it.pubDate ?? it.published ?? it.updated ?? it["dc:date"] ?? it.date),
+      date: englishMonths(text(it.pubDate ?? it.published ?? it.updated ?? it["dc:date"] ?? it.date)),
       snippet: stripTags(text(it.description ?? it.summary ?? it["content:encoded"] ?? it.content)).slice(0, 500),
     }))
     .filter((i) => i.title && /^https?:\/\//.test(i.url));

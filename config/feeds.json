@@ -6,7 +6,7 @@
       "url": "https://www.positive.news/feed/",
       "tier": 3,
       "verifiedAt": null,
-      "note": "403 from the dev sandbox IP; verified at runtime by the hourly job"
+      "note": "answers 403 to servers so far; retried every run"
     },
     {
       "name": "Good News Network",
@@ -36,8 +36,8 @@
       "name": "Fix the News",
       "url": "https://fixthenews.com/feed",
       "tier": 3,
-      "verifiedAt": null,
-      "note": "308-redirects to substack.fixthenews.com/feed (confirmed); followed at runtime"
+      "verifiedAt": "2026-12-21",
+      "note": "redirects to substack.fixthenews.com/feed; followed at runtime"
     },
     {
       "name": "Mongabay",
@@ -50,6 +50,72 @@
       "url": "https://www.sciencedaily.com/rss/top.xml",
       "tier": 2,
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "name": "The Better India",
+      "url": "https://thebetterindia.com/feed/",
+      "tier": 3,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Mongabay Latam",
+      "url": "https://es.mongabay.com/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Mongabay Brasil",
+      "url": "https://brasil.mongabay.com/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Mongabay India",
+      "url": "https://india.mongabay.com/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Global Voices",
+      "url": "https://globalvoices.org/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Eco-Business",
+      "url": "https://www.eco-business.com/feeds/news/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "Dialogue Earth",
+      "url": "https://dialogue.earth/en/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "How We Made It In Africa",
+      "url": "https://www.howwemadeitinafrica.com/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "BirdLife International",
+      "url": "https://www.birdlife.org/feed/",
+      "tier": 2,
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "name": "RNZ Pacific",
+      "url": "https://www.rnz.co.nz/rss/pacific.xml",
+      "tier": 1,
+      "verifiedAt": "2026-12-22"
     }
   ]
 }

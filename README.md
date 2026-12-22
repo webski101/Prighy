@@ -31,7 +31,7 @@ There is no database and no server to keep alive.
 
 ## Sources
 
-- **Curated RSS**: Good News Network, Reasons to be Cheerful, The Optimist Daily, Good Good Good, Fix the News, Mongabay, ScienceDaily, Positive News. Feeds are re-checked every run; one that fails is skipped and logged in `data/state.json`. Positive News currently answers 403 to servers. EurekAlert was left out because no working feed URL could be verified.
+- **Curated RSS**: Good News Network, Reasons to be Cheerful, The Optimist Daily, Good Good Good, Fix the News, Mongabay (global, Latin America, Brazil, Indonesia, India), ScienceDaily, The Better India, Global Voices, Eco-Business, Dialogue Earth, How We Made It In Africa, BirdLife International, RNZ Pacific, Positive News. Feeds are re-checked every run; one that fails is skipped and logged in `data/state.json`. Positive News currently answers 403 to servers. EurekAlert was left out because no working feed URL could be verified.
 - **[GDELT DOC 2.0](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/)**: about 8 countries per run, weighted toward the ones with the fewest stories. Best effort: the run succeeds without it. GDELT stories need the LLM judge.
 - **poidh V3 on Base** (`0x5555Fa783936C260f77385b4E153B9725feF1719`): accepted kindness bounties with photo proof, and open ones anyone can complete. Read-only view calls. The ABI is copied from [poidh-app](https://github.com/picsoritdidnthappen/poidh-app).
 - **Visitors**: [/submit](https://prighy.vercel.app/submit) opens a GitHub issue. The next run judges it with the same gate, comments the verdict and closes it.

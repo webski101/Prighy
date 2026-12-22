@@ -101,7 +101,7 @@ For each item decide, conservatively:
 - manufactured: "none" unless it is corporate_pr (company praising itself), product_launch, celebrity (celebrity gesture as the main point), sponsored, astroturf, or unverifiable_viral (anonymous social-media anecdote with no named people/places).
 - category: one of ${CATEGORIES.join(", ")}.
 - country: ISO-3166 alpha-2 code of where it happened (not where the outlet is), or null if global/unclear.
-- summary: at most 25 words, plain and factual, written in your own words. Never copy phrases from the headline or snippet.
+- summary: always in English, even when the headline is not; at most 25 words, plain and factual, written in your own words. Never copy phrases from the headline or snippet.
 - confidence: 0..1 that all of the above is right and the story is real and positive.
 - pass_it_on: {title (<=60 chars), description}: ONE safe, legal, local action a reader could do today, inspired by the story. It must never involve children/minors, danger, strangers' private information, trespassing, or sending money to strangers. The description must end with exactly "pics or it didn't happen".
 Return JSON: {"items":[...]} with one entry per input id, same ids.`;

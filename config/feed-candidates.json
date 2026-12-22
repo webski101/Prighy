@@ -1,32 +1,35 @@
 {
   "$comment": "Feeds under consideration. Nothing here is used by the site: run the 'feeds' workflow, and move the ones that pass into feeds.json.",
   "feeds": [
-    { "name": "Mongabay India", "url": "https://india.mongabay.com/feed/", "tier": 2 },
-    { "name": "Mongabay Latam", "url": "https://es.mongabay.com/feed/", "tier": 2 },
-    { "name": "Mongabay Brasil", "url": "https://brasil.mongabay.com/feed/", "tier": 2 },
-    { "name": "Mongabay Indonesia", "url": "https://mongabay.co.id/feed/", "tier": 2 },
-    { "name": "Mongabay Africa", "url": "https://africa.mongabay.com/feed/", "tier": 2 },
-    { "name": "Global Voices", "url": "https://globalvoices.org/feed/", "tier": 2 },
-    { "name": "Global Press Journal", "url": "https://globalpressjournal.com/feed/", "tier": 2 },
-    { "name": "The Better India", "url": "https://thebetterindia.com/feed/", "tier": 3 },
-    { "name": "The Better India", "url": "https://thebetterindia.com/rss", "tier": 3 },
-    { "name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "tier": 2 },
-    { "name": "UN News Africa", "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml", "tier": 2 },
-    { "name": "SciDev.Net", "url": "https://www.scidev.net/global/feed/", "tier": 2 },
-    { "name": "Dialogue Earth", "url": "https://dialogue.earth/en/feed/", "tier": 2 },
-    { "name": "Inter Press Service", "url": "https://www.ipsnews.net/feed/", "tier": 2 },
-    { "name": "Good News from Indonesia", "url": "https://www.goodnewsfromindonesia.id/feed", "tier": 3 },
-    { "name": "The Guardian: The Upside", "url": "https://www.theguardian.com/world/series/the-upside/rss", "tier": 3 },
-    { "name": "BirdLife International", "url": "https://www.birdlife.org/feed/", "tier": 2 },
-    { "name": "IUCN", "url": "https://iucn.org/rss.xml", "tier": 2 },
-    { "name": "Conservation news Asia", "url": "https://www.eco-business.com/feeds/news/", "tier": 2 },
-    { "name": "Good Things Guy", "url": "https://www.goodthingsguy.com/feed/", "tier": 3 },
-    { "name": "Good News Pilipinas", "url": "https://www.goodnewspilipinas.com/feed/", "tier": 3 },
-    { "name": "How We Made It In Africa", "url": "https://www.howwemadeitinafrica.com/feed/", "tier": 2 },
-    { "name": "Squirrel News", "url": "https://squirrel-news.net/feed/", "tier": 3 },
-    { "name": "Beautiful News", "url": "https://beautifulnews.africa/feed/", "tier": 3 },
-    { "name": "Pacific RNZ", "url": "https://www.rnz.co.nz/rss/pacific.xml", "tier": 1 },
-    { "name": "Good News Magazin", "url": "https://goodnews-magazin.de/feed/", "tier": 3 },
-    { "name": "Buenas Noticias", "url": "https://www.noticiaspositivas.org/feed/", "tier": 3 }
+    {
+      "name": "UN News Africa",
+      "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
+      "tier": 2
+    },
+    {
+      "name": "Inter Press Service",
+      "url": "https://www.ipsnews.net/feed/",
+      "tier": 2
+    },
+    {
+      "name": "Good Things Guy",
+      "url": "https://www.goodthingsguy.com/feed/",
+      "tier": 3
+    },
+    {
+      "name": "Good News Pilipinas",
+      "url": "https://www.goodnewspilipinas.com/feed/",
+      "tier": 3
+    },
+    {
+      "name": "Squirrel News",
+      "url": "https://squirrel-news.net/feed/",
+      "tier": 3
+    },
+    {
+      "name": "Good News Magazin",
+      "url": "https://goodnews-magazin.de/feed/",
+      "tier": 3
+    }
   ]
 }

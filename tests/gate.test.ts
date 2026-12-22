@@ -13,6 +13,7 @@ import { makeSlug } from "../scripts/ingest/store";
 import { cleanGdeltTitle, gdeltQuery, groupCountries, MAX_QUERY, pickCountries } from "../scripts/ingest/sources/gdelt";
 import { keywordKind, resolveUri } from "../scripts/ingest/sources/poidh";
 import { safePublicUrl, pageInfo } from "../scripts/ingest/sources/submissions";
+import { englishMonths, parseFeed } from "../scripts/ingest/sources/rss";
 import type { Story } from "../lib/types";
 import { findCountryInText } from "../lib/countries";
 
@@ -238,6 +239,22 @@ describe("daily editions don't repeat themselves", () => {
     const e = buildFreshEdition(pool, used);
     expect(e.relaxed).toBe(false);
     expect(e.stories).toHaveLength(7);
+  });
+});
+
+describe("localised feed dates", () => {
+  it.each([
+    ["21 Dic 2026 22:24:25 +0000", "2026-12-21T22:24:25.000Z"],
+    ["21 Dez 2026 18:58:26 +0000", "2026-12-21T18:58:26.000Z"],
+    ["22 Des 2026 01:01:50 +0000", "2026-12-22T01:01:50.000Z"],
+    ["Mon, 21 Dec 2026 19:00:37 +0530", "2026-12-21T13:30:37.000Z"],
+    ["2026-12-21T10:00:00Z", "2026-12-21T10:00:00.000Z"],
+  ])("%s", (raw, iso) => {
+    expect(new Date(englishMonths(raw)).toISOString()).toBe(iso);
+  });
+  it("applies to parsed items", () => {
+    const [i] = parseFeed("<rss><channel><item><title>Hola</title><link>https://a.com/x</link><pubDate>03 Ene 2027 10:00:00 +0000</pubDate></item></channel></rss>");
+    expect(Date.parse(i.date)).toBe(Date.parse("2027-01-03T10:00:00Z"));
   });
 });
 
