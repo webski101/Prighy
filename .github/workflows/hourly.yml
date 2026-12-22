@@ -1,0 +1,17 @@
+name: hourly
+
+# Timer for refresh.yml. Lives in its own file because GitHub never fired the schedule in refresh.yml,
+# which was registered before the repository had a default branch.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+
+permissions:
+  contents: write
+  issues: write
+  models: read
+
+jobs:
+  refresh:
+    uses: ./.github/workflows/refresh.yml
+    secrets: inherit

@@ -1,9 +1,8 @@
 name: refresh
 
+# Started every hour by hourly.yml, or by hand.
 on:
-  schedule:
-    # hourly; GitHub only runs schedules from the default branch and may start them late
-    - cron: "17 * * * *"
+  workflow_call:
   workflow_dispatch:
 
 permissions:
