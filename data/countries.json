@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:00:32.360Z",
+ "updatedAt": "2026-12-22T21:57:19.248Z",
  "windowDays": 30,
  "counts": {
   "US": 26,
@@ -30,7 +30,13 @@
   "GH": 1,
   "CR": 1,
   "CL": 1,
-  "HK": 1
+  "HK": 1,
+  "KE": 1,
+  "ZA": 1,
+  "MZ": 1,
+  "PG": 1,
+  "VU": 1,
+  "NU": 1
  },
  "names": {
   "US": "United States",
@@ -61,6 +67,12 @@
   "GH": "Ghana",
   "CR": "Costa Rica",
   "CL": "Chile",
-  "HK": "HK"
+  "HK": "HK",
+  "KE": "Kenya",
+  "ZA": "South Africa",
+  "MZ": "Mozambique",
+  "PG": "Papua New Guinea",
+  "VU": "Vanuatu",
+  "NU": "NU"
  }
 }

@@ -1,5 +1,205 @@
 [
  {
+  "slug": "whats-in-a-name-for-little-known-4a1ee",
+  "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+  "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-22T21:08:05.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "ZA",
+  "category": "environment",
+  "summary": "Conservationists document biodiversity in the Great African Seaforest to help secure official environmental protection for kelp ecosystems.",
+  "passItOn": {
+   "title": "Explore local flora",
+   "description": "Visit a nearby park and identify three native plant species. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+    "title": "What’s in a name? For little-known kelp forests, the chance at protection"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.99
+ },
+ {
+  "slug": "las-ratas-gigantes-africanas-demuestran-que-su-ce39a",
+  "title": "Las ratas gigantes africanas demuestran que su olfato sirve para detectar el tráfico de fauna",
+  "url": "https://es.mongabay.com/short-article/2026/12/ratas-gigantes-africanas-olfato-sirve-para-detectar-trafico-fauna/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-22T21:04:34.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": null,
+  "category": "animals",
+  "summary": "Researchers demonstrated that African giant pouched rats can be trained to use their scent detection to uncover illegal wildlife trafficking.",
+  "passItOn": {
+   "title": "Train your dog",
+   "description": "Spend ten minutes teaching your pet dog a simple scent-finding game indoors. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/12/ratas-gigantes-africanas-olfato-sirve-para-detectar-trafico-fauna/",
+    "title": "Las ratas gigantes africanas demuestran que su olfato sirve para detectar el tráfico de fauna"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.98
+ },
+ {
+  "slug": "mariner-osullivan-sign-with-png-chiefs-306bf",
+  "title": "Mariner, O'Sullivan sign with PNG Chiefs",
+  "url": "https://www.rnz.co.nz/news/pacific/3315838/mariner-o-sullivan-sign-with-png-chiefs",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-22T20:05:32.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "PG",
+  "category": "achievement",
+  "summary": "Rugby players Mariner and O'Sullivan officially signed contracts with the PNG Chiefs team.",
+  "passItOn": {
+   "title": "Play a game",
+   "description": "Throw or kick a ball around outdoors with friends or family. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3315838/mariner-o-sullivan-sign-with-png-chiefs",
+    "title": "Mariner, O'Sullivan sign with PNG Chiefs"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.97
+ },
+ {
+  "slug": "vanuatu-gets-us20-million-for-loss-and-ce14f",
+  "title": "Vanuatu gets $US20 million for loss and damage; NZ$6 million for drought",
+  "url": "https://www.rnz.co.nz/news/pacific/3315837/vanuatu-gets-us20-million-for-loss-and-damage-nz-6-million-for-drought",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-22T20:05:32.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "VU",
+  "category": "environment",
+  "summary": "Vanuatu secured international financial assistance to support climate-related loss, damage repair, and drought relief.",
+  "passItOn": {
+   "title": "Conserve water",
+   "description": "Turn off the tap while brushing your teeth today to reduce water usage. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3315837/vanuatu-gets-us20-million-for-loss-and-damage-nz-6-million-for-drought",
+    "title": "Vanuatu gets $US20 million for loss and damage; NZ$6 million for drought"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.97
+ },
+ {
+  "slug": "we-need-to-build-stronger-before-the-b5635",
+  "title": "'We need to build stronger before the storm' - Niue talks resilience with Japan",
+  "url": "https://www.rnz.co.nz/news/pacific/3315800/we-need-to-build-stronger-before-the-storm-niue-talks-resilience-with-japan",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-22T20:00:37.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "NU",
+  "category": "environment",
+  "summary": "Niue engaged in bilateral talks with Japan focused on fortifying international port infrastructure against extreme weather events.",
+  "passItOn": {
+   "title": "Prepare home kit",
+   "description": "Check and restock emergency supplies like flashlights and batteries at home. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3315800/we-need-to-build-stronger-before-the-storm-niue-talks-resilience-with-japan",
+    "title": "'We need to build stronger before the storm' - Niue talks resilience with Japan"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.97
+ },
+ {
   "slug": "tatas-for-toys-strippers-break-own-record-193e5",
   "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
   "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
@@ -38,6 +238,89 @@
    ]
   },
   "score": 7
+ },
+ {
+  "slug": "ancient-forests-swallowed-by-the-ocean-have-36ef4",
+  "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+  "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-22T19:30:06.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "MZ",
+  "category": "environment",
+  "summary": "Submerged ancient forests off Mozambique's coast have been identified as thriving peat reefs supporting high marine biodiversity.",
+  "passItOn": {
+   "title": "Learn about marine life",
+   "description": "Read an article about local underwater ecosystems to understand marine habitat preservation. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+    "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.nature.com/articles/s41598-026-65430-7"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.96
+ },
+ {
+  "slug": "young-maasai-warriors-swap-lion-killing-for-5548a",
+  "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+  "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-22T18:34:59.000Z",
+  "firstSeenAt": "2026-12-22T21:57:19.248Z",
+  "country": "KE",
+  "category": "community",
+  "summary": "Maasai warriors gathered for an athletic competition designed to replace traditional lion hunting with sports to protect big cats.",
+  "passItOn": {
+   "title": "Organize a run",
+   "description": "Go for a workout or fun run at your neighborhood park today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+    "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.94
  },
  {
   "slug": "gold-coins-clinking-into-salvation-army-kettles-189a4",
