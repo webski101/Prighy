@@ -143,9 +143,9 @@ describe("model ranking", () => {
     expect(rankModels(["openai/gpt-4o-mini", "openai/gpt-4.1-mini", "x/y"], "x/y")).toEqual(["x/y", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"]);
     expect(rankModels(["gpt-4.1-mini"])).toEqual(["gpt-4.1-mini"]);
   });
-  it("picks stable Gemini Flash models, newest first, never previews or image models", () => {
+  it("picks stable Gemini Flash models, newest first, never lite, preview or image models", () => {
     const ids = ["gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash-image", "gemini-2.5-pro", "gemini-flash-latest"];
-    expect(rankModels(ids)).toEqual(["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]);
+    expect(rankModels(ids)).toEqual(["gemini-3.5-flash", "gemini-2.5-flash", "gemini-flash-latest"]);
   });
 });
 
@@ -361,7 +361,7 @@ describe("judge resilience", () => {
     vi.stubEnv("GITHUB_TOKEN", "");
     vi.stubEnv("MODEL", "");
     vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
-      if (String(url).endsWith("/models")) return Response.json({ data: ["3.8-flash", "3.7-flash", "3.5-flash-lite"].map((m) => ({ id: `models/gemini-${m}` })) });
+      if (String(url).endsWith("/models")) return Response.json({ data: ["3.8-flash", "3.7-flash", "3.5-flash"].map((m) => ({ id: `models/gemini-${m}` })) });
       const body = JSON.parse(String(init!.body));
       if (body.model === "gemini-3.8-flash") return new Response("overloaded", { status: 503 });
       if (body.model === "gemini-3.7-flash") return new Response("Quota exceeded: GenerateRequestsPerDay", { status: 429 });
@@ -379,6 +379,6 @@ describe("judge resilience", () => {
     await vi.advanceTimersByTimeAsync(5 * 60_000);
     const out = await run;
     expect(out.size).toBe(20);
-    expect(out.get("i0")!.model).toBe("gemini-3.5-flash-lite");
+    expect(out.get("i0")!.model).toBe("gemini-3.5-flash");
   });
 });

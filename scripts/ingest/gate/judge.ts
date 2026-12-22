@@ -232,7 +232,8 @@ async function pickModels(p: Provider): Promise<string[]> {
 
 /**
  * Models to try, best first: the configured one, then small OpenAI models, then stable Gemini Flash
- * (newest first, full Flash before Flash-Lite). The spares take over when a model's quota runs out.
+ * (newest first). The spares take over when a model's quota runs out. Flash-Lite is left out: it waved through
+ * bad news and politics, and it is better for headlines to wait an hour for a stronger model.
  */
 export function rankModels(ids: string[], wanted?: string): string[] {
   const has = new Set(ids);
@@ -240,12 +241,11 @@ export function rankModels(ids: string[], wanted?: string): string[] {
   const named = [wanted, ...FALLBACKS].filter((m): m is string => !!m).flatMap((m) => [m, m.replace(/^openai\//, "")]).filter((m) => has.has(m));
   if (named.length) return [...new Set(named)].slice(0, 5);
   const gemini = ids
-    .map((id) => /^gemini-(\d+(?:\.\d+)?)-flash(-lite)?$/.exec(id))
+    .map((id) => /^gemini-(\d+(?:\.\d+)?)-flash$/.exec(id))
     .filter((m): m is RegExpExecArray => !!m)
-    .sort((a, b) => Number(b[1]) - Number(a[1]) || Number(!!a[2]) - Number(!!b[2]))
+    .sort((a, b) => Number(b[1]) - Number(a[1]))
     .map((m) => m[0]);
-  const aliases = ["gemini-flash-latest", "gemini-flash-lite-latest"].filter((m) => has.has(m));
-  return [...gemini, ...aliases].slice(0, 6);
+  return [...gemini, ...(has.has("gemini-flash-latest") ? ["gemini-flash-latest"] : [])].slice(0, 6);
 }
 
 /** Returns an LLM judge, or null when no provider is configured or reachable (rules fallback). */
