@@ -16,7 +16,7 @@ async function main() {
       const items = parseFeed(text);
       if (!items.length) throw new Error("no items");
       const fresh = items.filter((i) => !freshnessReason(i.date));
-      console.log(`OK    ${f.name}: ${f.url} (${fresh.length}/${items.length} fresh)\n${fresh.slice(0, 5).map((i) => `        ${i.title.slice(0, 100)}`).join("\n")}`);
+      console.log(`OK    ${f.name}: ${f.url} (${fresh.length}/${items.length} fresh, newest dated "${items[0].date}")\n${fresh.slice(0, 5).map((i) => `        ${i.title.slice(0, 100)}`).join("\n")}`);
     } catch (e) {
       failed++;
       console.log(`FAIL  ${f.name}: ${f.url}: ${(e as Error).message}`);
