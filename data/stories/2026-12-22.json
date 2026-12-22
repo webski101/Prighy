@@ -1152,89 +1152,6 @@
   "score": 7.62
  },
  {
-  "slug": "gurita-bisnis-raja-nikel-mengapa-bisa-operasi-c4e81",
-  "title": "Gurita Bisnis Raja Nikel, Mengapa Bisa Operasi Ilegal Menahun di Kabaena? [1]",
-  "url": "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/",
-  "source": "Mongabay Indonesia",
-  "domain": "mongabay.co.id",
-  "publishedAt": "2026-12-20T15:52:55.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "ID",
-  "category": "community",
-  "summary": "Prosecutors charged a beneficial owner and a corporation for illegal nickel mining operations in Southeast Sulawesi.",
-  "passItOn": {
-   "title": "Report illegal dumping",
-   "description": "Note any suspicious local environmental dumping and report it to municipal authorities,. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.co.id",
-    "source": "Mongabay Indonesia",
-    "url": "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/",
-    "title": "Gurita Bisnis Raja Nikel, Mengapa Bisa Operasi Ilegal Menahun di Kabaena? [1]"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 5.4
- },
- {
-  "slug": "andres-mckinley-el-estadounidense-que-ayudo-a-a927b",
-  "title": "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro",
-  "url": "https://es.mongabay.com/2026/12/andres-mckinley-el-estadounidense-que-ayudo-a-el-salvador-a-decir-no-al-oro/",
-  "source": "Mongabay Latam",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-19T14:06:31.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "SV",
-  "category": "environment",
-  "summary": "Reflecting on efforts led by activists and academics to help El Salvador successfully ban metallic mining.",
-  "passItOn": {
-   "title": "Protect Local Parks",
-   "description": "Take a walk in a nearby green space and safely pick up any litter you find along the trail,. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay Latam",
-    "url": "https://es.mongabay.com/2026/12/andres-mckinley-el-estadounidense-que-ayudo-a-el-salvador-a-decir-no-al-oro/",
-    "title": "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://uca.edu.sv/iudop/wp-content/uploads/2024/12/La-amenaza-de-la-mineria-metalica-en-un-mundo-con-sed-IDHUCA.pdf?ref=livesinnature.org"
-   ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 6.94
- },
- {
   "slug": "costa-rica-comunidades-transformaron-acueductos-en-aliados-2f4aa",
   "title": "Costa Rica: comunidades transformaron acueductos en aliados centrales para conservar el agua de un tercio del país",
   "url": "https://es.mongabay.com/2026/12/costa-rica-comunidades-transformaron-acueductos-en-aliados-centrales-para-conservar-el-agua-de-un-tercio-del-pais/",
@@ -1244,10 +1161,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "CR",
   "category": "environment",
-  "summary": "Rural communities in Costa Rica have successfully converted local water aqueducts into vital conservation reserves.",
+  "summary": "Local communities have successfully managed and protected water sources, securing water access for a large portion of the country.",
   "passItOn": {
-   "title": "Protect Local Waterways",
-   "description": "Learn about your local watershed protection zone and share the conservation guidelines with a friend,. pics or it didn't happen"
+   "title": "Conserve Water",
+   "description": "Fix any leaky faucets in your home to prevent water waste. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1265,7 +1182,7 @@
     "https://www.imn.ac.cr/documents/10179/31165/PacificoNorte.pdf/4a0e8960-8c51-4390-8a8d-73d9d825d59b",
     "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73857&amp;param2=90810&amp;param3=1"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -1369,10 +1286,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "CL",
   "category": "animals",
-  "summary": "Following the removal of invasive rabbits, diving petrel populations on a Chilean island have rebounded dramatically over several decades.",
+  "summary": "The population of the diving petrel has significantly recovered following the successful removal of invasive rabbits from their habitat.",
   "passItOn": {
-   "title": "Support Local Wildlife",
-   "description": "Learn about native bird species in your region and plant local shrubs in your yard to provide safe nesting habitats,. pics or it didn't happen"
+   "title": "Support Habitat Restoration",
+   "description": "Volunteer for a local park or nature reserve restoration project. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1386,8 +1303,8 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1449,10 +1366,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "BR",
   "category": "science",
-  "summary": "Scientists have officially described a new species of insectivorous bat.",
+  "summary": "Scientists have identified a new species of insectivorous dog-faced bat living in the Atlantic Forest region.",
   "passItOn": {
-   "title": "Read About Bats",
-   "description": "Learn one interesting fact about local bat species online. pics or it didn't happen"
+   "title": "Support local wildlife",
+   "description": "Set up a bird feeder or a bat box in your garden to support local biodiversity. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1466,8 +1383,8 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1489,10 +1406,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "BR",
   "category": "community",
-  "summary": "A new grassroots project in Brazil provides legal training to women, empowering them to help their communities access justice.",
+  "summary": "A new program is training women to serve as grassroots paralegals to improve access to justice in their communities.",
   "passItOn": {
-   "title": "Learn Local Laws",
-   "description": "Read a summary of your local community guidelines and legal resources to understand how to better support your neighbors,. pics or it didn't happen"
+   "title": "Learn Your Rights",
+   "description": "Read up on local laws and rights to better understand how to advocate for yourself and others. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1508,7 +1425,7 @@
    "primarySources": [
     "https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/arquivos-diversos/sev/lei-maria-da-penha/9-2-promotoras-legais-populares"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -1532,10 +1449,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "ID",
   "category": "environment",
-  "summary": "Indonesia's Supreme Court ordered three pulpwood companies to protect and restore peatlands, holding them strictly liable for fire damage.",
+  "summary": "The Supreme Court ordered companies to restore peatlands, holding them accountable for environmental damage caused by fires.",
   "passItOn": {
-   "title": "Support peatland restoration",
-   "description": "Learn about local peatland conservation efforts and share educational resources online,. pics or it didn't happen"
+   "title": "Support Conservation Groups",
+   "description": "Donate your time to a local environmental cleanup event in your area. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1553,8 +1470,8 @@
     "https://www.nea.gov.sg/media/news-and-advisory/nea-to-issue-notices-under-the-transboundary-haze-pollution-act-2026",
     "https://www.kehutanan.go.id/news/kemenhut-perkuat-penegakan-hukum-karhutla-32-perusahaan-dikenai-sanksi-administratif-dan-125-subjek-hukum-diproses-pidana"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1577,10 +1494,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "IN",
   "category": "science",
-  "summary": "Scientists discovered a brand new fish species during a routine field survey in a river in Mizoram.",
+  "summary": "A new species of silver fish has been formally documented in the Kaladan river in Mizoram.",
   "passItOn": {
-   "title": "Clean a local stream",
-   "description": "Pick up litter along a local riverbank to help protect aquatic habitats. pics or it didn't happen"
+   "title": "Visit a local river",
+   "description": "Go for a walk along a local river or stream and observe the wildlife living in the water. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1596,8 +1513,8 @@
    "primarySources": [
     "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70346"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1620,10 +1537,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "IN",
   "category": "science",
-  "summary": "Researchers identified a new hedgehog species in India through DNA analysis and morphological studies.",
+  "summary": "Researchers have confirmed the presence of a new hedgehog species in the Rajouri-Poonch region through genetic and physical analysis.",
   "passItOn": {
-   "title": "Create a wild corner",
-   "description": "Leave a small pile of logs in your garden to provide shelter for local hedgehogs. pics or it didn't happen"
+   "title": "Create a wildlife path",
+   "description": "Clear a small gap at the bottom of your garden fence to allow hedgehogs and small animals to pass through safely. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1637,8 +1554,8 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1660,10 +1577,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "KE",
   "category": "community",
-  "summary": "A dedicated language activist is working to revitalize an endangered community language passed down through generations.",
+  "summary": "An activist is working to preserve the endangered Yaakunte language in Kenya by teaching it to the community.",
   "passItOn": {
-   "title": "Visit a local library",
-   "description": "Check out a book on local indigenous history from your public library. pics or it didn't happen"
+   "title": "Learn a new phrase",
+   "description": "Learn how to say 'hello' in an endangered or indigenous language from your region. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1677,7 +1594,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.9,
    "checks": [
     "dedupe",
@@ -1689,46 +1606,6 @@
    ]
   },
   "score": 3.52
- },
- {
-  "slug": "raoni-metuktire-o-lider-kayapo-que-levou-6c9ef",
-  "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
-  "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
-  "source": "Mongabay Brasil",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-15T14:49:03.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "BR",
-  "category": "community",
-  "summary": "An indigenous leader dedicated decades of his life to defending tribal territories and preserving the rainforest.",
-  "passItOn": {
-   "title": "Support indigenous crafts",
-   "description": "Buy handmade art directly from certified indigenous artisans at local co-ops. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay Brasil",
-    "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
-    "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 3.24
  },
  {
   "slug": "the-first-flyways-nature-bond-is-here-76b93",
@@ -1781,12 +1658,12 @@
   "domain": "eco-business.com",
   "publishedAt": "2026-12-18T03:19:00.000Z",
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "CN",
+  "country": "HK",
   "category": "environment",
-  "summary": "Hong Kong is upgrading traditional shrimp ponds into functional wetlands that act as natural sponges against extreme weather and floods.",
+  "summary": "Traditional shrimp ponds are being upgraded to function as wetlands that help mitigate flooding during extreme weather.",
   "passItOn": {
-   "title": "Build a Rain Garden",
-   "description": "Plant native water-absorbing vegetation in your yard to help manage local stormwater runoff naturally,. pics or it didn't happen"
+   "title": "Learn About Wetlands",
+   "description": "Visit a local wetland or nature center to understand their role in flood control. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1808,8 +1685,8 @@
     "https://www.afcd.gov.hk/english/conservation/con_wet/wcps_system/files/PE2Presentation_ENG.pdf",
     "https://www.info.gov.hk/gia/general/202607/15/P2026071500538.htm"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1832,10 +1709,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": null,
   "category": "science",
-  "summary": "A new report finds that early anticipatory funding provides high economic returns and mitigates impacts during major El Nino events.",
+  "summary": "A report confirms that early disaster preparation investments in Southeast Asia yielded significant financial returns during the 2023-2024 period.",
   "passItOn": {
-   "title": "Prepare for Emergencies",
-   "description": "Assemble a basic emergency preparedness kit for your household to handle unexpected weather events,. pics or it didn't happen"
+   "title": "Prepare an emergency kit",
+   "description": "Assemble a basic emergency supply kit for your home with water, non-perishable food, and a first-aid kit. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1852,8 +1729,8 @@
     "https://openknowledge.fao.org/items/f743a79e-2b0d-41c1-805b-bf3b66c4f6bd",
     "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1876,10 +1753,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "PH",
   "category": "community",
-  "summary": "Filipino internet users successfully organized to push back against a government platform ban, protecting digital access.",
+  "summary": "Filipino internet users successfully campaigned against a proposed ban on the Discord platform.",
   "passItOn": {
-   "title": "Read a Digital Rights Article",
-   "description": "Read an educational article about online privacy and community advocacy. pics or it didn't happen"
+   "title": "Support digital literacy",
+   "description": "Share a helpful guide on how to use online platforms safely and responsibly with a friend. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1895,8 +1772,8 @@
    "primarySources": [
     "https://dict.gov.ph/news-and-updates/27843"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.85,
+   "judge": "llm:gemini-3.1-flash-lite",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1910,126 +1787,6 @@
   "score": 5.13
  },
  {
-  "slug": "building-resilient-digital-communities-angela-minayo-on-77ae3",
-  "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
-  "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
-  "source": "Global Voices",
-  "domain": "globalvoices.org",
-  "publishedAt": "2026-12-15T20:48:47.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "KE",
-  "category": "community",
-  "summary": "Activists are utilizing legal avenues to challenge restrictive cybercrime laws and protect digital rights.",
-  "passItOn": {
-   "title": "Learn digital safety",
-   "description": "Read up on online privacy best practices from a trusted library resource. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "globalvoices.org",
-    "source": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
-    "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.85,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 3.35
- },
- {
-  "slug": "fiji-finally-sets-a-date-for-general-4d0f7",
-  "title": "Fiji finally sets a date for general election, referendum",
-  "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-21T01:01:45.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "FJ",
-  "category": "community",
-  "summary": "Fiji officially schedules its upcoming general election and referendum for early February 2027.",
-  "passItOn": {
-   "title": "Check Your Voter Registration",
-   "description": "Verify your local voting status to ensure you are ready for future elections. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum",
-    "title": "Fiji finally sets a date for general election, referendum"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.95,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.57
- },
- {
-  "slug": "tongan-medical-graduate-endorses-mapas-296c5",
-  "title": "Tongan medical graduate endorses MAPAS",
-  "url": "https://www.rnz.co.nz/news/pacific/3311224/tongan-medical-graduate-endorses-mapas",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-21T20:46:16.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "TO",
-  "category": "achievement",
-  "summary": "A newly graduated Tongan doctor publicly supports targeted medical admission programs that foster culturally competent healthcare professionals.",
-  "passItOn": {
-   "title": "Write a Thank You Note",
-   "description": "Send a kind message of appreciation to someone who helped you in your career or studies. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3311224/tongan-medical-graduate-endorses-mapas",
-    "title": "Tongan medical graduate endorses MAPAS"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.92
- },
- {
   "slug": "a-seabirds-paradise-the-wadden-sea-8503d",
   "title": "A seabirds’ paradise: the Wadden sea",
   "url": "https://www.birdlife.org/news/2026/12/16/a-seabirds-paradise-the-wadden-sea/",
@@ -2039,10 +1796,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "NL",
   "category": "environment",
-  "summary": "Conservation organizations are actively working to protect a crucial migratory bird habitat and UNESCO heritage site.",
+  "summary": "Conservation efforts are underway to protect the Wadden Sea, a vital migratory stopover for thousands of birds.",
   "passItOn": {
-   "title": "Build a bird feeder",
-   "description": "Set up a safe bird feeder in your backyard to support local migratory species. pics or it didn't happen"
+   "title": "Clean up a local park",
+   "description": "Spend an hour picking up litter in a local park or green space to help local wildlife. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2058,7 +1815,7 @@
    "primarySources": [
     "http://datazone.birdlife.org/home"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.9,
    "checks": [
     "dedupe",
@@ -2073,46 +1830,6 @@
   "score": 5.55
  },
  {
-  "slug": "us-bluefin-limits-increase-fourfold-in-pacific-299c4",
-  "title": "US bluefin limits increase fourfold in Pacific",
-  "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-20T22:19:33.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "US",
-  "category": "environment",
-  "summary": "NOAA announces a fourfold increase in annual catch limits for bluefin tuna in the Pacific region.",
-  "passItOn": {
-   "title": "Read a Marine Conservation Fact",
-   "description": "Educate yourself on ocean wildlife preservation by reading a short guide on marine life. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
-    "title": "US bluefin limits increase fourfold in Pacific"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 4.52
- },
- {
   "slug": "instead-of-burning-dry-leaves-this-scientist-0cc0b",
   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
@@ -2122,10 +1839,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": "IN",
   "category": "innovation",
-  "summary": "An Indian scientist developed a method to convert agricultural waste into clean cooking fuel, reducing stubble burning and air pollution.",
+  "summary": "A scientist developed a method to convert agricultural waste into cooking fuel, reducing air pollution from burning crop residue.",
   "passItOn": {
-   "title": "Support Local Clean Energy",
-   "description": "Research local initiatives promoting agricultural waste recycling and share your findings online,. pics or it didn't happen"
+   "title": "Compost Your Yard Waste",
+   "description": "Start a compost pile for your fallen leaves instead of burning or discarding them. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2139,7 +1856,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -2151,86 +1868,6 @@
    ]
   },
   "score": 6.98
- },
- {
-  "slug": "at-22-she-learned-to-stop-laughing-d91a8",
-  "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
-  "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
-  "source": "The Better India",
-  "domain": "thebetterindia.com",
-  "publishedAt": "2026-12-22T02:30:37.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": "IN",
-  "category": "community",
-  "summary": "A senior female police officer champions empowerment, encouraging women to express themselves freely without societal pressure.",
-  "passItOn": {
-   "title": "Mentor Someone Today",
-   "description": "Offer words of encouragement to a young person starting their professional journey,. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "thebetterindia.com",
-    "source": "The Better India",
-    "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
-    "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 6.91
- },
- {
-  "slug": "bougainville-leadership-reaffirms-roadmap-to-independence-403c5",
-  "title": "Bougainville leadership reaffirms roadmap to independence",
-  "url": "https://www.rnz.co.nz/news/pacific/3266515/bougainville-leadership-reaffirms-roadmap-to-independence",
-  "source": "RNZ Pacific",
-  "domain": "rnz.co.nz",
-  "publishedAt": "2026-12-17T23:40:10.000Z",
-  "firstSeenAt": "2026-12-22T07:41:09.639Z",
-  "country": "PG",
-  "category": "community",
-  "summary": "Regional leaders confirmed their ongoing political plan for self-governance.",
-  "passItOn": {
-   "title": "Learn about regional histories",
-   "description": "Read a public library book regarding autonomous regions. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "rnz.co.nz",
-    "source": "RNZ Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3266515/bougainville-leadership-reaffirms-roadmap-to-independence",
-    "title": "Bougainville leadership reaffirms roadmap to independence"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 3.14
  },
  {
   "slug": "this-food-packaging-breaks-down-like-an-7108a",
@@ -2287,10 +1924,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": null,
   "category": "science",
-  "summary": "Regional organizations in the Pacific are testing resilient crop varieties to withstand upcoming drought conditions.",
+  "summary": "Regional organizations are testing drought-resistant crop varieties to improve food security against climate variability.",
   "passItOn": {
-   "title": "Plant Drought-Resistant Flora",
-   "description": "Add a hardy, low-water succulent or native plant to your garden,. pics or it didn't happen"
+   "title": "Start a Small Garden",
+   "description": "Plant a few drought-tolerant herbs or vegetables in a pot at home. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2304,7 +1941,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.9,
    "checks": [
     "dedupe",
@@ -2376,10 +2013,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": "FJ",
   "category": "community",
-  "summary": "Lawmakers successfully passed legislation enabling the nation's inaugural public vote on constitutional matters.",
+  "summary": "Fiji's legislature passed a bill to hold the nation's first-ever constitutional referendum early next year.",
   "passItOn": {
-   "title": "Register to vote locally",
-   "description": "Check your voter registration status online today. pics or it didn't happen"
+   "title": "Register to vote",
+   "description": "Check your local voter registration status and ensure your information is up to date for upcoming elections. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2393,7 +2030,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.9,
    "checks": [
     "dedupe",
@@ -2416,10 +2053,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": "FJ",
   "category": "community",
-  "summary": "The Fijian government announced that household and business electricity bills will not increase in the upcoming year.",
+  "summary": "The government announced that electricity rates will remain unchanged for households and businesses in the coming year.",
   "passItOn": {
-   "title": "Audit Home Energy Use",
-   "description": "Unplug idle household appliances to reduce unnecessary energy consumption,. pics or it didn't happen"
+   "title": "Conserve Energy",
+   "description": "Turn off lights and unplug electronics when not in use to reduce your energy consumption. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2433,7 +2070,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.5-flash-lite",
+   "judge": "llm:gemini-3.1-flash-lite",
    "confidence": 0.95,
    "checks": [
     "dedupe",

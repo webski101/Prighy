@@ -1,21 +1,20 @@
 {
- "updatedAt": "2026-12-22T07:41:09.639Z",
+ "updatedAt": "2026-12-22T08:00:47.870Z",
  "windowDays": 30,
  "counts": {
-  "IN": 24,
-  "US": 19,
-  "BR": 9,
-  "ID": 9,
+  "IN": 23,
+  "US": 18,
+  "BR": 8,
+  "ID": 8,
   "AU": 6,
-  "CN": 3,
   "CA": 3,
-  "FJ": 3,
   "CZ": 2,
   "CO": 2,
+  "CN": 2,
   "GB": 2,
   "JP": 2,
   "EC": 2,
-  "KE": 2,
+  "FJ": 2,
   "PS": 1,
   "BO": 1,
   "ES": 1,
@@ -30,13 +29,12 @@
   "TW": 1,
   "TZ": 1,
   "GH": 1,
-  "SV": 1,
   "CR": 1,
   "CL": 1,
+  "KE": 1,
+  "HK": 1,
   "PH": 1,
-  "TO": 1,
-  "NL": 1,
-  "PG": 1
+  "NL": 1
  },
  "names": {
   "US": "United States",
@@ -65,14 +63,12 @@
   "TZ": "Tanzania",
   "IN": "India",
   "GH": "Ghana",
-  "SV": "El Salvador",
   "CR": "Costa Rica",
   "CL": "Chile",
   "KE": "Kenya",
+  "HK": "HK",
   "PH": "Philippines",
-  "FJ": "Fiji",
-  "TO": "Tonga",
   "NL": "Netherlands",
-  "PG": "Papua New Guinea"
+  "FJ": "Fiji"
  }
 }
