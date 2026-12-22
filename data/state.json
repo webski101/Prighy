@@ -647,8 +647,8 @@
   640,
   641
  ],
- "lastEditionDate": "2026-12-21",
- "gdeltRound": 9,
+ "lastEditionDate": "2026-12-22",
+ "gdeltRound": 10,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -894,20 +894,22 @@
   "f34d141322": "2026-12-21",
   "638580e3a6": "2026-12-21",
   "c888ba628a": "2026-12-21",
-  "c829e6616f": "2026-12-21"
+  "c829e6616f": "2026-12-21",
+  "1dcbfa442a": "2026-12-22",
+  "53e4ac7f31": "2026-12-22"
  },
  "lastRun": {
-  "at": "2026-12-21T22:26:04.466Z",
-  "durationSec": 237,
+  "at": "2026-12-22T01:01:38.266Z",
+  "durationSec": 338,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "The Optimist Daily": 10,
    "Reasons to be Cheerful": 10,
-   "Good Good Good": 100,
+   "The Optimist Daily": 10,
    "Good News Network": 50,
+   "Good Good Good": 100,
    "Mongabay": 32,
-   "Fix the News": 20,
    "ScienceDaily": 60,
+   "Fix the News": 20,
    "gdelt": 0,
    "submissions": 0
   },
@@ -916,20 +918,25 @@
   ],
   "gdelt": [
    {
-    "country": "LS+VE+VU+IT+AL+XK",
+    "country": "NA+SV",
+    "status": "ok",
+    "items": 0
+   },
+   {
+    "country": "SK+WS+XK",
     "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "TH+MR",
-    "status": "ok",
+    "country": "SB+AM+TG",
+    "status": "skipped: GDELT time budget used up",
     "items": 0
    }
   ],
   "candidates": 282,
-  "published": 0,
+  "published": 1,
   "merged": 0,
-  "rejected": 3,
+  "rejected": 1,
   "submissions": 0,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },

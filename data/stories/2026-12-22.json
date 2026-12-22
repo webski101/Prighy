@@ -1,0 +1,47 @@
+[
+ {
+  "slug": "new-flying-frog-species-discovered-at-a-53e4a",
+  "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+  "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-22T00:11:12.000Z",
+  "firstSeenAt": "2026-12-22T01:01:38.266Z",
+  "country": "ID",
+  "category": "animals",
+  "summary": "Researchers have identified a new species of gliding amphibian in the mountainous rainforests of an Indonesian island, noting distinct egg-laying behaviors.",
+  "passItOn": {
+   "title": "Document local amphibians",
+   "description": "Spend an evening exploring a local pond or wetland to photograph and record native frogs or toads using a wildlife identification app. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+    "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.ucdavis.edu/news/new-asian-flying-frog-species-identified-indonesia",
+    "https://doi.org/10.11646/zootaxa.5900.4.3",
+    "https://doi.org/10.11646/zootaxa.5353.5.4"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ }
+]
