@@ -1,6 +1,6 @@
 name: refresh
 
-# Started every hour by hourly.yml, or by hand.
+# Started every hour by hourly.yml or an outside timer, or by hand.
 on:
   workflow_call:
   workflow_dispatch:

@@ -52,6 +52,10 @@ Score = corroboration + primary source + source tier + recency. The **morning ed
 
 > **About the LLM judge.** It was designed for GitHub Models, which GitHub [retired on 30 July 2026](https://github.blog/changelog/2026-07-01-github-models-is-being-fully-retired-on-july-30-2026/). It now works with any OpenAI-compatible endpoint; set `LLM_API_KEY`. Vercel AI Gateway, Google Gemini, OpenAI and OpenRouter keys are recognised automatically.
 
+## Hourly timer
+
+`.github/workflows/hourly.yml` starts a refresh every hour. If GitHub's scheduler doesn't fire, any outside cron service can do it: send `POST https://api.github.com/repos/webski101/Prighy/actions/workflows/refresh.yml/dispatches` with the body `{"ref":"claude/kind-clarke-yvn143"}` and an `Authorization: Bearer <token>` header, using a fine-grained token with **Actions: Read and write** on this repo only. Runs never overlap, so using both is safe.
+
 ## Copyright
 
 Prighy stores the headline as published, outlet, link, date and its own summary. It never shows article text or publisher images: card art is generated. poidh proof photos are attributed and linked. Flags in share images are [Twemoji](https://github.com/jdecked/twemoji) (CC-BY 4.0).
