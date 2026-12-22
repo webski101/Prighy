@@ -1,5 +1,51 @@
 [
  {
+  "slug": "cientistas-acham-pistas-sobre-anfibios-que-sumiram-8fb72",
+  "title": "Cientistas acham pistas sobre anfíbios que sumiram de uma floresta em SP há 50 anos",
+  "url": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
+  "source": "Mongabay Brasil",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-22T08:00:36.000Z",
+  "firstSeenAt": "2026-12-22T09:00:43.892Z",
+  "country": "BR",
+  "category": "science",
+  "summary": "Researchers identified a pathogenic fungus as the likely cause behind amphibian disappearances in Brazil's Atlantic Forest decades ago.",
+  "passItOn": {
+   "title": "Learn about local wildlife",
+   "description": "Research native amphibian species in your region to understand local ecosystem biodiversity. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Brasil",
+    "url": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
+    "title": "Cientistas acham pistas sobre anfíbios que sumiram de uma floresta em SP há 50 anos"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.si.edu/newsdesk/releases/museum-specimens-reveal-pathogen-behind-decades-old-mystery-disappearing-frogs",
+    "https://cwhl.vet.cornell.edu/resource/chytridiomycosis",
+    "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70024?af=R",
+    "https://www.imperial.ac.uk/news/178411/breakthrough-aposamphibian-plague-deadly-fungus-genes/"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
   "slug": "instead-of-burning-dry-leaves-this-scientist-0cc0b",
   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
@@ -9,10 +55,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": "IN",
   "category": "innovation",
-  "summary": "A scientist developed a method to convert agricultural waste into cooking fuel, reducing air pollution from burning crop residue.",
+  "summary": "An Indian scientist created a technique to convert harvested dry crop leaves into clean cooking fuel, reducing smoke pollution from agricultural burning.",
   "passItOn": {
-   "title": "Compost Your Yard Waste",
-   "description": "Start a compost pile for your fallen leaves instead of burning or discarding them. pics or it didn't happen"
+   "title": "Compost your garden waste",
+   "description": "Start a backyard compost pile with dry leaves and yard trimmings instead of burning or bagging them. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -26,7 +72,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -94,10 +140,10 @@
   "firstSeenAt": "2026-12-22T07:41:09.639Z",
   "country": "CA",
   "category": "innovation",
-  "summary": "A Canadian company is launching biodegradable food packaging made from seaweed that breaks down easily in backyard compost bins.",
+  "summary": "A Canadian company developed seaweed-based biodegradable food packaging that decomposes in home compost bins, securing major commercial agreements.",
   "passItOn": {
-   "title": "Compost Organic Waste",
-   "description": "Start a small countertop compost bin for your daily fruit and vegetable peels,. pics or it didn't happen"
+   "title": "Try compostable packaging",
+   "description": "Choose products wrapped in plant-based or home-compostable materials during your next grocery trip. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -115,8 +161,8 @@
     "https://www.worldbank.org/en/news/press-release/2023/08/16/new-farmed-seaweed-markets-could-reach-11-8-billion-by-2030",
     "https://iucn.org/resources/issues-brief/plastic-pollution"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 0.95,
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1358,10 +1404,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "ID",
   "category": "science",
-  "summary": "Researchers in Indonesian Borneo discovered a new climbing plant species with purple-spotted flowers named Hoya bukitrayaensis.",
+  "summary": "Researchers discovered a new vine species featuring purple-spotted flowers in the mountain forests of Bukit Raya National Park, Borneo.",
   "passItOn": {
-   "title": "Plant a native vine",
-   "description": "Plant a native climbing vine in your backyard to support local pollinators and biodiversity,. pics or it didn't happen"
+   "title": "Document local plants",
+   "description": "Photograph and identify a wild plant species in your neighborhood using a nature app. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1377,8 +1423,8 @@
    "primarySources": [
     "https://openjournals.library.sydney.edu.au/TEL/article/view/21636"
    ],
-   "judge": "llm:gemini-3.5-flash-lite",
-   "confidence": 1,
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
@@ -1401,10 +1447,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "ID",
   "category": "environment",
-  "summary": "The Supreme Court ordered companies to restore peatlands, holding them accountable for environmental damage caused by fires.",
+  "summary": "Indonesia's Supreme Court mandated three pulpwood suppliers to restore peatlands in South Sumatra, holding them accountable for historic land fires.",
   "passItOn": {
-   "title": "Support Conservation Groups",
-   "description": "Donate your time to a local environmental cleanup event in your area. pics or it didn't happen"
+   "title": "Learn about local wetlands",
+   "description": "Read about peatlands or local wetland conservation efforts in your country to stay informed. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1422,7 +1468,7 @@
     "https://www.nea.gov.sg/media/news-and-advisory/nea-to-issue-notices-under-the-transboundary-haze-pollution-act-2026",
     "https://www.kehutanan.go.id/news/kemenhut-perkuat-penegakan-hukum-karhutla-32-perusahaan-dikenai-sanksi-administratif-dan-125-subjek-hukum-diproses-pidana"
    ],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -1831,10 +1877,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "BR",
   "category": "community",
-  "summary": "A new program is training women to serve as grassroots paralegals to improve access to justice in their communities.",
+  "summary": "A community program in Brazil is training women as grassroots paralegals to improve access to justice and legal rights.",
   "passItOn": {
-   "title": "Learn Your Rights",
-   "description": "Read up on local laws and rights to better understand how to advocate for yourself and others. pics or it didn't happen"
+   "title": "Share legal aid information",
+   "description": "Find details on local legal aid organizations and share them on your community bulletin board. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -1850,7 +1896,7 @@
    "primarySources": [
     "https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/arquivos-diversos/sev/lei-maria-da-penha/9-2-promotoras-legais-populares"
    ],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -2004,10 +2050,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "CR",
   "category": "environment",
-  "summary": "Local communities have successfully managed and protected water sources, securing water access for a large portion of the country.",
+  "summary": "Communities in Costa Rica transformed aqueduct management areas into protected land reserves to safeguard fresh water sources.",
   "passItOn": {
-   "title": "Conserve Water",
-   "description": "Fix any leaky faucets in your home to prevent water waste. pics or it didn't happen"
+   "title": "Conserve household water",
+   "description": "Install a low-flow aerator or fix a leaking faucet in your home today. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2025,7 +2071,7 @@
     "https://www.imn.ac.cr/documents/10179/31165/PacificoNorte.pdf/4a0e8960-8c51-4390-8a8d-73d9d825d59b",
     "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73857&amp;param2=90810&amp;param3=1"
    ],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -2459,10 +2505,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "CL",
   "category": "animals",
-  "summary": "The population of the diving petrel has significantly recovered following the successful removal of invasive rabbits from their habitat.",
+  "summary": "Peruvian diving-petrel populations on Chile's Choros Island recovered significantly following the complete removal of invasive European rabbits.",
   "passItOn": {
-   "title": "Support Habitat Restoration",
-   "description": "Volunteer for a local park or nature reserve restoration project. pics or it didn't happen"
+   "title": "Support native wildlife habitats",
+   "description": "Plant a native shrub in your garden to provide cover and natural habitat for local birds. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2476,7 +2522,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -3156,10 +3202,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "HK",
   "category": "environment",
-  "summary": "Traditional shrimp ponds are being upgraded to function as wetlands that help mitigate flooding during extreme weather.",
+  "summary": "Hong Kong is revitalizing traditional intertidal shrimp ponds into smart wetlands to better manage storm surges and prevent urban flooding.",
   "passItOn": {
-   "title": "Learn About Wetlands",
-   "description": "Visit a local wetland or nature center to understand their role in flood control. pics or it didn't happen"
+   "title": "Clear neighborhood storm drains",
+   "description": "Safely remove leaves and debris from a street storm drain near your home to prevent localized flooding. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -3181,7 +3227,7 @@
     "https://www.afcd.gov.hk/english/conservation/con_wet/wcps_system/files/PE2Presentation_ENG.pdf",
     "https://www.info.gov.hk/gia/general/202607/15/P2026071500538.htm"
    ],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -4052,10 +4098,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "BR",
   "category": "science",
-  "summary": "Scientists have identified a new species of insectivorous dog-faced bat living in the Atlantic Forest region.",
+  "summary": "Scientists formally described a newly identified species of dog-faced bat discovered in the Atlantic Forest regions of South America.",
   "passItOn": {
-   "title": "Support local wildlife",
-   "description": "Set up a bird feeder or a bat box in your garden to support local biodiversity. pics or it didn't happen"
+   "title": "Install a bat box",
+   "description": "Hang a bat house high on an outdoor wall or pole to offer safe shelter for local insect-eating bats. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -4069,7 +4115,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -4212,10 +4258,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "IN",
   "category": "science",
-  "summary": "Researchers have confirmed the presence of a new hedgehog species in the Rajouri-Poonch region through genetic and physical analysis.",
+  "summary": "Genetic and morphological analysis confirmed the presence of Brandt's hedgehog for the first time in Jammu and Kashmir.",
   "passItOn": {
-   "title": "Create a wildlife path",
-   "description": "Clear a small gap at the bottom of your garden fence to allow hedgehogs and small animals to pass through safely. pics or it didn't happen"
+   "title": "Make a garden wildlife gap",
+   "description": "Create a small opening at the base of your garden fence to allow small wild animals to pass through safely. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -4229,7 +4275,7 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -4340,10 +4386,10 @@
   "firstSeenAt": "2026-12-22T01:16:15.606Z",
   "country": "IN",
   "category": "science",
-  "summary": "A new species of silver fish has been formally documented in the Kaladan river in Mizoram.",
+  "summary": "Researchers identified a previously unknown freshwater fish species living in Mizoram's Kaladan River.",
   "passItOn": {
-   "title": "Visit a local river",
-   "description": "Go for a walk along a local river or stream and observe the wildlife living in the water. pics or it didn't happen"
+   "title": "Clean up a local riverbank",
+   "description": "Pick up litter along a nearby riverbank or lake shore to help keep freshwater ecosystems clean. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -4359,7 +4405,7 @@
    "primarySources": [
     "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70346"
    ],
-   "judge": "llm:gemini-3.1-flash-lite",
+   "judge": "llm:gemini-3.6-flash",
    "confidence": 0.95,
    "checks": [
     "dedupe",
@@ -4763,49 +4809,6 @@
   "score": 5.66
  },
  {
-  "slug": "a-seabirds-paradise-the-wadden-sea-8503d",
-  "title": "A seabirds’ paradise: the Wadden sea",
-  "url": "https://www.birdlife.org/news/2026/12/16/a-seabirds-paradise-the-wadden-sea/",
-  "source": "BirdLife International",
-  "domain": "birdlife.org",
-  "publishedAt": "2026-12-16T08:19:32.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "NL",
-  "category": "environment",
-  "summary": "Conservation efforts are underway to protect the Wadden Sea, a vital migratory stopover for thousands of birds.",
-  "passItOn": {
-   "title": "Clean up a local park",
-   "description": "Spend an hour picking up litter in a local park or green space to help local wildlife. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "birdlife.org",
-    "source": "BirdLife International",
-    "url": "https://www.birdlife.org/news/2026/12/16/a-seabirds-paradise-the-wadden-sea/",
-    "title": "A seabirds’ paradise: the Wadden sea"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "http://datazone.birdlife.org/home"
-   ],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 5.55
- },
- {
   "slug": "see-the-gujarat-village-where-not-a-7bd89",
   "title": "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
   "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
@@ -4844,46 +4847,6 @@
    ]
   },
   "score": 4.55
- },
- {
-  "slug": "q-a-meet-juliana-kageni-yaakunte-language-e910c",
-  "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-  "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-  "source": "Global Voices",
-  "domain": "globalvoices.org",
-  "publishedAt": "2026-12-16T06:29:37.000Z",
-  "firstSeenAt": "2026-12-22T01:16:15.606Z",
-  "country": "KE",
-  "category": "community",
-  "summary": "An activist is working to preserve the endangered Yaakunte language in Kenya by teaching it to the community.",
-  "passItOn": {
-   "title": "Learn a new phrase",
-   "description": "Learn how to say 'hello' in an endangered or indigenous language from your region. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "globalvoices.org",
-    "source": "Global Voices",
-    "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-    "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "llm:gemini-3.1-flash-lite",
-   "confidence": 0.9,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "llm-judge",
-    "link-alive"
-   ]
-  },
-  "score": 3.52
  },
  {
   "slug": "fish-chicken-or-beef-one-is-linked-a45b4",
