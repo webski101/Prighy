@@ -60,3 +60,18 @@ export function buildEdition(pool: Story[]): { stories: Story[]; relaxed: boolea
   }
   return { stories: picked.sort((a, b) => b.score - a.score), relaxed };
 }
+
+/**
+ * Today's paper from stories that weren't in a recent edition. When fresh stories alone can't satisfy the
+ * diversity rules, repeats are allowed back in one at a time, best first, until they do.
+ */
+export function buildFreshEdition(pool: Story[], recentlyUsed: Set<string>): { stories: Story[]; relaxed: boolean } {
+  const fresh = pool.filter((s) => !recentlyUsed.has(s.slug));
+  const repeats = pool.filter((s) => recentlyUsed.has(s.slug)).sort((a, b) => b.score - a.score);
+  for (let n = 0; n <= repeats.length; n++) {
+    const allowed = [...fresh, ...repeats.slice(0, n)];
+    const built = buildEdition(allowed);
+    if (!built.relaxed) return built;
+  }
+  return buildEdition(pool);
+}

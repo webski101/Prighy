@@ -9,7 +9,7 @@ import { CATEGORY_STYLES } from "../lib/categories";
 import { COUNTRY_BY_ISO, countryName, findCountryInText } from "../lib/countries";
 import { editionNumber, SITE_URL } from "../lib/site";
 import type { Edition, Outlet, PoidhData, Rejection, State, Story } from "../lib/types";
-import { buildEdition } from "./ingest/edition";
+import { buildFreshEdition } from "./ingest/edition";
 import { baitReason } from "./ingest/gate/bait";
 import { isBlocked, loadBlocklist } from "./ingest/gate/blocklist";
 import { cluster, isNearDuplicate } from "./ingest/gate/dedupe";
@@ -342,7 +342,13 @@ async function main() {
     let pool72 = nextIndex.filter((s) => now.getTime() - Date.parse(s.publishedAt) < 72 * 3_600_000);
     if (pool72.length < 20) pool72 = nextIndex.filter((s) => now.getTime() - Date.parse(s.publishedAt) < 7 * 86_400_000);
     if (pool72.length >= 1) {
-      const { stories, relaxed } = buildEdition(pool72);
+      const used = new Set(
+        listDaily("editions")
+          .filter((f) => f !== `${today}.json`)
+          .slice(-7)
+          .flatMap((f) => readJson<Edition | null>(`editions/${f}`, null)?.slugs ?? []),
+      );
+      const { stories, relaxed } = buildFreshEdition(pool72, used);
       const edition: Edition = { number: editionNumber(today), date: today, builtAt: now.toISOString(), slugs: stories.map((s) => s.slug), relaxed };
       writeJson(`editions/${today}.json`, edition);
       state.lastEditionDate = today;

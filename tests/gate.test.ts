@@ -8,7 +8,7 @@ import { canonicalUrl, registrableDomain } from "../scripts/ingest/gate/url";
 import { extractPrimarySources, isPrimaryHost } from "../scripts/ingest/gate/primary";
 import { createJudge, describeKey, isProvisional, rankModels, sanitizeVerdict, verdictPasses } from "../scripts/ingest/gate/judge";
 import { score } from "../scripts/ingest/gate/score";
-import { buildEdition, checkEdition } from "../scripts/ingest/edition";
+import { buildEdition, buildFreshEdition, checkEdition } from "../scripts/ingest/edition";
 import { makeSlug } from "../scripts/ingest/store";
 import { cleanGdeltTitle, gdeltQuery, groupCountries, MAX_QUERY, pickCountries } from "../scripts/ingest/sources/gdelt";
 import { keywordKind, resolveUri } from "../scripts/ingest/sources/poidh";
@@ -219,6 +219,25 @@ describe("score, slug, edition", () => {
     expect(c.continents).toBeGreaterThanOrEqual(4);
     expect(c.categories).toBeGreaterThanOrEqual(3);
     expect(stories.filter((s) => s.country === "US")).toHaveLength(2);
+  });
+});
+
+describe("daily editions don't repeat themselves", () => {
+  const mk = (i: number, country: string, category: Story["category"], s: number) => ({ slug: `s${i}`, country, category, score: s }) as Story;
+  const places = ["US", "GB", "KE", "IN", "BR", "AU", "CA", "FR"];
+  const cats: Story["category"][] = ["science", "health", "kindness", "animals"];
+  const pool = Array.from({ length: 24 }, (_, i) => mk(i, places[i % 8], cats[i % 4], 30 - i));
+  it("uses only fresh stories when there are enough", () => {
+    const first = buildEdition(pool).stories.map((s) => s.slug);
+    const second = buildFreshEdition(pool, new Set(first));
+    expect(second.relaxed).toBe(false);
+    expect(second.stories.filter((s) => first.includes(s.slug))).toHaveLength(0);
+  });
+  it("lets repeats back in when fresh stories can't meet the rules", () => {
+    const used = new Set(pool.slice(3).map((s) => s.slug));
+    const e = buildFreshEdition(pool, used);
+    expect(e.relaxed).toBe(false);
+    expect(e.stories).toHaveLength(7);
   });
 });
 
