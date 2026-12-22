@@ -1959,5 +1959,266 @@
    ]
   },
   "score": 6.98
+ },
+ {
+  "slug": "this-bacteria-powered-computer-gets-more-powerful-e1ce8",
+  "title": "This bacteria-powered computer gets more powerful as it grows",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-22T03:47:23.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": "US",
+  "category": "innovation",
+  "summary": "Scientists built an energy-efficient biological computer that utilizes reproducing bacteria to solve complex mathematical problems simultaneously.",
+  "passItOn": {
+   "title": "Try a bio-computing puzzle",
+   "description": "Solve a online computational logic puzzle or mathematical game to test your problem-solving skills today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+    "title": "This bacteria-powered computer gets more powerful as it grows"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41378-026-01341-x"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.78
+ },
+ {
+  "slug": "stanford-scientists-discover-a-surprising-seafood-that-43733",
+  "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-22T15:37:12.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": "US",
+  "category": "science",
+  "summary": "Researchers discovered that marine compounds found in sea squirts helped improve memory and reduce neural inflammation in lab mice.",
+  "passItOn": {
+   "title": "Explore marine science",
+   "description": "Learn about local marine species or ocean conservation efforts at your nearby library or official science website. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.3389/fmolb.2022.815320",
+    "http://dx.doi.org/10.3390/ijms241512234",
+    "http://dx.doi.org/10.3390/ijms252312552",
+    "http://dx.doi.org/10.3389/fnut.2026.1906996",
+    "http://dx.doi.org/10.5650/jos.ess20167",
+    "http://dx.doi.org/10.1016/j.ebiom.2017.02.012"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
+  "slug": "moon-rocks-sealed-since-1972-reveal-a-fbee0",
+  "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-22T13:59:40.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": null,
+  "category": "science",
+  "summary": "Researchers analyzing lunar samples collected in 1972 uncovered unique chemical signatures that provide new insights into the origin of the Moon.",
+  "passItOn": {
+   "title": "Stargaze tonight",
+   "description": "Step outside tonight to view the Moon and identify major constellations using a free night-sky map app. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+    "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.brown.edu/news/2025-10-06/sulfur-isotopes-apollo-samples",
+    "http://dx.doi.org/10.1029/2024JE008834"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.96
+ },
+ {
+  "slug": "a-faint-cry-led-rescuers-to-lost-276c7",
+  "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+  "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-22T14:00:55.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "Volunteers and search teams successfully located a missing six-year-old boy overnight in the Arizona wilderness, finding him safe and unharmed.",
+  "passItOn": {
+   "title": "Join local search volunteers",
+   "description": "Sign up for a local community search and rescue training session or emergency response team in your area. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+    "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.96
+ },
+ {
+  "slug": "three-fifth-graders-raise-more-than-4-33d0f",
+  "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+  "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-22T13:30:33.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "Three elementary students organized a hot chocolate stand that raised over $4,500 to support their educator whose spouse received a serious medical diagnosis.",
+  "passItOn": {
+   "title": "Write a note of thanks",
+   "description": "Send a handwritten note of appreciation to a teacher or mentor who has supported you or your community. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+    "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.96
+ },
+ {
+  "slug": "boosting-one-protein-helps-the-brain-clear-ba2c2",
+  "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-21T12:31:27.000Z",
+  "firstSeenAt": "2026-12-22T16:00:44.323Z",
+  "country": "US",
+  "category": "health",
+  "summary": "Scientists successfully stimulated a key brain protein in mice, enabling support cells to remove Alzheimer's plaques and protect cognitive health.",
+  "passItOn": {
+   "title": "Exercise for brain health",
+   "description": "Go for a brisk 30-minute walk outside, which promotes healthy circulation and cognitive functioning. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41593-025-02115-w",
+    "http://dx.doi.org/10.1126/sciadv.aeg6821",
+    "http://dx.doi.org/10.1016/j.immuni.2026.03.007",
+    "http://dx.doi.org/10.3390/brainsci16121328"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.51
  }
 ]

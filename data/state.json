@@ -648,7 +648,7 @@
   641
  ],
  "lastEditionDate": "2026-12-22",
- "gdeltRound": 23,
+ "gdeltRound": 24,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1146,30 +1146,42 @@
   "b9059c1687": "2026-12-22",
   "a9194a532e": "2026-12-22",
   "1ec7041cbc": "2026-12-22",
-  "dfe95c82dc": "2026-12-22"
+  "dfe95c82dc": "2026-12-22",
+  "15dbc11e5b": "2026-12-22",
+  "cbb4cc3c9d": "2026-12-22",
+  "3123c90518": "2026-12-22",
+  "5d3a8de97f": "2026-12-22",
+  "da9738cc7f": "2026-12-22",
+  "e11c6244f7": "2026-12-22",
+  "e1ce880986": "2026-12-22",
+  "43733575d9": "2026-12-22",
+  "fbee014c3d": "2026-12-22",
+  "276c7e8ea6": "2026-12-22",
+  "33d0f4ec89": "2026-12-22",
+  "ba2c2f42fa": "2026-12-22"
  },
  "lastRun": {
-  "at": "2026-12-22T15:00:43.464Z",
-  "durationSec": 75,
+  "at": "2026-12-22T16:00:44.323Z",
+  "durationSec": 526,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "The Optimist Daily": 10,
-   "Good News Network": 50,
    "Reasons to be Cheerful": 10,
    "Good Good Good": 100,
+   "Good News Network": 50,
    "Mongabay": 32,
    "Fix the News": 20,
-   "The Better India": 50,
-   "ScienceDaily": 60,
-   "Mongabay Brasil": 20,
    "Mongabay Latam": 30,
+   "ScienceDaily": 60,
+   "The Better India": 50,
    "Mongabay India": 20,
+   "Mongabay Brasil": 20,
+   "Dialogue Earth": 10,
    "Mongabay Indonesia": 20,
    "How We Made It In Africa": 20,
-   "Eco-Business": 20,
-   "Dialogue Earth": 10,
-   "Global Voices": 15,
    "RNZ Pacific": 17,
+   "Eco-Business": 20,
+   "Global Voices": 15,
    "BirdLife International": 9,
    "gdelt": 0,
    "submissions": 0
@@ -1179,20 +1191,20 @@
   ],
   "gdelt": [
    {
-    "country": "BT+CI+MW+BE+RO+BJ",
-    "status": "ok",
+    "country": "SN+BS+CM+MR+BY+CR",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "GY+CL",
+    "country": "VU+MT",
     "status": "ok",
     "items": 0
    }
   ],
   "candidates": 513,
-  "published": 0,
+  "published": 6,
   "merged": 0,
-  "rejected": 1,
+  "rejected": 6,
   "submissions": 0,
   "poidh": "ok: 642 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
