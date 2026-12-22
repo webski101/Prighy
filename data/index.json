@@ -85,6 +85,46 @@
   "score": 5.98
  },
  {
+  "slug": "tongan-medical-graduate-endorses-mapas-296c5",
+  "title": "Tongan medical graduate endorses MAPAS",
+  "url": "https://www.rnz.co.nz/news/pacific/3311224/tongan-medical-graduate-endorses-mapas",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-21T20:46:16.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "TO",
+  "category": "achievement",
+  "summary": "A newly graduated Tongan doctor publicly supports targeted medical admission programs that foster culturally competent healthcare professionals.",
+  "passItOn": {
+   "title": "Write a Thank You Note",
+   "description": "Send a kind message of appreciation to someone who helped you in your career or studies. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3311224/tongan-medical-graduate-endorses-mapas",
+    "title": "Tongan medical graduate endorses MAPAS"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.92
+ },
+ {
   "slug": "a-potluck-brought-500-new-yorkers-together-e4437",
   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
@@ -256,6 +296,46 @@
   "score": 7.99
  },
  {
+  "slug": "mongabay-conquista-premio-ari-banrisul-com-serie-a3289",
+  "title": "Mongabay conquista Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia",
+  "url": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
+  "source": "Mongabay Brasil",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-21T18:58:26.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "achievement",
+  "summary": "Mongabay won first place at the ARI/Banrisul Journalism Awards for an investigative series mapping mercury contamination in Amazonian rivers.",
+  "passItOn": {
+   "title": "Support independent journalism",
+   "description": "Read and share an investigative environmental article from a trusted non-profit news outlet today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Brasil",
+    "url": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
+    "title": "Mongabay conquista Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.89
+ },
+ {
   "slug": "how-a-galapagos-flycatcher-is-winning-the-c3c26",
   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
@@ -422,6 +502,89 @@
   "score": 8.9
  },
  {
+  "slug": "the-first-flyways-nature-bond-is-here-76b93",
+  "title": "The first Flyways Nature Bond is here: Bird science now steers finance for nature",
+  "url": "https://www.birdlife.org/news/2026/12/21/the-first-flyways-nature-bond-is-here-bird-science-now-steers-finance-for-nature/",
+  "source": "BirdLife International",
+  "domain": "birdlife.org",
+  "publishedAt": "2026-12-21T14:57:04.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": null,
+  "category": "innovation",
+  "summary": "CAF issued the first Flyways Nature Bond, utilizing bird conservation science criteria to guide environmental financial investments.",
+  "passItOn": {
+   "title": "Make your garden bird-friendly",
+   "description": "Set out a clean dish of fresh water outside for local birds to drink and bathe. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "birdlife.org",
+    "source": "BirdLife International",
+    "url": "https://www.birdlife.org/news/2026/12/21/the-first-flyways-nature-bond-is-here-bird-science-now-steers-finance-for-nature/",
+    "title": "The first Flyways Nature Bond is here: Bird science now steers finance for nature"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://datazone.birdlife.org/home"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.82
+ },
+ {
+  "slug": "brasil-protege-otras-44-mil-hectareas-para-1187e",
+  "title": "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo",
+  "url": "https://es.mongabay.com/short-article/2026/12/brasil-protege-mas-de-44-mil-hectareas-conservar-jaguar-el-pantanal/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-21T14:08:38.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "environment",
+  "summary": "Brazil created two wildlife refuges covering 44,000 hectares in the Pantanal to protect local jaguar populations and connect conservation corridors.",
+  "passItOn": {
+   "title": "Learn about habitat corridors",
+   "description": "Map out a small native plant path in your yard or balcony to help local pollinators move safely. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/12/brasil-protege-mas-de-44-mil-hectareas-conservar-jaguar-el-pantanal/",
+    "title": "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.8
+ },
+ {
   "slug": "prague-reproduces-kindergarten-christmas-drawings-as-festive-87a49",
   "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
@@ -460,6 +623,46 @@
    ]
   },
   "score": 6.9
+ },
+ {
+  "slug": "49-yo-bihar-woman-turns-traditional-thekua-364e9",
+  "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
+  "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-21T13:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "achievement",
+  "summary": "A woman from Bihar built a successful home business worth 75 crore rupees selling traditional regional snacks starting from her home kitchen.",
+  "passItOn": {
+   "title": "Share a family recipe",
+   "description": "Cook a beloved dish using a family recipe and share it with a neighbor or friend today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+    "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.79
  },
  {
   "slug": "scientists-discover-a-bizarre-worm-that-deletes-07667",
@@ -548,6 +751,46 @@
   "score": 7.87
  },
  {
+  "slug": "from-110-villages-to-26-problem-free-9fa3e",
+  "title": "From 110 Villages to 26 Problem-Free Communities: An IAS Officer’s Push to Resolve Land Disputes",
+  "url": "https://thebetterindia.com/governance/ias-officer-nellore-land-dispute-resolution-four-visits-village-initiative-12933535",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-21T12:03:55.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "An Indian Administrative Service officer spearheaded efforts to resolve local land dispute issues across 26 villages in India.",
+  "passItOn": {
+   "title": "Organize your documents",
+   "description": "Help a family member organize and digitize important property or legal paperwork. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/governance/ias-officer-nellore-land-dispute-resolution-four-visits-village-initiative-12933535",
+    "title": "From 110 Villages to 26 Problem-Free Communities: An IAS Officer’s Push to Resolve Land Disputes"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.76
+ },
+ {
   "slug": "non-verbal-autistic-man-recycles-1-million-92e0c",
   "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
   "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
@@ -586,6 +829,50 @@
    ]
   },
   "score": 6.86
+ },
+ {
+  "slug": "comunidades-indigenas-y-campesinas-conservan-2000-hectareas-616b1",
+  "title": "Comunidades indígenas y campesinas conservan 2000 hectáreas de páramo para ayudar a enfrentar el cambio climático en Ecuador",
+  "url": "https://es.mongabay.com/2026/12/ecuador-comunidades-indigenas-campesinas-conservacion-paramos-cambio-climatico/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-21T11:45:48.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "EC",
+  "category": "environment",
+  "summary": "Indigenous and rural communities in Cañar, Ecuador have successfully conserved 2,000 hectares of high-altitude páramo ecosystem over decades.",
+  "passItOn": {
+   "title": "Protect local soil",
+   "description": "Start a small compost bin at home to enrich your garden soil naturally. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/2026/12/ecuador-comunidades-indigenas-campesinas-conservacion-paramos-cambio-climatico/",
+    "title": "Comunidades indígenas y campesinas conservan 2000 hectáreas de páramo para ayudar a enfrentar el cambio climático en Ecuador"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://link.springer.com/article/10.1007/s11027-022-10006-9",
+    "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/10/SitRep-No.-75-Incendios-Forestales-01012026-al-30102026-15h00.pdf"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.76
  },
  {
   "slug": "james-webbs-mysterious-little-red-dots-may-041ff",
@@ -629,6 +916,49 @@
    ]
   },
   "score": 7.8
+ },
+ {
+  "slug": "indigenas-e-fazendeiros-se-unem-para-proteger-98865",
+  "title": "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
+  "url": "https://brasil.mongabay.com/2026/12/indigenas-e-fazendeiros-se-unem-para-proteger-corredor-ecologico-em-ms/",
+  "source": "Mongabay Brasil",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-21T09:00:23.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "environment",
+  "summary": "Indigenous people and local farmers in Mato Grosso do Sul united to protect an ecological corridor and combat wildfires.",
+  "passItOn": {
+   "title": "Clean up a small patch of your street",
+   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Brasil",
+    "url": "https://brasil.mongabay.com/2026/12/indigenas-e-fazendeiros-se-unem-para-proteger-corredor-ecologico-em-ms/",
+    "title": "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7747.htm"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.71
  },
  {
   "slug": "scientists-found-the-missing-nutrients-bees-need-04d60",
@@ -676,6 +1006,46 @@
    ]
   },
   "score": 7.8
+ },
+ {
+  "slug": "report-finds-solar-and-battery-storage-cheaper-c1cee",
+  "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
+  "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+  "source": "Eco-Business",
+  "domain": "eco-business.com",
+  "publishedAt": "2026-12-21T08:30:00.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "innovation",
+  "summary": "A report indicates that solar power paired with battery storage is now cheaper than newly planned gas power capacity in Indonesia.",
+  "passItOn": {
+   "title": "Switch off unused lights",
+   "description": "Turn off all unnecessary lights and devices in your home to cut electricity use. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "eco-business.com",
+    "source": "Eco-Business",
+    "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+    "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.7
  },
  {
   "slug": "how-bogota-took-back-its-streets-with-13076",
@@ -726,6 +1096,46 @@
   "score": 8.74
  },
  {
+  "slug": "africas-farms-should-be-run-like-chinas-191dc",
+  "title": "Africa’s farms should be run like China’s factories, says Ghanaian entrepreneur",
+  "url": "https://www.howwemadeitinafrica.com/p/africas-farms-should-be-run-like",
+  "source": "How We Made It In Africa",
+  "domain": "howwemadeitinafrica.com",
+  "publishedAt": "2026-12-21T07:09:26.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "GH",
+  "category": "achievement",
+  "summary": "Ghanaian entrepreneur Desmond Koney built Complete Farmer into a profitable enterprise connecting African agricultural produce to global markets.",
+  "passItOn": {
+   "title": "Buy local produce",
+   "description": "Visit a local farmers market today to buy produce directly from local growers. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "howwemadeitinafrica.com",
+    "source": "How We Made It In Africa",
+    "url": "https://www.howwemadeitinafrica.com/p/africas-farms-should-be-run-like",
+    "title": "Africa’s farms should be run like China’s factories, says Ghanaian entrepreneur"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.68
+ },
+ {
   "slug": "taiwans-forest-grandma-83-runs-for-office-d0662",
   "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
@@ -764,6 +1174,50 @@
    ]
   },
   "score": 5.71
+ },
+ {
+  "slug": "ikan-gobi-dari-maluku-si-mungil-ukuran-6b369",
+  "title": "Ikan Gobi dari Maluku, Si Mungil Ukuran 21 Milimeter yang Baru Dikenal Dunia Sains",
+  "url": "https://mongabay.co.id/2026/12/21/ikan-gobi-dari-maluku-si-mungil-ukuran-21-milimeter-yang-baru-dikenal-dunia-sains/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-21T04:06:06.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "science",
+  "summary": "Researchers discovered a tiny new goby fish species named Gobiodon limmoni in the waters of Maluku, Indonesia.",
+  "passItOn": {
+   "title": "Explore aquatic species",
+   "description": "Look up photos and facts about newly discovered marine life online today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/21/ikan-gobi-dari-maluku-si-mungil-ukuran-21-milimeter-yang-baru-dikenal-dunia-sains/",
+    "title": "Ikan Gobi dari Maluku, Si Mungil Ukuran 21 Milimeter yang Baru Dikenal Dunia Sains"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/04/RBZ-2026-0013.pdf",
+    "https://doi.org/10.26107/RBZ-2026-0013"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.62
  },
  {
   "slug": "scientists-discover-a-better-way-to-make-76f17",
@@ -808,6 +1262,214 @@
    ]
   },
   "score": 7.72
+ },
+ {
+  "slug": "busting-myths-around-ghosts-curses-150-village-395a8",
+  "title": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
+  "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-21T02:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "health",
+  "summary": "A group of 150 rural women brought mental health awareness and care directly to over 4,000 households in Indian villages.",
+  "passItOn": {
+   "title": "Check on a neighbor",
+   "description": "Reach out to a neighbor or acquaintance to ask how they are doing emotionally today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+    "title": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.59
+ },
+ {
+  "slug": "bunga-kecil-berbintik-ungu-spesies-baru-dari-58be5",
+  "title": "Bunga Kecil Berbintik Ungu, Spesies Baru dari Pegunungan Kalimantan",
+  "url": "https://mongabay.co.id/2026/12/21/bunga-kecil-berbintik-ungu-spesies-baru-dari-pegunungan-kalimantan/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-21T01:46:20.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "science",
+  "summary": "Researchers in Indonesian Borneo discovered a new climbing plant species with purple-spotted flowers named Hoya bukitrayaensis.",
+  "passItOn": {
+   "title": "Plant a native vine",
+   "description": "Plant a native climbing vine in your backyard to support local pollinators and biodiversity,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/21/bunga-kecil-berbintik-ungu-spesies-baru-dari-pegunungan-kalimantan/",
+    "title": "Bunga Kecil Berbintik Ungu, Spesies Baru dari Pegunungan Kalimantan"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://openjournals.library.sydney.edu.au/TEL/article/view/21636"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.58
+ },
+ {
+  "slug": "indonesia-supreme-court-issues-landmark-decision-on-3c87a",
+  "title": "Indonesia Supreme Court issues landmark decision on haze-causing fires",
+  "url": "https://www.eco-business.com/news/indonesia-supreme-court-issues-landmark-decision-on-haze-causing-fires/",
+  "source": "Eco-Business",
+  "domain": "eco-business.com",
+  "publishedAt": "2026-12-21T01:42:00.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "environment",
+  "summary": "Indonesia's Supreme Court ordered three pulpwood companies to protect and restore peatlands, holding them strictly liable for fire damage.",
+  "passItOn": {
+   "title": "Support peatland restoration",
+   "description": "Learn about local peatland conservation efforts and share educational resources online,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "eco-business.com",
+    "source": "Eco-Business",
+    "url": "https://www.eco-business.com/news/indonesia-supreme-court-issues-landmark-decision-on-haze-causing-fires/",
+    "title": "Indonesia Supreme Court issues landmark decision on haze-causing fires"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://putusan3.mahkamahagung.go.id/direktori/putusan/71fbe5d456d01bb43b6b367bd633123d.html",
+    "https://www.nea.gov.sg/media/news-and-advisory/nea-to-issue-notices-under-the-transboundary-haze-pollution-act-2026",
+    "https://www.kehutanan.go.id/news/kemenhut-perkuat-penegakan-hukum-karhutla-32-perusahaan-dikenai-sanksi-administratif-dan-125-subjek-hukum-diproses-pidana"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.58
+ },
+ {
+  "slug": "fiji-finally-sets-a-date-for-general-4d0f7",
+  "title": "Fiji finally sets a date for general election, referendum",
+  "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-21T01:01:45.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "FJ",
+  "category": "community",
+  "summary": "Fiji officially schedules its upcoming general election and referendum for early February 2027.",
+  "passItOn": {
+   "title": "Check Your Voter Registration",
+   "description": "Verify your local voting status to ensure you are ready for future elections. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum",
+    "title": "Fiji finally sets a date for general election, referendum"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.57
+ },
+ {
+  "slug": "us-bluefin-limits-increase-fourfold-in-pacific-299c4",
+  "title": "US bluefin limits increase fourfold in Pacific",
+  "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-20T22:19:33.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "US",
+  "category": "environment",
+  "summary": "NOAA announces a fourfold increase in annual catch limits for bluefin tuna in the Pacific region.",
+  "passItOn": {
+   "title": "Read a Marine Conservation Fact",
+   "description": "Educate yourself on ocean wildlife preservation by reading a short guide on marine life. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3292698/us-bluefin-limits-increase-fourfold-in-pacific",
+    "title": "US bluefin limits increase fourfold in Pacific"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.52
  },
  {
   "slug": "seasons-greetings-earthlings-nasa-unveils-reindeer-angel-c829e",
@@ -895,6 +1557,46 @@
    ]
   },
   "score": 8.48
+ },
+ {
+  "slug": "gurita-bisnis-raja-nikel-mengapa-bisa-operasi-c4e81",
+  "title": "Gurita Bisnis Raja Nikel, Mengapa Bisa Operasi Ilegal Menahun di Kabaena? [1]",
+  "url": "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-20T15:52:55.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "community",
+  "summary": "Prosecutors charged a beneficial owner and a corporation for illegal nickel mining operations in Southeast Sulawesi.",
+  "passItOn": {
+   "title": "Report illegal dumping",
+   "description": "Note any suspicious local environmental dumping and report it to municipal authorities,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/",
+    "title": "Gurita Bisnis Raja Nikel, Mengapa Bisa Operasi Ilegal Menahun di Kabaena? [1]"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.4
  },
  {
   "slug": "scientists-may-have-found-a-way-to-33838",
@@ -1072,6 +1774,46 @@
   "score": 7.39
  },
  {
+  "slug": "non-actors-2-villages-built-from-scratch-c1067",
+  "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
+  "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-20T06:30:38.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "achievement",
+  "summary": "A film from Nagaland starring non-professional local actors won a top prize at a major international festival in Toronto.",
+  "passItOn": {
+   "title": "Watch local cinema",
+   "description": "Seek out and watch an independent regional short film or documentary today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+    "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.24
+ },
+ {
   "slug": "japanese-scientists-discover-a-powerful-anti-aging-f2495",
   "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
   "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
@@ -1113,6 +1855,89 @@
    ]
   },
   "score": 7.25
+ },
+ {
+  "slug": "from-my-oma-to-my-daughter-how-ad3fb",
+  "title": "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive",
+  "url": "https://thebetterindia.com/culture/advent-calendar-history-christmas-tradition-germany-goa-home-12916227",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-20T02:30:38.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "kindness",
+  "summary": "A mother in Goa maintains a historic 19th-century family Christmas tradition passed down through generations of her family.",
+  "passItOn": {
+   "title": "Create a holiday tradition",
+   "description": "Craft a handmade countdown calendar or keepsake with your family today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/culture/advent-calendar-history-christmas-tradition-germany-goa-home-12916227",
+    "title": "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.16
+ },
+ {
+  "slug": "a-community-project-trains-women-to-become-3696c",
+  "title": "A community project trains women to become grassroots paralegals in Brazil",
+  "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+  "source": "Global Voices",
+  "domain": "globalvoices.org",
+  "publishedAt": "2026-12-19T20:12:25.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "community",
+  "summary": "A new grassroots project in Brazil provides legal training to women, empowering them to help their communities access justice.",
+  "passItOn": {
+   "title": "Learn Local Laws",
+   "description": "Read a summary of your local community guidelines and legal resources to understand how to better support your neighbors,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "globalvoices.org",
+    "source": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+    "title": "A community project trains women to become grassroots paralegals in Brazil"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/arquivos-diversos/sev/lei-maria-da-penha/9-2-promotoras-legais-populares"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.05
  },
  {
   "slug": "just-three-simple-food-swaps-could-make-7239e",
@@ -1243,6 +2068,254 @@
    ]
   },
   "score": 7
+ },
+ {
+  "slug": "andres-mckinley-el-estadounidense-que-ayudo-a-a927b",
+  "title": "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro",
+  "url": "https://es.mongabay.com/2026/12/andres-mckinley-el-estadounidense-que-ayudo-a-el-salvador-a-decir-no-al-oro/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-19T14:06:31.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "SV",
+  "category": "environment",
+  "summary": "Reflecting on efforts led by activists and academics to help El Salvador successfully ban metallic mining.",
+  "passItOn": {
+   "title": "Protect Local Parks",
+   "description": "Take a walk in a nearby green space and safely pick up any litter you find along the trail,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/2026/12/andres-mckinley-el-estadounidense-que-ayudo-a-el-salvador-a-decir-no-al-oro/",
+    "title": "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://uca.edu.sv/iudop/wp-content/uploads/2024/12/La-amenaza-de-la-mineria-metalica-en-un-mundo-con-sed-IDHUCA.pdf?ref=livesinnature.org"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.94
+ },
+ {
+  "slug": "costa-rica-comunidades-transformaron-acueductos-en-aliados-2f4aa",
+  "title": "Costa Rica: comunidades transformaron acueductos en aliados centrales para conservar el agua de un tercio del país",
+  "url": "https://es.mongabay.com/2026/12/costa-rica-comunidades-transformaron-acueductos-en-aliados-centrales-para-conservar-el-agua-de-un-tercio-del-pais/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-19T13:48:09.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "CR",
+  "category": "environment",
+  "summary": "Rural communities in Costa Rica have successfully converted local water aqueducts into vital conservation reserves.",
+  "passItOn": {
+   "title": "Protect Local Waterways",
+   "description": "Learn about your local watershed protection zone and share the conservation guidelines with a friend,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/2026/12/costa-rica-comunidades-transformaron-acueductos-en-aliados-centrales-para-conservar-el-agua-de-un-tercio-del-pais/",
+    "title": "Costa Rica: comunidades transformaron acueductos en aliados centrales para conservar el agua de un tercio del país"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.aya.go.cr/inicio/b/evaluacion_ente_operadores",
+    "https://www.imn.ac.cr/documents/10179/31165/PacificoNorte.pdf/4a0e8960-8c51-4390-8a8d-73d9d825d59b",
+    "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73857&amp;param2=90810&amp;param3=1"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.94
+ },
+ {
+  "slug": "empat-jenis-kucing-liar-dilindungi-terpantau-di-ec46c",
+  "title": "Empat Jenis Kucing Liar Dilindungi Terpantau di Bentang Alam Kayan Mentarang",
+  "url": "https://mongabay.co.id/2026/12/19/empat-jenis-kucing-liar-dilindungi-terpantau-di-bentang-alam-kayan-mentarang/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-19T10:12:54.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "animals",
+  "summary": "Camera traps in an Indonesian highland forest have successfully recorded the presence of four protected wild cat species.",
+  "passItOn": {
+   "title": "Support Wildlife Habitats",
+   "description": "Build a small, safe shelter for beneficial backyard wildlife like native bees or hedgehogs,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/19/empat-jenis-kucing-liar-dilindungi-terpantau-di-bentang-alam-kayan-mentarang/",
+    "title": "Empat Jenis Kucing Liar Dilindungi Terpantau di Bentang Alam Kayan Mentarang"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.87
+ },
+ {
+  "slug": "a-450-million-year-old-species-a-dd25a",
+  "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
+  "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-19T06:30:38.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "Women in coastal Odisha rescue endangered horseshoe crabs trapped in fishing nets along local beaches to aid marine conservation.",
+  "passItOn": {
+   "title": "Clean a local shoreline",
+   "description": "Spend half an hour picking up trash near a local river, lake, or beach. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+    "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.81
+ },
+ {
+  "slug": "komunitas-pulo-tareba-ikhtiar-anak-muda-ternate-5c94f",
+  "title": "Komunitas Pulo Tareba, Ikhtiar Anak Muda Ternate Jaga Habitat Kuskus Mata Biru",
+  "url": "https://mongabay.co.id/2026/12/19/komunitas-pulo-tareba-ikhtiar-anak-muda-ternate-jaga-habitat-kuskus-mata-biru/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-19T04:44:27.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "ID",
+  "category": "animals",
+  "summary": "A former hunter in Indonesia reformed to lead local youth efforts in protecting the habitat of the blue-eyed cuscus.",
+  "passItOn": {
+   "title": "Learn About Native Fauna",
+   "description": "Research an endangered animal native to your country and write down three facts about its diet,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/19/komunitas-pulo-tareba-ikhtiar-anak-muda-ternate-jaga-habitat-kuskus-mata-biru/",
+    "title": "Komunitas Pulo Tareba, Ikhtiar Anak Muda Ternate Jaga Habitat Kuskus Mata Biru"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.78
+ },
+ {
+  "slug": "in-odishas-debrigarh-tribal-women-are-turning-1cb71",
+  "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+  "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-19T04:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "Tribal women in Odisha created sustainable livelihoods by working as naturalists and guides along sanctuary birding trails.",
+  "passItOn": {
+   "title": "Go bird watching",
+   "description": "Spend twenty minutes observing and identifying local birds in a nearby park or garden. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+    "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.77
  },
  {
   "slug": "honeybee-semen-contains-a-secret-weapon-against-0639e",
@@ -1412,6 +2485,46 @@
   "score": 4.6
  },
  {
+  "slug": "these-christmas-decorations-are-made-from-dal-f1ba1",
+  "title": "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
+  "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-18T14:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "A Kashmiri woman recycles invasive weed vegetation from Dal Lake to create festive decorative items.",
+  "passItOn": {
+   "title": "Upcycle local materials",
+   "description": "Make a decorative craft using natural or discarded materials found around your home. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+    "title": "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.52
+ },
+ {
   "slug": "critically-endangered-crocodile-reintroduction-celebrated-as-c51ad",
   "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
   "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
@@ -1453,6 +2566,46 @@
    ]
   },
   "score": 7.61
+ },
+ {
+  "slug": "el-yunco-vence-al-conejo-europeo-especie-52356",
+  "title": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
+  "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-18T13:55:00.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "CL",
+  "category": "animals",
+  "summary": "Following the removal of invasive rabbits, diving petrel populations on a Chilean island have rebounded dramatically over several decades.",
+  "passItOn": {
+   "title": "Support Local Wildlife",
+   "description": "Learn about native bird species in your region and plant local shrubs in your yard to provide safe nesting habitats,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/",
+    "title": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.51
  },
  {
   "slug": "a-traditional-sri-lankan-salt-pot-may-caf5d",
@@ -1937,6 +3090,46 @@
   "score": 7.5
  },
  {
+  "slug": "in-assams-karbi-hills-ginger-has-its-77c7f",
+  "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
+  "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-18T06:50:36.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "The Karbi Anglong Autonomous Council hosted a two-day festival in Assam celebrating local ginger farming traditions, food, and culture.",
+  "passItOn": {
+   "title": "Cook with ginger today",
+   "description": "Try cooking a fresh dish using locally grown ginger and share the meal with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
+    "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.39
+ },
+ {
   "slug": "this-australian-frog-has-a-hidden-color-30106",
   "title": "This australian frog has a hidden color-shifting superpower",
   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
@@ -2070,6 +3263,139 @@
    ]
   },
   "score": 6.43
+ },
+ {
+  "slug": "traditional-shrimp-ponds-become-smart-wetlands-to-3afd7",
+  "title": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+  "url": "https://www.eco-business.com/news/traditional-shrimp-ponds-become-smart-wetlands-to-curb-hong-kong-flooding/",
+  "source": "Eco-Business",
+  "domain": "eco-business.com",
+  "publishedAt": "2026-12-18T03:19:00.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "CN",
+  "category": "environment",
+  "summary": "Hong Kong is upgrading traditional shrimp ponds into functional wetlands that act as natural sponges against extreme weather and floods.",
+  "passItOn": {
+   "title": "Build a Rain Garden",
+   "description": "Plant native water-absorbing vegetation in your yard to help manage local stormwater runoff naturally,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "eco-business.com",
+    "source": "Eco-Business",
+    "url": "https://www.eco-business.com/news/traditional-shrimp-ponds-become-smart-wetlands-to-curb-hong-kong-flooding/",
+    "title": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://wwfhk.awsassets.panda.org/downloads/gei_wai.pdf",
+    "https://wwfhk.awsassets.panda.org/downloads/ccfs_smart-wetland_technical-report-to-cco-20250226.pdf",
+    "https://cco.gov.hk/en/project-sites/ramsar-site",
+    "https://www.info.gov.hk/gia/general/202511/20/P2025112000367.htm",
+    "https://www.info.gov.hk/gia/general/202612/02/P2026120200436.htm",
+    "https://www.afcd.gov.hk/english/conservation/con_wet/wcps_system/files/PE2Presentation_ENG.pdf",
+    "https://www.info.gov.hk/gia/general/202607/15/P2026071500538.htm"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.32
+ },
+ {
+  "slug": "an-85-yo-artists-mission-to-bring-edd34",
+  "title": "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
+  "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-18T02:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "kindness",
+  "summary": "An 85-year-old artist in Nagpur, Shaila Anand Abhyankar, continues to create traditional crafts and promote cultural play for children.",
+  "passItOn": {
+   "title": "Share a craft activity",
+   "description": "Make a simple handmade paper craft or origami piece today to share with family. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
+    "title": "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.31
+ },
+ {
+  "slug": "as-record-el-nino-nears-its-peak-f6982",
+  "title": "As record El Niño nears its peak, early action brings outsized returns: report",
+  "url": "https://www.eco-business.com/news/as-record-el-nino-nears-its-peak-early-action-brings-outsized-returns-report/",
+  "source": "Eco-Business",
+  "domain": "eco-business.com",
+  "publishedAt": "2026-12-18T02:22:00.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": null,
+  "category": "science",
+  "summary": "A new report finds that early anticipatory funding provides high economic returns and mitigates impacts during major El Nino events.",
+  "passItOn": {
+   "title": "Prepare for Emergencies",
+   "description": "Assemble a basic emergency preparedness kit for your household to handle unexpected weather events,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "eco-business.com",
+    "source": "Eco-Business",
+    "url": "https://www.eco-business.com/news/as-record-el-nino-nears-its-peak-early-action-brings-outsized-returns-report/",
+    "title": "As record El Niño nears its peak, early action brings outsized returns: report"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://openknowledge.fao.org/items/f743a79e-2b0d-41c1-805b-bf3b66c4f6bd",
+    "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.31
  },
  {
   "slug": "uk-students-are-pushing-fossil-fuel-recruitment-5baf9",
@@ -2326,6 +3652,46 @@
   "score": 5.15
  },
  {
+  "slug": "the-architect-who-turned-down-a-swiss-f006a",
+  "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
+  "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-17T13:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "achievement",
+  "summary": "An architect from Srinagar passed India's competitive civil services exam after choosing to return home instead of working abroad.",
+  "passItOn": {
+   "title": "Study for an hour",
+   "description": "Set aside one uninterrupted hour today to study a topic you want to master. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
+    "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.08
+ },
+ {
   "slug": "vitamin-b3-offers-unexpected-hope-for-children-1bdd6",
   "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
   "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
@@ -2367,6 +3733,49 @@
    ]
   },
   "score": 6.13
+ },
+ {
+  "slug": "when-mining-stopped-in-these-goan-villages-88086",
+  "title": "When Mining Stopped in These Goan Villages, Streams Cleared Up & Farms Began to Thrive",
+  "url": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-17T12:30:56.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "Local streams cleared up and farming revived in Goan villages following the end of mining operations in a wildlife sanctuary.",
+  "passItOn": {
+   "title": "Clean a local waterway",
+   "description": "Pick up litter along a nearby stream or river bank today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930",
+    "title": "When Mining Stopped in These Goan Villages, Streams Cleared Up & Farms Began to Thrive"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://forest.goa.gov.in/node/1192?utm_source=chatgpt.com"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.06
  },
  {
   "slug": "sistine-chapel-of-the-andes-and-its-f36d0",
@@ -2539,6 +3948,91 @@
   "score": 6.08
  },
  {
+  "slug": "designing-vaccines-takes-time-the-1947-discovery-d59d5",
+  "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine",
+  "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-17T07:16:39.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "health",
+  "summary": "Indian researchers are developing a vaccine candidate to combat the Zika virus, which was first discovered in 1947.",
+  "passItOn": {
+   "title": "Clear standing water",
+   "description": "Inspect your garden or balcony and empty any containers holding stagnant water to prevent mosquitoes. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
+    "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/mom%20of%20Vaccine%20SEC%20_23092026_.pdf?utm_source=chatgpt.com",
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON549?utm_source=chatgpt.com",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054864&amp;utm_source=chatgpt.com"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.96
+ },
+ {
+  "slug": "no-architecture-degree-no-cement-this-couple-36b23",
+  "title": "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal",
+  "url": "https://thebetterindia.com/web-stories/sustainability/himachal-sainj-valley-kath-kuni-homestay-12916150",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-17T06:11:54.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "A couple spent three years building a traditional homestay in Himachal Pradesh using traditional techniques instead of cement.",
+  "passItOn": {
+   "title": "Learn about traditional building",
+   "description": "Read an article about eco-friendly traditional architecture techniques in your region. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/web-stories/sustainability/himachal-sainj-valley-kath-kuni-homestay-12916150",
+    "title": "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.95
+ },
+ {
   "slug": "scientists-discover-the-secret-behind-the-tiny-b2ae0",
   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
@@ -2625,6 +4119,46 @@
   "score": 6.04
  },
  {
+  "slug": "dogs-should-live-fuller-lives-an-injured-a4441",
+  "title": "‘Dogs Should Live Fuller Lives’: An Injured Puppy Inspired This Engineer To Build Affordable Dog Wheelchairs",
+  "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-17T03:25:48.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "animals",
+  "summary": "An engineer designed affordable mobility wheelchairs for dogs after rescuing an injured puppy in 2021.",
+  "passItOn": {
+   "title": "Support a local animal shelter",
+   "description": "Donate old towels or blankets to a local animal shelter for rescued pets. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+    "title": "‘Dogs Should Live Fuller Lives’: An Injured Puppy Inspired This Engineer To Build Affordable Dog Wheelchairs"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.9
+ },
+ {
   "slug": "lebanon-and-sierra-leone-show-how-free-32277",
   "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
   "url": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
@@ -2669,6 +4203,46 @@
    ]
   },
   "score": 6.9
+ },
+ {
+  "slug": "un-nuevo-murcielago-con-cara-de-perro-86dac",
+  "title": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
+  "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-16T22:33:08.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "science",
+  "summary": "Scientists have officially described a new species of insectivorous bat.",
+  "passItOn": {
+   "title": "Read About Bats",
+   "description": "Learn one interesting fact about local bat species online. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
+    "title": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 1,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.81
  },
  {
   "slug": "a-kangaroo-escaped-the-illegal-pet-trade-a19de",
@@ -2791,6 +4365,46 @@
   "score": 4.79
  },
  {
+  "slug": "the-prickly-grassland-defender-5b5d0",
+  "title": "The prickly grassland defender",
+  "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
+  "source": "Mongabay India",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-16T15:18:04.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "science",
+  "summary": "Researchers identified a new hedgehog species in India through DNA analysis and morphological studies.",
+  "passItOn": {
+   "title": "Create a wild corner",
+   "description": "Leave a small pile of logs in your garden to provide shelter for local hedgehogs. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay India",
+    "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
+    "title": "The prickly grassland defender"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.68
+ },
+ {
   "slug": "food-allergy-rates-have-fallen-by-one-4b3ac",
   "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
   "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
@@ -2832,6 +4446,94 @@
    ]
   },
   "score": 6.72
+ },
+ {
+  "slug": "the-grass-that-once-kept-indian-homes-216a0",
+  "title": "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
+  "url": "https://thebetterindia.com/culture/sikki-grass-craft-bihar-khus-vetiver-12915610",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-16T13:28:18.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "Artisans in Bihar are using traditional fragrant grass to craft wall hangings and decorative items.",
+  "passItOn": {
+   "title": "Support local craftspeople",
+   "description": "Buy a product made by local handloom or handicraft artisans in your region. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/culture/sikki-grass-craft-bihar-khus-vetiver-12915610",
+    "title": "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.cnlu.ac.in/wp-content/uploads/2025/08/Sikki-Wall-Hangings-An-Innovative-Vetiver-Art-Developed-In-Mithila-Area-Of-North-Bihar-India-by-Dr.-Vidyanath-Jha.pdf",
+    "https://hpbiodiversity.gov.in/Pdf/Medicinal%20and%20Aromatic%20Crops.pdf",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021112441.pdf"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 6.65
+ },
+ {
+  "slug": "a-new-fish-species-adds-to-a-1db05",
+  "title": "A new fish species adds to a northeastern river’s biodiversity records",
+  "url": "https://india.mongabay.com/2026/12/a-new-fish-species-adds-to-a-northeastern-rivers-biodiversity-records/",
+  "source": "Mongabay India",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-16T13:05:07.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "science",
+  "summary": "Scientists discovered a brand new fish species during a routine field survey in a river in Mizoram.",
+  "passItOn": {
+   "title": "Clean a local stream",
+   "description": "Pick up litter along a local riverbank to help protect aquatic habitats. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay India",
+    "url": "https://india.mongabay.com/2026/12/a-new-fish-species-adds-to-a-northeastern-rivers-biodiversity-records/",
+    "title": "A new fish species adds to a northeastern river’s biodiversity records"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70346"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.64
  },
  {
   "slug": "scientists-make-healthier-bread-using-an-ingredient-d990f",
@@ -3223,6 +4925,129 @@
   "score": 5.66
  },
  {
+  "slug": "a-seabirds-paradise-the-wadden-sea-8503d",
+  "title": "A seabirds’ paradise: the Wadden sea",
+  "url": "https://www.birdlife.org/news/2026/12/16/a-seabirds-paradise-the-wadden-sea/",
+  "source": "BirdLife International",
+  "domain": "birdlife.org",
+  "publishedAt": "2026-12-16T08:19:32.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "NL",
+  "category": "environment",
+  "summary": "Conservation organizations are actively working to protect a crucial migratory bird habitat and UNESCO heritage site.",
+  "passItOn": {
+   "title": "Build a bird feeder",
+   "description": "Set up a safe bird feeder in your backyard to support local migratory species. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "birdlife.org",
+    "source": "BirdLife International",
+    "url": "https://www.birdlife.org/news/2026/12/16/a-seabirds-paradise-the-wadden-sea/",
+    "title": "A seabirds’ paradise: the Wadden sea"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://datazone.birdlife.org/home"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.55
+ },
+ {
+  "slug": "see-the-gujarat-village-where-not-a-7bd89",
+  "title": "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
+  "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-16T08:03:53.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "The village of Chandanki in Gujarat organized community dining so returning elderly residents do not have to cook or eat alone.",
+  "passItOn": {
+   "title": "Share a meal with an elder",
+   "description": "Invite an elderly neighbor or relative over for dinner or deliver a hot meal. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
+    "title": "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.55
+ },
+ {
+  "slug": "q-a-meet-juliana-kageni-yaakunte-language-e910c",
+  "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+  "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+  "source": "Global Voices",
+  "domain": "globalvoices.org",
+  "publishedAt": "2026-12-16T06:29:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "KE",
+  "category": "community",
+  "summary": "A dedicated language activist is working to revitalize an endangered community language passed down through generations.",
+  "passItOn": {
+   "title": "Visit a local library",
+   "description": "Check out a book on local indigenous history from your public library. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "globalvoices.org",
+    "source": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+    "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.52
+ },
+ {
   "slug": "fish-chicken-or-beef-one-is-linked-a45b4",
   "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
@@ -3267,6 +5092,46 @@
   "score": 5.55
  },
  {
+  "slug": "how-an-ex-iit-bombay-researchers-26-f3a5f",
+  "title": "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change",
+  "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-16T02:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "A former researcher created 26 paintings that sparked discussions about climate change among over 200 students.",
+  "passItOn": {
+   "title": "Create environmental art",
+   "description": "Draw or paint a picture illustrating a local environmental message today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
+    "title": "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.45
+ },
+ {
   "slug": "europes-drivers-are-going-electric-evs-beat-b84d8",
   "title": "Europe’s drivers are going electric: EVs beat gas in 12 EU countries",
   "url": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
@@ -3305,6 +5170,46 @@
    ]
   },
   "score": 4.47
+ },
+ {
+  "slug": "building-resilient-digital-communities-angela-minayo-on-77ae3",
+  "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
+  "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
+  "source": "Global Voices",
+  "domain": "globalvoices.org",
+  "publishedAt": "2026-12-15T20:48:47.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "KE",
+  "category": "community",
+  "summary": "Activists are utilizing legal avenues to challenge restrictive cybercrime laws and protect digital rights.",
+  "passItOn": {
+   "title": "Learn digital safety",
+   "description": "Read up on online privacy best practices from a trusted library resource. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "globalvoices.org",
+    "source": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
+    "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.35
  },
  {
   "slug": "this-apple-award-winning-app-creates-real-87b58",
@@ -3430,6 +5335,46 @@
   "score": 6.42
  },
  {
+  "slug": "raoni-metuktire-o-lider-kayapo-que-levou-6c9ef",
+  "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
+  "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
+  "source": "Mongabay Brasil",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-15T14:49:03.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "BR",
+  "category": "community",
+  "summary": "An indigenous leader dedicated decades of his life to defending tribal territories and preserving the rainforest.",
+  "passItOn": {
+   "title": "Support indigenous crafts",
+   "description": "Buy handmade art directly from certified indigenous artisans at local co-ops. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Brasil",
+    "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
+    "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 3.24
+ },
+ {
   "slug": "archeologists-follow-old-looters-tunnels-to-a-65edb",
   "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
   "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
@@ -3553,6 +5498,46 @@
   "score": 4.3
  },
  {
+  "slug": "for-10-years-this-kerala-grandmother-has-798f4",
+  "title": "For 10 Years, This Kerala Grandmother Has Been Teaching Children to Write Their First Letters in Sand",
+  "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-15T12:01:53.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "kindness",
+  "summary": "A grandmother in Kerala has spent ten years voluntarily teaching young children how to write their first letters in sand.",
+  "passItOn": {
+   "title": "Do one quiet kind thing today",
+   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
+    "title": "For 10 Years, This Kerala Grandmother Has Been Teaching Children to Write Their First Letters in Sand"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.19
+ },
+ {
   "slug": "simple-amino-acid-supplement-dramatically-reduces-alzheimers-86286",
   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
@@ -3594,6 +5579,49 @@
    ]
   },
   "score": 5.23
+ },
+ {
+  "slug": "how-filipino-internet-users-pushed-back-against-11792",
+  "title": "How Filipino internet users pushed back against the Discord platform ban",
+  "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
+  "source": "Global Voices",
+  "domain": "globalvoices.org",
+  "publishedAt": "2026-12-15T08:27:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "PH",
+  "category": "community",
+  "summary": "Filipino internet users successfully organized to push back against a government platform ban, protecting digital access.",
+  "passItOn": {
+   "title": "Read a Digital Rights Article",
+   "description": "Read an educational article about online privacy and community advocacy. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "globalvoices.org",
+    "source": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
+    "title": "How Filipino internet users pushed back against the Discord platform ban"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://dict.gov.ph/news-and-updates/27843"
+   ],
+   "judge": "llm:gemini-3.5-flash-lite",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 5.13
  },
  {
   "slug": "todays-cooking-oil-could-become-tomorrows-soap-e635b",
@@ -3677,5 +5705,45 @@
    ]
   },
   "score": 5.09
+ },
+ {
+  "slug": "an-injured-olive-ridley-swims-again-thanks-56b71",
+  "title": "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
+  "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-15T02:30:37.000Z",
+  "firstSeenAt": "2026-12-22T01:16:15.606Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "An artist from Maharashtra created a custom prosthetic flipper to help an injured Olive Ridley sea turtle swim again.",
+  "passItOn": {
+   "title": "Support wildlife rescue",
+   "description": "Research a local animal shelter or wildlife rehabilitation center and share their volunteer needs with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
+    "title": "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.02
  }
 ]
