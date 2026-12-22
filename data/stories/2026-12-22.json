@@ -2220,5 +2220,45 @@
    ]
   },
   "score": 7.51
+ },
+ {
+  "slug": "gold-coins-clinking-into-salvation-army-kettles-189a4",
+  "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+  "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-22T16:30:48.000Z",
+  "firstSeenAt": "2026-12-22T16:45:48.682Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "Anonymous donors dropped valuable gold coins into charity kettles in Pennsylvania and Illinois to support holiday fundraising efforts.",
+  "passItOn": {
+   "title": "Donate to a Local Kettle",
+   "description": "Drop spare change or a small donation into a community charity collection bucket today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+    "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 7
  }
 ]
