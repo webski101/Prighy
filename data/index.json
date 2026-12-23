@@ -40,6 +40,46 @@
   "score": 6
  },
  {
+  "slug": "from-seed-banks-to-poultry-this-up-8fdc9",
+  "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
+  "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-23T06:30:38.000Z",
+  "firstSeenAt": "2026-12-23T07:00:41.776Z",
+  "country": "GB",
+  "category": "community",
+  "summary": "Community news reported by The Better India (United Kingdom). Read the full story at the source.",
+  "passItOn": {
+   "title": "Make your block a little better",
+   "description": "Organize or join a small community activity: a book swap, a tidy-up, or a shared meal. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+    "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
   "slug": "at-2-000-metres-this-arunachal-pradesh-54142",
   "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
   "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
