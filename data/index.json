@@ -1,5 +1,95 @@
 [
  {
+  "slug": "bezos-earth-funds-cristian-samper-on-the-1df2c",
+  "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+  "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T14:49:58.000Z",
+  "firstSeenAt": "2026-12-23T15:00:37.678Z",
+  "country": null,
+  "category": "environment",
+  "summary": "Environment news reported by Mongabay. Read the full story at the source.",
+  "passItOn": {
+   "title": "Clean up a small patch of your street",
+   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+    "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.cbd.int/conferences/2026",
+    "https://www.cbd.int/conferences/2026?utm_source=chatgpt.com",
+    "https://unfccc.int/cop31?utm_source=chatgpt.com",
+    "https://www.cbd.int/gbf",
+    "https://www.cbd.int/gbf/targets/19",
+    "https://www.cbd.int/gbf/targets/18",
+    "https://www.cbd.int/gbf/targets/3",
+    "https://www.cbd.int/gbf/targets/4"
+   ],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
+  "slug": "a-trip-through-a-wolfs-gut-helps-fda26",
+  "title": "A trip through a wolf’s gut helps blueberries grow",
+  "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T14:00:21.000Z",
+  "firstSeenAt": "2026-12-23T15:00:37.678Z",
+  "country": "US",
+  "category": "animals",
+  "summary": "Animals news reported by Mongabay (United States). Read the full story at the source.",
+  "passItOn": {
+   "title": "Help a local animal shelter",
+   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
+    "title": "A trip through a wolf’s gut helps blueberries grow"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.98
+ },
+ {
   "slug": "no-data-centre-in-montenegrin-nature-protected-364c5",
   "title": "No data centre in Montenegrin nature-protected area",
   "url": "https://www.birdlife.org/news/2026/12/23/no-data-centre-in-montenegrin-nature-protected-area/",
