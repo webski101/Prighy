@@ -1,5 +1,85 @@
 [
  {
+  "slug": "the-amphibians-hiding-under-our-feet-f9e9e",
+  "title": "The amphibians hiding under our feet",
+  "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
+  "source": "Mongabay India",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T10:49:58.000Z",
+  "firstSeenAt": "2026-12-23T06:00:32.642Z",
+  "country": "IN",
+  "category": "animals",
+  "summary": "Animals news reported by Mongabay India (India). Read the full story at the source.",
+  "passItOn": {
+   "title": "Help a local animal shelter",
+   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay India",
+    "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
+    "title": "The amphibians hiding under our feet"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6
+ },
+ {
+  "slug": "at-2-000-metres-this-arunachal-pradesh-54142",
+  "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
+  "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-23T05:30:37.000Z",
+  "firstSeenAt": "2026-12-23T06:00:32.642Z",
+  "country": "IN",
+  "category": "science",
+  "summary": "Science news reported by The Better India (India). Read the full story at the source.",
+  "passItOn": {
+   "title": "Share a discovery with someone",
+   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+    "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
   "slug": "former-shark-hunters-turn-frontline-guardians-in-eacb6",
   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
