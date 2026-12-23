@@ -1,55 +1,5 @@
 [
  {
-  "slug": "bezos-earth-funds-cristian-samper-on-the-1df2c",
-  "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-  "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-  "source": "Mongabay",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-23T14:49:58.000Z",
-  "firstSeenAt": "2026-12-23T15:00:37.678Z",
-  "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by Mongabay. Read the full story at the source.",
-  "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-    "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [
-    "https://www.cbd.int/conferences/2026",
-    "https://www.cbd.int/conferences/2026?utm_source=chatgpt.com",
-    "https://unfccc.int/cop31?utm_source=chatgpt.com",
-    "https://www.cbd.int/gbf",
-    "https://www.cbd.int/gbf/targets/19",
-    "https://www.cbd.int/gbf/targets/18",
-    "https://www.cbd.int/gbf/targets/3",
-    "https://www.cbd.int/gbf/targets/4"
-   ],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive",
-    "primary-source"
-   ]
-  },
-  "score": 8
- },
- {
   "slug": "a-trip-through-a-wolfs-gut-helps-fda26",
   "title": "A trip through a wolf’s gut helps blueberries grow",
   "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
@@ -59,10 +9,10 @@
   "firstSeenAt": "2026-12-23T15:00:37.678Z",
   "country": "US",
   "category": "animals",
-  "summary": "Animals news reported by Mongabay (United States). Read the full story at the source.",
+  "summary": "Researchers found that blueberry seeds digested and excreted by gray wolves in Minnesota germinate far more successfully than unconsumed seeds.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Plant Native Berries",
+   "description": "Plant a native blueberry or berry bush in your garden to support wildlife. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -76,18 +26,58 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 5.98
+ },
+ {
+  "slug": "102-year-old-mimmie-has-hand-stitched-77e19",
+  "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+  "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-23T14:00:12.000Z",
+  "firstSeenAt": "2026-12-23T16:00:36.532Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "A 102-year-old woman in Florida has handcrafted nearly 130 Christmas ornaments for her nine great-grandchildren over the past two decades.",
+  "passItOn": {
+   "title": "Craft a handmade gift",
+   "description": "Make a simple handmade craft or ornament and share it with a family member or neighbor today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+    "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.96
  },
  {
   "slug": "no-data-centre-in-montenegrin-nature-protected-364c5",
