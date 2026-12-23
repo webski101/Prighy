@@ -1080,5 +1080,45 @@
    ]
   },
   "score": 8.96
+ },
+ {
+  "slug": "man-spent-7-years-picking-up-plastic-ef290",
+  "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+  "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-23T19:30:49.000Z",
+  "firstSeenAt": "2026-12-23T20:00:42.533Z",
+  "country": "PT",
+  "category": "environment",
+  "summary": "An environmental activist completed a seven-year cleanup journey along Portugal's coast, collecting over one ton of plastic and a million cigarette butts.",
+  "passItOn": {
+   "title": "Clean Up a Local Trail",
+   "description": "Grab a trash bag and spend twenty minutes picking up litter along your nearest park path. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+    "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
  }
 ]
