@@ -40,6 +40,46 @@
   "score": 6
  },
  {
+  "slug": "eu-antideforestation-law-goes-into-effect-finally-e3c29",
+  "title": "EU antideforestation law goes into effect — finally",
+  "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T08:59:07.000Z",
+  "firstSeenAt": "2026-12-23T09:58:01.876Z",
+  "country": null,
+  "category": "environment",
+  "summary": "New European Union legislation targeting deforestation has officially taken effect for medium and large corporations across member states.",
+  "passItOn": {
+   "title": "Check your labels",
+   "description": "Choose sustainably certified products during your next grocery trip to help prevent forest loss. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+    "title": "EU antideforestation law goes into effect — finally"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.98
+ },
+ {
   "slug": "from-lagos-to-abuja-wikipedia-volunteers-are-2448a",
   "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
   "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
