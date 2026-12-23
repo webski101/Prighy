@@ -1,5 +1,45 @@
 [
  {
+  "slug": "south-auckland-neighbours-come-together-to-prepare-ba761",
+  "title": "South Auckland neighbours come together to prepare for emergencies",
+  "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-23T01:55:59.000Z",
+  "firstSeenAt": "2026-12-23T02:19:43.544Z",
+  "country": "NZ",
+  "category": "kindness",
+  "summary": "Kindness news reported by RNZ Pacific (New Zealand). Read the full story at the source.",
+  "passItOn": {
+   "title": "Do one quiet kind thing today",
+   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
+    "title": "South Auckland neighbours come together to prepare for emergencies"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.99
+ },
+ {
   "slug": "whats-in-a-name-for-little-known-4a1ee",
   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
   "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
