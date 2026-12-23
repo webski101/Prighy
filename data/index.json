@@ -1,5 +1,92 @@
 [
  {
+  "slug": "ordinary-wood-transformed-into-a-transparent-flexible-abeb7",
+  "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-23T17:27:40.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": "SE",
+  "category": "innovation",
+  "summary": "Researchers in Sweden developed a clear, flexible material from natural timber that matches aluminum in strength.",
+  "passItOn": {
+   "title": "Use wood alternatives",
+   "description": "Choose a reusable wooden or bamboo utensil set instead of disposable plastic cutlery today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1002/adfm.79780"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
+  "slug": "are-we-starting-statins-too-late-a-d8978",
+  "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-23T17:09:57.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": null,
+  "category": "health",
+  "summary": "A large study revealed that taking statins early in life lowers the risk of major heart events for high-risk adults under forty.",
+  "passItOn": {
+   "title": "Check your heart stats",
+   "description": "Schedule a routine wellness checkup or measure your blood pressure at a local pharmacy. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+    "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.7326/ANNALS-26-00190",
+    "http://dx.doi.org/10.7326/ANNALS-26-04660"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
   "slug": "young-people-take-on-the-challenges-of-721b8",
   "title": "Young people take on the challenges of protecting the natural world in 2026",
   "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
@@ -38,6 +125,49 @@
    ]
   },
   "score": 5.98
+ },
+ {
+  "slug": "santa-still-reaches-the-most-remote-places-e9d5d",
+  "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+  "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-23T16:00:04.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": null,
+  "category": "kindness",
+  "summary": "Operation Christmas Drop continues its long-running mission to air-drop supplies and holiday gifts to remote Pacific islands.",
+  "passItOn": {
+   "title": "Send a holiday care package",
+   "description": "Assemble a small package of essential goods and drop it off at a local community donation center today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+    "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.andersen.af.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=43&amp;ModuleId=20714&amp;Article=4677855"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.96
  },
  {
   "slug": "a-trip-through-a-wolfs-gut-helps-fda26",
@@ -241,6 +371,50 @@
    ]
   },
   "score": 6.97
+ },
+ {
+  "slug": "this-simple-upgrade-to-the-mediterranean-diet-3637d",
+  "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-23T11:51:31.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": null,
+  "category": "health",
+  "summary": "A six-year clinical trial showed that a Mediterranean diet combined with moderate exercise lowered diabetes risk by thirty-one percent.",
+  "passItOn": {
+   "title": "Prepare a fresh meal",
+   "description": "Cook a meal incorporating fresh vegetables, olive oil, and whole grains for lunch or dinner. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+    "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.7326/ANNALS-25-00388",
+    "http://dx.doi.org/10.7326/ANNALS-25-02748"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.89
  },
  {
   "slug": "the-amphibians-hiding-under-our-feet-f9e9e",
@@ -1143,6 +1317,92 @@
    ]
   },
   "score": 8.96
+ },
+ {
+  "slug": "a-star-hurtling-around-a-black-hole-4a71d",
+  "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-22T19:08:51.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": null,
+  "category": "science",
+  "summary": "Astronomers located a star orbiting near a supermassive black hole, offering an opportunity to test gravitational physics.",
+  "passItOn": {
+   "title": "Stargaze tonight",
+   "description": "Spend ten minutes outside tonight identifying constellations or bright celestial bodies in the sky. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41586-026-10894-w"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.59
+ },
+ {
+  "slug": "eating-less-sugar-early-in-life-may-31d07",
+  "title": "Eating less sugar early in life may protect your mental health for decades",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-22T18:58:35.000Z",
+  "firstSeenAt": "2026-12-23T18:00:36.298Z",
+  "country": "GB",
+  "category": "health",
+  "summary": "Analysis of historic sugar rationing data indicates that low sugar intake in early childhood significantly reduces long-term risks of depression and anxiety.",
+  "passItOn": {
+   "title": "Opt for low-sugar snacks",
+   "description": "Swap out a sugary dessert or beverage today for a piece of fresh fruit or plain water. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+    "title": "Eating less sugar early in life may protect your mental health for decades"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1002/gps3.70038"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.59
  },
  {
   "slug": "young-maasai-warriors-swap-lion-killing-for-5548a",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:16:23.246Z",
+ "updatedAt": "2026-12-23T18:00:36.298Z",
  "windowDays": 30,
  "counts": {
   "IN": 30,
@@ -7,7 +7,7 @@
   "ID": 11,
   "BR": 9,
   "AU": 6,
-  "GB": 3,
+  "GB": 4,
   "CA": 3,
   "CZ": 2,
   "CO": 2,
@@ -41,7 +41,8 @@
   "GU": 1,
   "NG": 1,
   "ML": 1,
-  "ME": 1
+  "ME": 1,
+  "SE": 1
  },
  "names": {
   "US": "United States",
@@ -83,6 +84,7 @@
   "GU": "GU",
   "NG": "Nigeria",
   "ML": "Mali",
-  "ME": "Montenegro"
+  "ME": "Montenegro",
+  "SE": "Sweden"
  }
 }
