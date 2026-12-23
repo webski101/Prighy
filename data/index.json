@@ -87,46 +87,6 @@
   "score": 7.98
  },
  {
-  "slug": "young-people-take-on-the-challenges-of-721b8",
-  "title": "Young people take on the challenges of protecting the natural world in 2026",
-  "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-  "source": "Mongabay",
-  "domain": "mongabay.com",
-  "publishedAt": "2026-12-23T16:00:33.000Z",
-  "firstSeenAt": "2026-12-23T17:00:42.964Z",
-  "country": null,
-  "category": "environment",
-  "summary": "Environment news reported by Mongabay. Read the full story at the source.",
-  "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
-  },
-  "origin": "rss",
-  "outlets": [
-   {
-    "domain": "mongabay.com",
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-    "title": "Young people take on the challenges of protecting the natural world in 2026"
-   }
-  ],
-  "receipts": {
-   "outlets": 1,
-   "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
-   "checks": [
-    "dedupe",
-    "blocklist",
-    "bait",
-    "freshness",
-    "rules-judge",
-    "link-alive"
-   ]
-  },
-  "score": 5.98
- },
- {
   "slug": "santa-still-reaches-the-most-remote-places-e9d5d",
   "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
