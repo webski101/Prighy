@@ -2224,11 +2224,11 @@
   "publishedAt": "2026-12-22T19:46:00.000Z",
   "firstSeenAt": "2026-12-22T20:00:43.535Z",
   "country": "US",
-  "category": "achievement",
-  "summary": "Achievement news reported by Good Good Good (United States). Read the full story at the source.",
+  "category": "community",
+  "summary": "A charity event in Portland raised $70,000 to buy toys for hospitalized children, setting a new record for the organization.",
   "passItOn": {
-   "title": "Celebrate someone's win",
-   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
+   "title": "Donate a toy to a local hospital",
+   "description": "Buy a new wrapped toy and drop it off at a local charity collection bin. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -2242,14 +2242,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },

@@ -1,5 +1,131 @@
 [
  {
+  "slug": "dove-population-in-bangladesh-grows-after-air-e0d27",
+  "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+  "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T02:41:29.000Z",
+  "firstSeenAt": "2026-12-23T03:00:53.456Z",
+  "country": "BD",
+  "category": "environment",
+  "summary": "Dove populations in Bangladesh have increased following a national ban on air rifles, despite ongoing human-wildlife conflicts.",
+  "passItOn": {
+   "title": "Set up a bird bath",
+   "description": "Place a shallow bowl of fresh water outside to support local bird species in your neighborhood. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+    "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://moef.gov.bd/pages/notices/694032a535ce18e1c055fdc4",
+    "https://esajournals.onlinelibrary.wiley.com/doi/10.1890/08-2077.1",
+    "https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1890/08-2077.1",
+    "https://doi.org/10.1890/08-2077.1"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
+  "slug": "this-duos-1-hour-soil-test-is-70f9a",
+  "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
+  "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-23T02:30:37.000Z",
+  "firstSeenAt": "2026-12-23T03:00:53.456Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "An innovative quick soil testing kit has helped over 20,000 Indian farmers determine the precise fertiliser needs of their agricultural land.",
+  "passItOn": {
+   "title": "Test your garden soil",
+   "description": "Get a simple pH or nutrient testing kit for your garden to avoid over-fertilizing your plants. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+    "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
+  "slug": "guam-kingfishers-edge-closer-to-homecoming-after-ac31f",
+  "title": "Guam kingfishers edge closer to homecoming after nearly 40 years",
+  "url": "https://www.rnz.co.nz/news/pacific/3320040/guam-kingfishers-edge-closer-to-homecoming-after-nearly-40-years",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-23T02:02:43.000Z",
+  "firstSeenAt": "2026-12-23T03:00:53.456Z",
+  "country": "GU",
+  "category": "animals",
+  "summary": "Conservation projects are advancing toward reintroducing the Guam kingfisher to its native habitat after forty years of extinction in the wild.",
+  "passItOn": {
+   "title": "Support native species",
+   "description": "Plant a native flowering plant in your yard to help local wildlife thrive. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3320040/guam-kingfishers-edge-closer-to-homecoming-after-nearly-40-years",
+    "title": "Guam kingfishers edge closer to homecoming after nearly 40 years"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.98
+ },
+ {
   "slug": "south-auckland-neighbours-come-together-to-prepare-ba761",
   "title": "South Auckland neighbours come together to prepare for emergencies",
   "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
@@ -8,11 +134,11 @@
   "publishedAt": "2026-12-23T01:55:59.000Z",
   "firstSeenAt": "2026-12-23T02:19:43.544Z",
   "country": "NZ",
-  "category": "kindness",
-  "summary": "Kindness news reported by RNZ Pacific (New Zealand). Read the full story at the source.",
+  "category": "community",
+  "summary": "Residents in South Auckland organized a community initiative to support each other and improve emergency preparedness locally.",
   "passItOn": {
-   "title": "Do one quiet kind thing today",
-   "description": "Do something kind for a neighbor or a local helper today, like carrying groceries or writing a thank-you note. pics or it didn't happen"
+   "title": "Connect with your neighbours",
+   "description": "Create a shared contact list for emergency check-ins on your block. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -26,18 +152,105 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 4.99
+ },
+ {
+  "slug": "old-mice-regained-youthful-bone-building-cells-4ac29",
+  "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+  "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-23T00:00:49.000Z",
+  "firstSeenAt": "2026-12-23T03:00:53.456Z",
+  "country": null,
+  "category": "science",
+  "summary": "Researchers demonstrated that an experimental treatment restored spongy bone mass by over fifty percent in elderly laboratory mice.",
+  "passItOn": {
+   "title": "Do a weight-bearing exercise",
+   "description": "Spend fifteen minutes doing simple weight-bearing exercises like squats or walking to build natural bone density. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+    "title": "Old mice regained youthful bone-building cells after three months of this treatment"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://doi.org/10.1038/s41413-026-00586-6",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8170684",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118815/",
+    "https://doi.org/10.1359/jbmr.060804",
+    "https://doi.org/10.1002/jbmr.3982"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.95
+ },
+ {
+  "slug": "a-seattle-artist-is-removing-deadnames-from-1ab60",
+  "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+  "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+  "source": "Good Good Good",
+  "domain": "goodgoodgood.co",
+  "publishedAt": "2026-12-22T21:59:00.000Z",
+  "firstSeenAt": "2026-12-23T03:00:53.456Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "An embroidery artist in Seattle is offering free modifications on holiday stockings to remove former names for transgender individuals.",
+  "passItOn": {
+   "title": "Offer a craft repair",
+   "description": "Offer your sewing or mending skills to update or repair a treasured fabric item for a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodgoodgood.co",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+    "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.91
  },
  {
   "slug": "whats-in-a-name-for-little-known-4a1ee",
@@ -248,11 +461,11 @@
   "publishedAt": "2026-12-22T19:46:00.000Z",
   "firstSeenAt": "2026-12-22T20:00:43.535Z",
   "country": "US",
-  "category": "achievement",
-  "summary": "Achievement news reported by Good Good Good (United States). Read the full story at the source.",
+  "category": "community",
+  "summary": "A charity event in Portland raised $70,000 to buy toys for hospitalized children, setting a new record for the organization.",
   "passItOn": {
-   "title": "Celebrate someone's win",
-   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
+   "title": "Donate a toy to a local hospital",
+   "description": "Buy a new wrapped toy and drop it off at a local charity collection bin. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -266,14 +479,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },

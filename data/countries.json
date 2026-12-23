@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T02:19:43.544Z",
+ "updatedAt": "2026-12-23T03:00:53.456Z",
  "windowDays": 30,
  "counts": {
-  "US": 26,
-  "IN": 25,
+  "US": 27,
+  "IN": 26,
   "BR": 9,
   "ID": 8,
   "AU": 6,
@@ -11,6 +11,7 @@
   "CZ": 2,
   "CO": 2,
   "CN": 2,
+  "BD": 2,
   "GB": 2,
   "JP": 2,
   "EC": 2,
@@ -20,7 +21,6 @@
   "GT": 1,
   "DK": 1,
   "AQ": 1,
-  "BD": 1,
   "SG": 1,
   "LK": 1,
   "PE": 1,
@@ -37,7 +37,8 @@
   "PG": 1,
   "VU": 1,
   "NU": 1,
-  "NZ": 1
+  "NZ": 1,
+  "GU": 1
  },
  "names": {
   "US": "United States",
@@ -75,6 +76,7 @@
   "PG": "Papua New Guinea",
   "VU": "Vanuatu",
   "NU": "NU",
-  "NZ": "New Zealand"
+  "NZ": "New Zealand",
+  "GU": "GU"
  }
 }
