@@ -9,10 +9,10 @@
   "firstSeenAt": "2026-12-23T06:00:32.642Z",
   "country": "IN",
   "category": "animals",
-  "summary": "Animals news reported by Mongabay India (India). Read the full story at the source.",
+  "summary": "Researchers discovered a new species of limbless amphibian under leaf litter in Maharashtra, India.",
   "passItOn": {
-   "title": "Help a local animal shelter",
-   "description": "Donate food or blankets to a local animal shelter or spend an hour volunteering there. pics or it didn't happen"
+   "title": "Explore Local Wildlife",
+   "description": "Take a short walk in a nearby park to look for local amphibians or insects under fallen leaves. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -26,18 +26,101 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 6
+ },
+ {
+  "slug": "from-lagos-to-abuja-wikipedia-volunteers-are-2448a",
+  "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+  "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+  "source": "Global Voices",
+  "domain": "globalvoices.org",
+  "publishedAt": "2026-12-23T08:06:07.000Z",
+  "firstSeenAt": "2026-12-23T09:00:34.601Z",
+  "country": "NG",
+  "category": "community",
+  "summary": "Volunteers across Nigeria are uploading original images and content to Wikipedia to improve representation of their country online.",
+  "passItOn": {
+   "title": "Contribute to Wikipedia",
+   "description": "Upload a photo of a local public landmark to Wikimedia Commons. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "globalvoices.org",
+    "source": "Global Voices",
+    "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+    "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://ar5iv.labs.arxiv.org/html/2308.08656"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
+  "slug": "jalan-terjal-muhajir-menjaga-orangutan-sumatera-di-03c59",
+  "title": "Jalan Terjal Muhajir Menjaga Orangutan Sumatera di Hutan Jantho",
+  "url": "https://mongabay.co.id/2026/12/23/jalan-terjal-muhajir-menjaga-orangutan-sumatera-di-hutan-jantho/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-23T06:49:54.000Z",
+  "firstSeenAt": "2026-12-23T09:00:34.601Z",
+  "country": "ID",
+  "category": "animals",
+  "summary": "Staff at the Jantho Orangutan Reintroduction Center in Aceh prepare rescued Sumatran orangutans for release back into the wild.",
+  "passItOn": {
+   "title": "Support Wildlife Habitats",
+   "description": "Put up a bird feeder or bug hotel in your local garden area. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/23/jalan-terjal-muhajir-menjaga-orangutan-sumatera-di-hutan-jantho/",
+    "title": "Jalan Terjal Muhajir Menjaga Orangutan Sumatera di Hutan Jantho"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.96
  },
  {
   "slug": "from-seed-banks-to-poultry-this-up-8fdc9",
@@ -47,12 +130,12 @@
   "domain": "thebetterindia.com",
   "publishedAt": "2026-12-23T06:30:38.000Z",
   "firstSeenAt": "2026-12-23T07:00:41.776Z",
-  "country": "GB",
+  "country": "IN",
   "category": "community",
-  "summary": "Community news reported by The Better India (United Kingdom). Read the full story at the source.",
+  "summary": "A specialized school in Uttar Pradesh is educating 75 young women in academic subjects and sustainable agricultural practices.",
   "passItOn": {
-   "title": "Make your block a little better",
-   "description": "Organize or join a small community activity: a book swap, a tidy-up, or a shared meal. pics or it didn't happen"
+   "title": "Plant Vegetables at Home",
+   "description": "Sow seeds for a quick-growing vegetable like radishes or leafy greens in a container on your balcony. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -66,14 +149,14 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
@@ -88,11 +171,11 @@
   "publishedAt": "2026-12-23T05:30:37.000Z",
   "firstSeenAt": "2026-12-23T06:00:32.642Z",
   "country": "IN",
-  "category": "science",
-  "summary": "Science news reported by The Better India (India). Read the full story at the source.",
+  "category": "innovation",
+  "summary": "A high-altitude astro-tourism observatory with a rotating dome telescope opened in Arunachal Pradesh, India.",
   "passItOn": {
-   "title": "Share a discovery with someone",
-   "description": "Explain a new discovery to a friend or family member in your own words over coffee. pics or it didn't happen"
+   "title": "Go Stargazing",
+   "description": "Step outside clear of bright streetlights tonight and use a stargazing app to map the constellations. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
@@ -106,18 +189,58 @@
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
   "score": 6.99
+ },
+ {
+  "slug": "pendakian-inklusif-para-difabel-pencinta-alam-d2cae",
+  "title": "Pendakian Inklusif Para Difabel Pencinta Alam",
+  "url": "https://mongabay.co.id/podcast/2026/12/pendakian-inklusif-para-difabel-pencinta-alam/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-23T04:43:49.000Z",
+  "firstSeenAt": "2026-12-23T09:00:34.601Z",
+  "country": "ID",
+  "category": "community",
+  "summary": "Disabled nature enthusiasts in Indonesia participate in inclusive mountain climbs to break social stigmas regarding physical limits.",
+  "passItOn": {
+   "title": "Explore an Accessible Trail",
+   "description": "Visit an accessible local park or trail and map out its wheelchair features. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/podcast/2026/12/pendakian-inklusif-para-difabel-pencinta-alam/",
+    "title": "Pendakian Inklusif Para Difabel Pencinta Alam"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.92
  },
  {
   "slug": "former-shark-hunters-turn-frontline-guardians-in-eacb6",
