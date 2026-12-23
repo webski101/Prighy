@@ -577,5 +577,45 @@
    ]
   },
   "score": 5.98
+ },
+ {
+  "slug": "wacana-pemindahan-badak-jawa-dari-ujung-kulon-f3fac",
+  "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah",
+  "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-23T10:13:03.000Z",
+  "firstSeenAt": "2026-12-23T11:00:43.792Z",
+  "country": "ID",
+  "category": "environment",
+  "summary": "Environment news reported by Mongabay Indonesia (Indonesia). Read the full story at the source.",
+  "passItOn": {
+   "title": "Clean up a small patch of your street",
+   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
+    "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.99
  }
 ]
