@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T11:00:43.792Z",
+ "updatedAt": "2026-12-23T12:00:45.125Z",
  "windowDays": 30,
  "counts": {
   "IN": 29,
   "US": 27,
-  "ID": 12,
+  "ID": 11,
   "BR": 9,
   "AU": 6,
   "CA": 3,
@@ -39,7 +39,8 @@
   "NU": 1,
   "NZ": 1,
   "GU": 1,
-  "NG": 1
+  "NG": 1,
+  "ML": 1
  },
  "names": {
   "US": "United States",
@@ -79,6 +80,7 @@
   "NU": "NU",
   "NZ": "New Zealand",
   "GU": "GU",
-  "NG": "Nigeria"
+  "NG": "Nigeria",
+  "ML": "Mali"
  }
 }

@@ -40,44 +40,44 @@
   "score": 6
  },
  {
-  "slug": "wacana-pemindahan-badak-jawa-dari-ujung-kulon-f3fac",
-  "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah",
-  "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
-  "source": "Mongabay Indonesia",
-  "domain": "mongabay.co.id",
-  "publishedAt": "2026-12-23T10:13:03.000Z",
-  "firstSeenAt": "2026-12-23T11:00:43.792Z",
-  "country": "ID",
+  "slug": "this-ancient-plant-is-saving-malis-herds-2c9e7",
+  "title": "This ancient plant is saving Mali’s herds",
+  "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T10:47:32.000Z",
+  "firstSeenAt": "2026-12-23T12:00:45.125Z",
+  "country": "ML",
   "category": "environment",
-  "summary": "Environment news reported by Mongabay Indonesia (Indonesia). Read the full story at the source.",
+  "summary": "Communities along the Niger River in Mali are growing bourgou, a native wetland plant, to feed livestock during severe droughts.",
   "passItOn": {
-   "title": "Clean up a small patch of your street",
-   "description": "Pick up litter along one block or a park path near you and sort what is recyclable. pics or it didn't happen"
+   "title": "Plant native vegetation",
+   "description": "Plant a native species in your yard or community garden that thrives in your local climate. pics or it didn't happen"
   },
   "origin": "rss",
   "outlets": [
    {
-    "domain": "mongabay.co.id",
-    "source": "Mongabay Indonesia",
-    "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
-    "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah"
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+    "title": "This ancient plant is saving Mali’s herds"
    }
   ],
   "receipts": {
    "outlets": 1,
    "primarySources": [],
-   "judge": "rules",
-   "confidence": 0.7,
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
    "checks": [
     "dedupe",
     "blocklist",
     "bait",
     "freshness",
-    "rules-judge",
+    "llm-judge",
     "link-alive"
    ]
   },
-  "score": 5.99
+  "score": 5.98
  },
  {
   "slug": "eu-antideforestation-law-goes-into-effect-finally-e3c29",

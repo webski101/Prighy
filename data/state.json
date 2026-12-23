@@ -1,6 +1,6 @@
 {
  "launch": "2026-12-21",
- "poidhNextBountyId": 643,
+ "poidhNextBountyId": 644,
  "poidhKnownKindness": [
   11,
   12,
@@ -646,10 +646,11 @@
   639,
   640,
   641,
-  642
+  642,
+  643
  ],
  "lastEditionDate": "2026-12-23",
- "gdeltRound": 47,
+ "gdeltRound": 48,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1210,55 +1211,63 @@
   "03c59f486b": "2026-12-23",
   "2448ab1728": "2026-12-23",
   "e3c29f7a84": "2026-12-23",
-  "f3fac52030": "2026-12-23"
+  "f3fac52030": "2026-12-23",
+  "5b3f39c626": "2026-12-23",
+  "e3dce4e82d": "2026-12-23",
+  "2c9e764458": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-23T11:00:43.792Z",
-  "durationSec": 740,
+  "at": "2026-12-23T12:00:45.125Z",
+  "durationSec": 620,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "Reasons to be Cheerful": 10,
-   "Good Good Good": 100,
-   "Good News Network": 50,
-   "Mongabay": 32,
-   "ScienceDaily": 60,
-   "Fix the News": 20,
-   "Mongabay Latam": 30,
-   "Mongabay Brasil": 20,
-   "The Better India": 50,
-   "Mongabay India": 20,
    "The Optimist Daily": 10,
+   "Good Good Good": 100,
+   "Mongabay": 32,
+   "Fix the News": 20,
+   "ScienceDaily": 60,
+   "Mongabay Latam": 30,
+   "The Better India": 50,
+   "Good News Network": 50,
+   "Mongabay Brasil": 20,
+   "Mongabay India": 20,
    "Mongabay Indonesia": 20,
-   "How We Made It In Africa": 20,
    "Dialogue Earth": 10,
+   "How We Made It In Africa": 20,
    "RNZ Pacific": 17,
    "Eco-Business": 20,
    "BirdLife International": 9,
+   "Global Voices": 15,
    "gdelt": 0,
    "submissions": 0
   },
   "failedFeeds": [
-   "Positive News (https://www.positive.news/feed/): HTTP 403",
-   "Global Voices (https://globalvoices.org/feed/): The operation was aborted due to timeout"
+   "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
   "gdelt": [
    {
-    "country": "IS+PT+PR+GN+AZ+MK",
-    "status": "429 (gave up after 3 retries)",
+    "country": "MN+RW",
+    "status": "ok",
     "items": 0
    },
    {
-    "country": "MU+MZ",
+    "country": "SD+MU+JO",
     "status": "ok",
+    "items": 0
+   },
+   {
+    "country": "MM+GY+SI",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    }
   ],
-  "candidates": 498,
+  "candidates": 513,
   "published": 1,
   "merged": 0,
-  "rejected": 0,
+  "rejected": 3,
   "submissions": 0,
-  "poidh": "ok: 643 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
+  "poidh": "ok: 644 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
  "poidhJudge": "llm"
 }
