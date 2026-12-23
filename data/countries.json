@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:00:42.533Z",
+ "updatedAt": "2026-12-23T21:00:39.393Z",
  "windowDays": 30,
  "counts": {
   "IN": 30,
@@ -43,7 +43,8 @@
   "ML": 1,
   "ME": 1,
   "SE": 1,
-  "PT": 1
+  "PT": 1,
+  "NC": 1
  },
  "names": {
   "US": "United States",
@@ -87,6 +88,7 @@
   "ML": "Mali",
   "ME": "Montenegro",
   "SE": "Sweden",
-  "PT": "Portugal"
+  "PT": "Portugal",
+  "NC": "NC"
  }
 }

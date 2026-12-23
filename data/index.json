@@ -1,5 +1,45 @@
 [
  {
+  "slug": "new-caledonia-to-trial-drastic-tariff-cuts-8d6b4",
+  "title": "New Caledonia to trial drastic tariff cuts",
+  "url": "https://www.rnz.co.nz/news/pacific/3334964/new-caledonia-to-trial-drastic-tariff-cuts",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-23T20:31:22.000Z",
+  "firstSeenAt": "2026-12-23T21:00:39.393Z",
+  "country": "NC",
+  "category": "community",
+  "summary": "New Caledonia launches a trial reducing import taxes to one percent on essential products to help ease living costs.",
+  "passItOn": {
+   "title": "Shop local for essentials",
+   "description": "Purchase your weekly essential groceries from a local neighborhood market to support your community economy. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3334964/new-caledonia-to-trial-drastic-tariff-cuts",
+    "title": "New Caledonia to trial drastic tariff cuts"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.92,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.99
+ },
+ {
   "slug": "man-spent-7-years-picking-up-plastic-ef290",
   "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
