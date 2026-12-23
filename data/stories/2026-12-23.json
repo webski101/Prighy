@@ -251,5 +251,48 @@
    ]
   },
   "score": 8.95
+ },
+ {
+  "slug": "former-shark-hunters-turn-frontline-guardians-in-eacb6",
+  "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+  "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T03:00:21.000Z",
+  "firstSeenAt": "2026-12-23T04:00:40.148Z",
+  "country": "ID",
+  "category": "environment",
+  "summary": "Former shark hunters in eastern Indonesia are partnering with conservationists to protect endangered thresher sharks and marine life.",
+  "passItOn": {
+   "title": "Learn About Marine Life",
+   "description": "Read an article about endangered marine species and share one interesting fact with a friend today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+    "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://doi.org/10.66709/news-340218"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
  }
 ]
