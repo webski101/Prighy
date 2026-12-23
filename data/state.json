@@ -649,7 +649,7 @@
   642
  ],
  "lastEditionDate": "2026-12-23",
- "gdeltRound": 42,
+ "gdeltRound": 43,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1202,29 +1202,29 @@
   "8fdc97565e": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-23T07:00:41.776Z",
-  "durationSec": 255,
+  "at": "2026-12-23T08:00:40.273Z",
+  "durationSec": 803,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "The Optimist Daily": 10,
-   "Good Good Good": 100,
-   "Mongabay": 32,
    "Reasons to be Cheerful": 10,
    "Good News Network": 50,
+   "Good Good Good": 100,
+   "Mongabay": 32,
    "Fix the News": 20,
+   "ScienceDaily": 60,
+   "The Better India": 50,
    "Mongabay Latam": 30,
    "Mongabay Brasil": 20,
-   "ScienceDaily": 60,
    "Mongabay India": 20,
    "Mongabay Indonesia": 20,
-   "The Better India": 50,
-   "How We Made It In Africa": 20,
    "Dialogue Earth": 10,
+   "How We Made It In Africa": 20,
+   "The Optimist Daily": 10,
    "RNZ Pacific": 17,
    "Eco-Business": 20,
-   "Global Voices": 15,
    "BirdLife International": 9,
-   "gdelt": 1,
+   "Global Voices": 15,
+   "gdelt": 0,
    "submissions": 0
   },
   "failedFeeds": [
@@ -1232,18 +1232,28 @@
   ],
   "gdelt": [
    {
-    "country": "FJ+EE+RS+TO+DE+WS",
+    "country": "LB+IS",
     "status": "ok",
-    "items": 1
+    "items": 0
    },
    {
-    "country": "IS+BY",
-    "status": "429 (gave up after 3 retries)",
+    "country": "EE+CU+UG",
+    "status": "ok",
+    "items": 0
+   },
+   {
+    "country": "MM+CY",
+    "status": "skipped: GDELT time budget used up",
+    "items": 0
+   },
+   {
+    "country": "PT",
+    "status": "skipped: GDELT time budget used up",
     "items": 0
    }
   ],
-  "candidates": 514,
-  "published": 1,
+  "candidates": 513,
+  "published": 0,
   "merged": 0,
   "rejected": 0,
   "submissions": 0,
