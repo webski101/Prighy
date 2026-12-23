@@ -1,5 +1,128 @@
 [
  {
+  "slug": "no-data-centre-in-montenegrin-nature-protected-364c5",
+  "title": "No data centre in Montenegrin nature-protected area",
+  "url": "https://www.birdlife.org/news/2026/12/23/no-data-centre-in-montenegrin-nature-protected-area/",
+  "source": "BirdLife International",
+  "domain": "birdlife.org",
+  "publishedAt": "2026-12-23T13:52:37.000Z",
+  "firstSeenAt": "2026-12-23T14:00:43.614Z",
+  "country": "ME",
+  "category": "environment",
+  "summary": "Environmental advocates and local citizens successfully halted plans to construct a large data center inside a protected bird habitat in Montenegro.",
+  "passItOn": {
+   "title": "Support local habitat conservation",
+   "description": "Spend some time exploring a nearby natural park or wildlife protection zone without leaving trash behind. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "birdlife.org",
+    "source": "BirdLife International",
+    "url": "https://www.birdlife.org/news/2026/12/23/no-data-centre-in-montenegrin-nature-protected-area/",
+    "title": "No data centre in Montenegrin nature-protected area"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://datazone.birdlife.org/home"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
+  "slug": "how-fishermen-and-women-along-bihars-gandak-87424",
+  "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+  "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-23T13:30:37.000Z",
+  "firstSeenAt": "2026-12-23T14:00:43.614Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "Local fishing communities along the Gandak River in Bihar have taken active roles in protecting endangered gharials and their natural habitats.",
+  "passItOn": {
+   "title": "Learn about native wildlife",
+   "description": "Research a native endangered species in your region and share one fun fact about it online. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+    "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
+  "slug": "largest-wind-farm-in-the-world-starts-4c3f3",
+  "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+  "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-23T12:30:38.000Z",
+  "firstSeenAt": "2026-12-23T14:00:43.614Z",
+  "country": "GB",
+  "category": "environment",
+  "summary": "The East Anglia Three offshore wind project has begun generating power, supplying clean renewable energy to up to one million British households.",
+  "passItOn": {
+   "title": "Audit your household energy use",
+   "description": "Switch off unused electrical devices around your home or switch to LED lightbulbs today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+    "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.97
+ },
+ {
   "slug": "the-amphibians-hiding-under-our-feet-f9e9e",
   "title": "The amphibians hiding under our feet",
   "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
