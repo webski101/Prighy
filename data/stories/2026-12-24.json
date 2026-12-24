@@ -657,5 +657,179 @@
    ]
   },
   "score": 6.99
+ },
+ {
+  "slug": "stanford-scientists-discover-a-surprising-way-to-d7757",
+  "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-24T05:33:48.000Z",
+  "firstSeenAt": "2026-12-24T17:43:49.749Z",
+  "country": "US",
+  "category": "science",
+  "summary": "Scientists found that restoring healthy gut-brain communication paths successfully overturned age-related memory deterioration in laboratory mice.",
+  "passItOn": {
+   "title": "Eat fermented food",
+   "description": "Enjoy a serving of yogurt, kefir, or kimchi to nourish your own beneficial digestive microbes,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41586-026-10191-6"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.78
+ },
+ {
+  "slug": "scientists-discover-a-surprisingly-human-trait-in-7f8ea",
+  "title": "Scientists discover a surprisingly human trait in baboons",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-24T10:24:55.000Z",
+  "firstSeenAt": "2026-12-24T17:43:49.749Z",
+  "country": null,
+  "category": "animals",
+  "summary": "Scientists observed baboons voluntarily choosing challenging problems over easy treats, indicating that non-human primates experience intrinsic joy in learning.",
+  "passItOn": {
+   "title": "Tackle a mental puzzle",
+   "description": "Challenge your brain by solving a crossword, sudoku, or logic problem just for the fun of figuring it out,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+    "title": "Scientists discover a surprisingly human trait in baboons"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1371/journal.pone.0362752"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.87
+ },
+ {
+  "slug": "just-5-minutes-with-ai-changed-nearly-b7203",
+  "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-24T11:11:57.000Z",
+  "firstSeenAt": "2026-12-24T17:43:49.749Z",
+  "country": null,
+  "category": "science",
+  "summary": "A study found that brief conversations with an artificial intelligence assistant successfully persuaded almost one-third of participants to correct false beliefs.",
+  "passItOn": {
+   "title": "Fact-check a curious claim",
+   "description": "Look up a common misconception you have encountered and verify the facts using credible academic sources,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1093/pnasnexus/pgag399"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.88
+ },
+ {
+  "slug": "eating-more-fiber-helps-lower-blood-pressure-4aedf",
+  "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-24T14:22:59.000Z",
+  "firstSeenAt": "2026-12-24T17:43:49.749Z",
+  "country": null,
+  "category": "health",
+  "summary": "Researchers uncovered that dietary fiber encourages beneficial intestinal bacteria to reduce inflammation and maintain healthier blood pressure levels.",
+  "passItOn": {
+   "title": "Add fiber to your next meal",
+   "description": "Incorporate a serving of whole beans, lentils, or fresh leafy vegetables into your dinner plate today,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+    "title": "Eating more fiber helps lower blood pressure, and we may finally know why"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.aihw.gov.au/reports/risk-factors/hypertension/contents/summary",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986479/",
+    "http://dx.doi.org/10.1038/s44161-026-00914-3"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.94
  }
 ]

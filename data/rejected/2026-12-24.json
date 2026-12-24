@@ -142,5 +142,11 @@
   "domain": "net.hr",
   "reason": "judge: not a real event",
   "at": "2026-12-24T16:00:45.943Z"
+ },
+ {
+  "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "domain": "sciencedaily.com",
+  "reason": "judge: not positive",
+  "at": "2026-12-24T17:43:49.749Z"
  }
 ]
