@@ -652,7 +652,7 @@
   645
  ],
  "lastEditionDate": "2026-12-24",
- "gdeltRound": 77,
+ "gdeltRound": 78,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1273,29 +1273,32 @@
   "2e7ed01fe7": "2026-12-24",
   "ac08183c15": "2026-12-24",
   "87e4c5b3cc": "2026-12-24",
-  "189d8cf242": "2026-12-24"
+  "189d8cf242": "2026-12-24",
+  "43a8d03200": "2026-12-24",
+  "8fa4fd34f0": "2026-12-24",
+  "170022b22c": "2026-12-24"
  },
  "lastRun": {
-  "at": "2026-12-24T13:00:40.648Z",
-  "durationSec": 213,
+  "at": "2026-12-24T14:00:43.389Z",
+  "durationSec": 266,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "The Optimist Daily": 10,
    "Reasons to be Cheerful": 10,
    "Good Good Good": 100,
    "Good News Network": 50,
    "Mongabay": 32,
    "Fix the News": 20,
+   "ScienceDaily": 60,
    "Mongabay Latam": 30,
    "Mongabay Brasil": 20,
-   "ScienceDaily": 60,
+   "The Optimist Daily": 10,
    "The Better India": 50,
-   "Mongabay Indonesia": 20,
    "Mongabay India": 20,
-   "Dialogue Earth": 10,
+   "Mongabay Indonesia": 20,
    "How We Made It In Africa": 20,
-   "Eco-Business": 20,
+   "Dialogue Earth": 10,
    "RNZ Pacific": 17,
+   "Eco-Business": 20,
    "Global Voices": 15,
    "BirdLife International": 9,
    "gdelt": 0,
@@ -1306,20 +1309,20 @@
   ],
   "gdelt": [
    {
-    "country": "UY+MY+BS+MG+ME+ML",
-    "status": "429 (gave up after 3 retries)",
+    "country": "MK+RW+NA+JO+SL+CY",
+    "status": "ok",
     "items": 0
    },
    {
-    "country": "MW+AZ",
+    "country": "HN+RS",
     "status": "ok",
     "items": 0
    }
   ],
   "candidates": 513,
-  "published": 0,
+  "published": 2,
   "merged": 0,
-  "rejected": 0,
+  "rejected": 1,
   "submissions": 0,
   "poidh": "ok: 646 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },

@@ -1,5 +1,88 @@
 [
  {
+  "slug": "from-daily-wages-to-stable-incomes-how-8fa4f",
+  "title": "From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers",
+  "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-24T13:30:37.000Z",
+  "firstSeenAt": "2026-12-24T14:00:43.389Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "A foundation supports sanitation workers across India by helping them transition from irregular daily wages to dependable, permanent earnings.",
+  "passItOn": {
+   "title": "Thank local sanitation staff",
+   "description": "Leave a packaged drink or a kind thank-you card for your local sanitation collectors next time they visit. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
+    "title": "From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
+  "slug": "twins-born-at-23-weeks-spend-first-17002",
+  "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+  "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-24T13:00:09.000Z",
+  "firstSeenAt": "2026-12-24T14:00:43.389Z",
+  "country": "US",
+  "category": "health",
+  "summary": "Premature twin brothers born at twenty-three weeks reunite to celebrate the holidays at home after one spent 509 days in intensive care.",
+  "passItOn": {
+   "title": "Thank a local health worker",
+   "description": "Write and deliver a thank-you card to a nurse, pharmacist or clinic team near you. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+    "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.nichd.nih.gov/about/org/od/directors_corner/prev_updates/preterm-births-Feb2022"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.98
+ },
+ {
   "slug": "farming-beyond-the-border-fence-how-bsf-d9cee",
   "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
   "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
