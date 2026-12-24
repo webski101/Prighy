@@ -491,5 +491,131 @@
    ]
   },
   "score": 6
+ },
+ {
+  "slug": "los-jaguares-no-son-tan-solitarios-como-25f9f",
+  "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
+  "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T15:47:16.000Z",
+  "firstSeenAt": "2026-12-24T16:00:45.943Z",
+  "country": "BR",
+  "category": "science",
+  "summary": "A scientific study in the Pantanal reveals that jaguars are more social than previously thought, frequently playing, grooming, and hunting together.",
+  "passItOn": {
+   "title": "Learn Wildlife Facts",
+   "description": "Read an article about local wildlife social behaviors and share a fact with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
+    "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0003347226002678?via%3Dihub"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
+  "slug": "new-spider-species-in-thailand-camouflages-itself-6f042",
+  "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+  "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T14:59:44.000Z",
+  "firstSeenAt": "2026-12-24T16:00:45.943Z",
+  "country": "TH",
+  "category": "science",
+  "summary": "Researchers discovered a new spider species in Thailand that uses a thick coat of soil as camouflage throughout its life stages.",
+  "passItOn": {
+   "title": "Explore Local Bugs",
+   "description": "Spend ten minutes outside observing small insects or spiders in a nearby garden or park. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+    "title": "New spider species in Thailand camouflages itself with a thick coat of soil"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://doi.org/10.3897/zookeys.1298.212751"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
+  "slug": "three-inmates-rush-into-burning-home-to-304b3",
+  "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+  "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-24T15:00:26.000Z",
+  "firstSeenAt": "2026-12-24T16:00:45.943Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "Three incarcerated men commuting to work entered a burning house in Logan County to safely rescue two young children and their grandmother.",
+  "passItOn": {
+   "title": "Check Smoke Detectors",
+   "description": "Test the batteries in your home smoke detectors today to keep your family safe. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+    "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
  }
 ]
