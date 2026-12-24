@@ -1,5 +1,55 @@
 [
  {
+  "slug": "magenta-orchid-discovery-highlights-rich-biodiversity-in-888e9",
+  "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+  "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T21:12:24.000Z",
+  "firstSeenAt": "2026-12-24T22:00:39.847Z",
+  "country": "TZ",
+  "category": "science",
+  "summary": "Botanists identified a previously unknown magenta orchid species growing near waterfalls in Tanzania's Udzungwa Mountains.",
+  "passItOn": {
+   "title": "Spot and log native flora in your area",
+   "description": "Take a walk in a local park or reserve to photograph native wildflowers, then upload your observations to a biodiversity app like iNaturalist. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+    "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/njb.03184",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311865",
+    "https://doi.org/10.11646/phytotaxa.789.3.7",
+    "https://doi.org/10.11646/phytotaxa.694.2.1",
+    "https://doi.org/10.1111/njb.03184",
+    "https://doi.org/10.3390/rs12091429",
+    "https://doi.org/10.1016/j.biocon.2009.05.028",
+    "https://doi.org/10.1371/journal.pone.0311865"
+   ],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
   "slug": "seoul-sees-return-of-eurasian-otters-after-6880f",
   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
