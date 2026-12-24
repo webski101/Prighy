@@ -1,5 +1,45 @@
 [
  {
+  "slug": "seoul-sees-return-of-eurasian-otters-after-6880f",
+  "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+  "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-24T16:30:59.000Z",
+  "firstSeenAt": "2026-12-24T17:00:40.288Z",
+  "country": "KR",
+  "category": "animals",
+  "summary": "Eurasian otters have established a thriving presence in Seoul's Han River following three decades of absence, signaling improving urban waterway health.",
+  "passItOn": {
+   "title": "Clean up a local waterway",
+   "description": "Visit a nearby riverbank, canal, or beach with a trash bag to pick up litter and keep aquatic habitats safe. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+    "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.7-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
   "slug": "los-jaguares-no-son-tan-solitarios-como-25f9f",
   "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
   "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
