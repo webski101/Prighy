@@ -1,5 +1,54 @@
 [
  {
+  "slug": "translating-environmental-negotiations-to-action-on-the-f452a",
+  "title": "Translating environmental negotiations to action on the ground [Commentary]",
+  "url": "https://india.mongabay.com/2026/12/translating-environmental-negotiations-to-action-on-the-ground-commentary/",
+  "source": "Mongabay India",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T09:01:57.000Z",
+  "firstSeenAt": "2026-12-24T04:00:39.620Z",
+  "country": null,
+  "category": "achievement",
+  "summary": "Achievement news reported by Mongabay India. Read the full story at the source.",
+  "passItOn": {
+   "title": "Celebrate someone's win",
+   "description": "Find someone in your community who achieved something and tell them publicly you're proud. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay India",
+    "url": "https://india.mongabay.com/2026/12/translating-environmental-negotiations-to-action-on-the-ground-commentary/",
+    "title": "Translating environmental negotiations to action on the ground [Commentary]"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.cbd.int/sp/targets",
+    "https://www.cbd.int/gbf",
+    "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+    "https://iucn.org/news/202608/ambition-action-countries-call-integrated-solutions-across-land-climate-and",
+    "https://www.un.org/un80-initiative/sites/default/files/2026-10/UN80_WP27_Environment.pdf",
+    "https://www.unccd.int/news-stories/press-releases/high-level-dialogue-proposes-rio-synergies-action-group-advance-rio",
+    "https://iucn.org/news/202611/iucn-deputy-director-generals-statement-rio-synergies-high-level-dialogue-launch-rio"
+   ],
+   "judge": "rules",
+   "confidence": 0.7,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "rules-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
   "slug": "getting-up-close-and-personal-with-tasmanias-9065f",
   "title": "Getting up close and personal with Tasmania’s tallest trees",
   "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
