@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T23:00:33.267Z",
+ "updatedAt": "2026-12-24T00:00:32.084Z",
  "windowDays": 30,
  "counts": {
+  "US": 30,
   "IN": 30,
-  "US": 29,
   "ID": 11,
   "BR": 9,
   "AU": 6,
@@ -15,6 +15,7 @@
   "BD": 2,
   "JP": 2,
   "EC": 2,
+  "KE": 2,
   "PS": 1,
   "BO": 1,
   "ES": 1,
@@ -31,7 +32,6 @@
   "CR": 1,
   "CL": 1,
   "HK": 1,
-  "KE": 1,
   "ZA": 1,
   "MZ": 1,
   "PG": 1,
@@ -44,7 +44,8 @@
   "ME": 1,
   "SE": 1,
   "PT": 1,
-  "NC": 1
+  "NC": 1,
+  "TH": 1
  },
  "names": {
   "US": "United States",
@@ -89,6 +90,7 @@
   "ME": "Montenegro",
   "SE": "Sweden",
   "PT": "Portugal",
-  "NC": "NC"
+  "NC": "NC",
+  "TH": "Thailand"
  }
 }

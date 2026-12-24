@@ -1,0 +1,165 @@
+[
+ {
+  "slug": "when-deaf-children-meet-santa-claus-they-25eb1",
+  "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+  "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+  "source": "Good Good Good",
+  "domain": "goodgoodgood.co",
+  "publishedAt": "2026-12-23T21:20:00.000Z",
+  "firstSeenAt": "2026-12-24T00:00:32.084Z",
+  "country": "US",
+  "category": "community",
+  "summary": "A recently opened Deaf community center in Maryland hosted a Santa Claus fluent in sign language for local families.",
+  "passItOn": {
+   "title": "Learn basic sign language",
+   "description": "Learn five common phrases in American Sign Language using online educational videos today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodgoodgood.co",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+    "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.95
+ },
+ {
+  "slug": "de-cazadores-a-protectores-jovenes-guerreros-masai-bc631",
+  "title": "De cazadores a protectores: jóvenes guerreros masái cambian la caza de leones por el deporte en Kenia",
+  "url": "https://es.mongabay.com/short-article/2026/12/jovenes-guerreros-masai-cambian-caza-leones-por-deporte-kenia/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-23T15:10:47.000Z",
+  "firstSeenAt": "2026-12-24T00:00:32.084Z",
+  "country": "KE",
+  "category": "animals",
+  "summary": "Over 140 young Maasai competed in sports competitions, continuing a tradition that replaces lion hunting with wildlife conservation.",
+  "passItOn": {
+   "title": "Support wildlife protection",
+   "description": "Read about big cat conservation efforts and share facts with a friend to raise awareness. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/12/jovenes-guerreros-masai-cambian-caza-leones-por-deporte-kenia/",
+    "title": "De cazadores a protectores: jóvenes guerreros masái cambian la caza de leones por el deporte en Kenia"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.84
+ },
+ {
+  "slug": "pacific-reps-in-top-24-at-beast-d4a3e",
+  "title": "Pacific reps in top 24 at Beast Games",
+  "url": "https://www.rnz.co.nz/news/pacific/3336095/pacific-reps-in-top-24-at-beast-games",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-23T21:14:55.000Z",
+  "firstSeenAt": "2026-12-24T00:00:32.084Z",
+  "country": null,
+  "category": "achievement",
+  "summary": "Pacific contestants advanced to the top 24 in the third season of the athletic competition series Beast Games.",
+  "passItOn": {
+   "title": "Try a fitness challenge",
+   "description": "Complete a personal physical challenge like doing twenty push-ups or running a fast mile. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3336095/pacific-reps-in-top-24-at-beast-games",
+    "title": "Pacific reps in top 24 at Beast Games"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.95
+ },
+ {
+  "slug": "thailands-bigger-rooftop-solar-subsidy-could-make-041f0",
+  "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
+  "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+  "source": "The Optimist Daily",
+  "domain": "optimistdaily.com",
+  "publishedAt": "2026-12-24T00:00:05.000Z",
+  "firstSeenAt": "2026-12-24T00:00:32.084Z",
+  "country": "TH",
+  "category": "environment",
+  "summary": "Thailand increased its household solar panel grant to 75,000 baht, allowing smaller 3-kilowatt systems to potentially be fully covered.",
+  "passItOn": {
+   "title": "Check your local solar incentives",
+   "description": "Look up local government rebates for home renewable energy installations today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "optimistdaily.com",
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+    "title": "Thailand’s bigger rooftop solar subsidy could make small systems free"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/555014"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 9
+ }
+]
