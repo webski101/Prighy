@@ -1,6 +1,6 @@
 {
  "launch": "2026-12-21",
- "poidhNextBountyId": 645,
+ "poidhNextBountyId": 646,
  "poidhKnownKindness": [
   11,
   12,
@@ -648,10 +648,11 @@
   641,
   642,
   643,
-  644
+  644,
+  645
  ],
  "lastEditionDate": "2026-12-24",
- "gdeltRound": 63,
+ "gdeltRound": 64,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1252,31 +1253,32 @@
   "d4a3eff684": "2026-12-24",
   "041f01b179": "2026-12-24",
   "1a004d2304": "2026-12-24",
-  "8425c07438": "2026-12-24"
+  "8425c07438": "2026-12-24",
+  "9065f081d1": "2026-12-24"
  },
  "lastRun": {
-  "at": "2026-12-24T01:00:42.909Z",
-  "durationSec": 297,
+  "at": "2026-12-24T02:00:33.789Z",
+  "durationSec": 321,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "The Optimist Daily": 10,
-   "Good Good Good": 100,
    "Good News Network": 50,
-   "Fix the News": 20,
+   "The Optimist Daily": 10,
    "Reasons to be Cheerful": 10,
+   "Good Good Good": 100,
+   "ScienceDaily": 60,
    "Mongabay": 32,
    "Mongabay Latam": 30,
    "Mongabay Brasil": 20,
-   "ScienceDaily": 60,
+   "Fix the News": 20,
    "The Better India": 50,
    "Mongabay India": 20,
    "Mongabay Indonesia": 20,
-   "Dialogue Earth": 10,
    "How We Made It In Africa": 20,
+   "Dialogue Earth": 10,
    "RNZ Pacific": 17,
    "Eco-Business": 20,
-   "Global Voices": 15,
    "BirdLife International": 9,
+   "Global Voices": 15,
    "gdelt": 0,
    "submissions": 0
   },
@@ -1285,27 +1287,22 @@
   ],
   "gdelt": [
    {
-    "country": "KZ+NE",
-    "status": "ok",
+    "country": "GA+CV+SB+SS+GB",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "UG+KR+MM",
-    "status": "skipped: GDELT time budget used up",
-    "items": 0
-   },
-   {
-    "country": "GN+AZ+XK",
-    "status": "skipped: GDELT time budget used up",
+    "country": "BO+SL+GN",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    }
   ],
   "candidates": 513,
   "published": 1,
   "merged": 0,
-  "rejected": 1,
+  "rejected": 0,
   "submissions": 0,
-  "poidh": "ok: 645 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
+  "poidh": "ok: 646 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
  "poidhJudge": "llm"
 }
