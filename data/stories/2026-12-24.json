@@ -367,5 +367,129 @@
    ]
   },
   "score": 8.98
+ },
+ {
+  "slug": "i-want-to-become-a-farmer-how-3da4d",
+  "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture",
+  "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-24T14:30:37.000Z",
+  "firstSeenAt": "2026-12-24T15:00:41.570Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "An educational institution in Pune is teaching young students practical agricultural skills by helping them grow their own plants.",
+  "passItOn": {
+   "title": "Plant a Seed Today",
+   "description": "Start a small herb or vegetable seed pot on your windowsill to connect with plant growth. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
+    "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
+  "slug": "columbia-river-headwaters-offer-connected-lands-for-41e44",
+  "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+  "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T14:13:48.000Z",
+  "firstSeenAt": "2026-12-24T15:00:41.570Z",
+  "country": "CA",
+  "category": "environment",
+  "summary": "The connected ecosystems of the upper Columbia River area continue to provide robust habitat pathways for diverse wildlife.",
+  "passItOn": {
+   "title": "Observe Local Birds",
+   "description": "Spend fifteen minutes at a local park recording the bird species you spot in a notebook. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+    "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://wildlife.onlinelibrary.wiley.com/doi/abs/10.1002/wmon.6",
+    "https://wildlife.onlinelibrary.wiley.com/doi/10.1002/jwmg.862"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.92,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
+  "slug": "botanists-discover-a-new-tree-species-and-2a64d",
+  "title": "Botanists discover a new tree species and reclassify another in China",
+  "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T14:47:29.000Z",
+  "firstSeenAt": "2026-12-24T15:00:41.570Z",
+  "country": "CN",
+  "category": "science",
+  "summary": "Researchers in southwestern China identified a new tree species, Orophea wuana, thriving in the rainforests of Yunnan province.",
+  "passItOn": {
+   "title": "Learn About Local Flora",
+   "description": "Look up one native tree species in your area and try to spot it on a walk. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+    "title": "Botanists discover a new tree species and reclassify another in China"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.98,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6
  }
 ]
