@@ -1,5 +1,88 @@
 [
  {
+  "slug": "farming-beyond-the-border-fence-how-bsf-d9cee",
+  "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
+  "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-24T06:30:38.000Z",
+  "firstSeenAt": "2026-12-24T08:00:47.493Z",
+  "country": "IN",
+  "category": "community",
+  "summary": "Border Security Forces assist Indian farmers in safely accessing and cultivating their agricultural land located past border fencing in Punjab.",
+  "passItOn": {
+   "title": "Support Local Agriculture",
+   "description": "Visit a nearby farmers market to purchase fresh produce directly from local growers today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+    "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/ls-13032018/251.pdf?utm_source=chatgpt.com"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8.97
+ },
+ {
+  "slug": "after-losing-his-parents-he-built-a-f426f",
+  "title": "After Losing His Parents, He Built a Support System for Seniors Living Alone",
+  "url": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-24T05:30:37.000Z",
+  "firstSeenAt": "2026-12-24T08:00:47.493Z",
+  "country": "IN",
+  "category": "kindness",
+  "summary": "An individual created a support initiative to assist elderly individuals who live by themselves following the loss of his own parents.",
+  "passItOn": {
+   "title": "Check on an Elderly Neighbor",
+   "description": "Visit an elderly neighbor in your community to say hello and offer help with household chores. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
+    "title": "After Losing His Parents, He Built a Support System for Seniors Living Alone"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.96
+ },
+ {
   "slug": "stewardship-group-members-announced-to-oversee-samoa-8425c",
   "title": "Stewardship group members announced to oversee Samoa rugby teams",
   "url": "https://www.rnz.co.nz/news/pacific/3338247/stewardship-group-members-announced-to-oversee-samoa-rugby-teams",
