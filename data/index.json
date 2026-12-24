@@ -1,5 +1,49 @@
 [
  {
+  "slug": "what-wildlife-rangers-know-about-hungry-elephants-cd97b",
+  "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+  "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-24T22:55:12.000Z",
+  "firstSeenAt": "2026-12-24T23:00:41.261Z",
+  "country": "LK",
+  "category": "animals",
+  "summary": "Ranger field logs in Sri Lanka offer vital ecological insights to prevent human-elephant conflicts and safeguard local community harvests.",
+  "passItOn": {
+   "title": "Document neighborhood wildlife patterns",
+   "description": "Start a journal recording sightings and habits of local wild animals in your area to understand urban ecosystems better,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+    "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.sciencedirect.com/science/article/pii/S2351989426004403",
+    "https://doi.org/10.1016/j.gecco.2026.e04490"
+   ],
+   "judge": "llm:gemini-flash-latest",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
   "slug": "magenta-orchid-discovery-highlights-rich-biodiversity-in-888e9",
   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
