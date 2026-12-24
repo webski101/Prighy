@@ -1,5 +1,45 @@
 [
  {
+  "slug": "stewardship-group-members-announced-to-oversee-samoa-8425c",
+  "title": "Stewardship group members announced to oversee Samoa rugby teams",
+  "url": "https://www.rnz.co.nz/news/pacific/3338247/stewardship-group-members-announced-to-oversee-samoa-rugby-teams",
+  "source": "RNZ Pacific",
+  "domain": "rnz.co.nz",
+  "publishedAt": "2026-12-24T00:22:32.000Z",
+  "firstSeenAt": "2026-12-24T01:00:42.909Z",
+  "country": "WS",
+  "category": "achievement",
+  "summary": "Samoa's national Olympic committee announced a new stewardship group to manage interim operations for the country's national rugby teams.",
+  "passItOn": {
+   "title": "Support local sports",
+   "description": "Attend a local grassroots sporting event in your community to cheer on the athletes. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "rnz.co.nz",
+    "source": "RNZ Pacific",
+    "url": "https://www.rnz.co.nz/news/pacific/3338247/stewardship-group-members-announced-to-oversee-samoa-rugby-teams",
+    "title": "Stewardship group members announced to oversee Samoa rugby teams"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.99
+ },
+ {
   "slug": "thailands-bigger-rooftop-solar-subsidy-could-make-041f0",
   "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
   "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",

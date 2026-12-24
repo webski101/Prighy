@@ -651,7 +651,7 @@
   644
  ],
  "lastEditionDate": "2026-12-24",
- "gdeltRound": 62,
+ "gdeltRound": 63,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1250,31 +1250,33 @@
   "25eb1f2606": "2026-12-24",
   "bc63135e38": "2026-12-24",
   "d4a3eff684": "2026-12-24",
-  "041f01b179": "2026-12-24"
+  "041f01b179": "2026-12-24",
+  "1a004d2304": "2026-12-24",
+  "8425c07438": "2026-12-24"
  },
  "lastRun": {
-  "at": "2026-12-24T00:00:32.084Z",
-  "durationSec": 251,
+  "at": "2026-12-24T01:00:42.909Z",
+  "durationSec": 297,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "Reasons to be Cheerful": 10,
-   "Good News Network": 50,
-   "Good Good Good": 100,
-   "Mongabay": 32,
-   "Fix the News": 20,
-   "ScienceDaily": 60,
-   "Mongabay Latam": 30,
-   "The Better India": 50,
-   "Mongabay Brasil": 20,
-   "Mongabay India": 20,
    "The Optimist Daily": 10,
+   "Good Good Good": 100,
+   "Good News Network": 50,
+   "Fix the News": 20,
+   "Reasons to be Cheerful": 10,
+   "Mongabay": 32,
+   "Mongabay Latam": 30,
+   "Mongabay Brasil": 20,
+   "ScienceDaily": 60,
+   "The Better India": 50,
+   "Mongabay India": 20,
    "Mongabay Indonesia": 20,
-   "How We Made It In Africa": 20,
    "Dialogue Earth": 10,
+   "How We Made It In Africa": 20,
    "RNZ Pacific": 17,
    "Eco-Business": 20,
-   "BirdLife International": 9,
    "Global Voices": 15,
+   "BirdLife International": 9,
    "gdelt": 0,
    "submissions": 0
   },
@@ -1283,18 +1285,23 @@
   ],
   "gdelt": [
    {
-    "country": "NA+CY+MA+MN+TN+NP",
-    "status": "error: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+    "country": "KZ+NE",
+    "status": "ok",
     "items": 0
    },
    {
-    "country": "MV+AF",
-    "status": "ok",
+    "country": "UG+KR+MM",
+    "status": "skipped: GDELT time budget used up",
+    "items": 0
+   },
+   {
+    "country": "GN+AZ+XK",
+    "status": "skipped: GDELT time budget used up",
     "items": 0
    }
   ],
   "candidates": 513,
-  "published": 4,
+  "published": 1,
   "merged": 0,
   "rejected": 1,
   "submissions": 0,
