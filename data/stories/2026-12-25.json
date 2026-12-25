@@ -540,5 +540,88 @@
    ]
   },
   "score": 6.98
+ },
+ {
+  "slug": "scientists-find-a-surprisingly-effective-way-to-e6b36",
+  "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-25T12:33:38.000Z",
+  "firstSeenAt": "2026-12-25T16:00:35.988Z",
+  "country": null,
+  "category": "health",
+  "summary": "A clinical trial found that structured exercise significantly decreased time spent in atrial fibrillation and reduced hospital admissions.",
+  "passItOn": {
+   "title": "Go for a brisk walk",
+   "description": "Take a 30-minute structured walk outside today to support your cardiovascular health. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+    "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1136/bmj-2026-091648"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.94
+ },
+ {
+  "slug": "jonusta-og-jola-gjafir-handa-folki-me-c91ac",
+  "title": "Þjónusta og jóla­gjafir handa fólki með vímu­efna­vanda",
+  "url": "https://www.visir.is/g/20262982250d/thjonusta-og-jola-gjafir-handa-folki-med-vimu-efna-vanda",
+  "source": "visir.is",
+  "domain": "visir.is",
+  "publishedAt": "2026-12-25T12:00:00Z",
+  "firstSeenAt": "2026-12-25T16:00:35.988Z",
+  "country": "IS",
+  "category": "community",
+  "summary": "A local outreach initiative in Iceland provided essential services and Christmas gifts to people struggling with substance use disorders.",
+  "passItOn": {
+   "title": "Donate essential items",
+   "description": "Gather warm socks or toiletries to drop off at a local homeless shelter or community centre. pics or it didn't happen"
+  },
+  "origin": "gdelt",
+  "outlets": [
+   {
+    "domain": "visir.is",
+    "source": "visir.is",
+    "url": "https://www.visir.is/g/20262982250d/thjonusta-og-jola-gjafir-handa-folki-med-vimu-efna-vanda",
+    "title": "Þjónusta og jóla­gjafir handa fólki með vímu­efna­vanda"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.93
  }
 ]
