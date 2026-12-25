@@ -78,5 +78,95 @@
    ]
   },
   "score": 5.98
+ },
+ {
+  "slug": "as-manatees-reappear-across-the-caribbean-conservationists-85661",
+  "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+  "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-25T07:00:39.000Z",
+  "firstSeenAt": "2026-12-25T08:00:36.580Z",
+  "country": "GP",
+  "category": "animals",
+  "summary": "A manatee was spotted off the coast of Guadeloupe, marking the first confirmed sighting of the species in the area in a century.",
+  "passItOn": {
+   "title": "Support marine life",
+   "description": "Visit a local coastal reserve or research web page to learn how to safeguard sea life. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+    "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://pubs.usgs.gov/publication/70252806",
+    "https://wedocs.unep.org/20.500.11822/39756",
+    "https://www.federalregister.gov/documents/2025/01/14/2025-00467/endangered-and-threatened-wildlife-and-plants-threatened-status-for-the-florida-manatee-and",
+    "https://onlinelibrary.wiley.com/doi/10.1002/aqc.70496",
+    "https://doi.org/10.3354/esr01247",
+    "https://doi.org/10.1007/s10592-012-0414-2",
+    "https://doi.org/10.5597/lajam00355",
+    "https://doi.org/10.1002/aqc.70496"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
+  "slug": "weihnachtsbastelaktion-2026-eintauchen-in-eine-weihnachtlich-13e4a",
+  "title": "Weihnachtsbastelaktion 2026: Eintauchen in eine weihnachtliche Unterwasserwelt - Aktuelle Nachrichten aus Pforzheim: Unfälle, Gemeinderat, Stadtentwicklung",
+  "url": "https://www.pz-news.de/pforzheim_artikel,-Weihnachtsbastelaktion-2026-Eintauchen-in-eine-weihnachtliche-Unterwasserwelt-_arid,2383477.html",
+  "source": "pz-news.de",
+  "domain": "pz-news.de",
+  "publishedAt": "2026-12-24T16:45:00Z",
+  "firstSeenAt": "2026-12-25T08:00:36.580Z",
+  "country": "DE",
+  "category": "community",
+  "summary": "A Christmas crafting activity themed around an underwater world was hosted for community members in Pforzheim.",
+  "passItOn": {
+   "title": "Make paper crafts",
+   "description": "Create a simple ocean-themed paper decoration at home to share with your family. pics or it didn't happen"
+  },
+  "origin": "gdelt",
+  "outlets": [
+   {
+    "domain": "pz-news.de",
+    "source": "pz-news.de",
+    "url": "https://www.pz-news.de/pforzheim_artikel,-Weihnachtsbastelaktion-2026-Eintauchen-in-eine-weihnachtliche-Unterwasserwelt-_arid,2383477.html",
+    "title": "Weihnachtsbastelaktion 2026: Eintauchen in eine weihnachtliche Unterwasserwelt - Aktuelle Nachrichten aus Pforzheim: Unfälle, Gemeinderat, Stadtentwicklung"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.73
  }
 ]
