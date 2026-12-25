@@ -38,5 +38,45 @@
    ]
   },
   "score": 4.85
+ },
+ {
+  "slug": "tumpeng-serakat-tradisi-masyarakat-osing-menjaga-kedaulatan-ff0ab",
+  "title": "Tumpeng Serakat, Tradisi Masyarakat Osing Menjaga Kedaulatan Pangan",
+  "url": "https://mongabay.co.id/2026/12/25/tumpeng-serakat-tradisi-masyarakat-osing-menjaga-kedaulatan-pangan/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-25T05:00:49.000Z",
+  "firstSeenAt": "2026-12-25T06:00:42.080Z",
+  "country": "ID",
+  "category": "community",
+  "summary": "The Osing indigenous community in East Java gathered to celebrate their Tumpeng Serakat tradition, honoring food sovereignty and local agriculture.",
+  "passItOn": {
+   "title": "Celebrate local harvest",
+   "description": "Prepare a communal meal using locally sourced, seasonal produce and share it with your neighbors. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/25/tumpeng-serakat-tradisi-masyarakat-osing-menjaga-kedaulatan-pangan/",
+    "title": "Tumpeng Serakat, Tradisi Masyarakat Osing Menjaga Kedaulatan Pangan"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.7-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.98
  }
 ]
