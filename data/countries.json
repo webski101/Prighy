@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:00:35.988Z",
+ "updatedAt": "2026-12-25T17:00:49.907Z",
  "windowDays": 30,
  "counts": {
   "IN": 36,
@@ -54,7 +54,8 @@
   "NP": 1,
   "CD": 1,
   "CI": 1,
-  "IS": 1
+  "IS": 1,
+  "BT": 1
  },
  "names": {
   "US": "United States",
@@ -109,6 +110,7 @@
   "NP": "Nepal",
   "CD": "DR Congo",
   "CI": "Côte d'Ivoire",
-  "IS": "Iceland"
+  "IS": "Iceland",
+  "BT": "Bhutan"
  }
 }

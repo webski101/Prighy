@@ -1,5 +1,45 @@
 [
  {
+  "slug": "buddhist-kingdom-becomes-48th-nation-to-eradicate-6525e",
+  "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+  "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-25T16:30:16.000Z",
+  "firstSeenAt": "2026-12-25T17:00:49.907Z",
+  "country": "BT",
+  "category": "health",
+  "summary": "The World Health Organization officially certified Bhutan as malaria-free following sixty years of dedicated public health initiatives.",
+  "passItOn": {
+   "title": "Support Local Health Initiatives",
+   "description": "Donate protective gear or volunteer your time with a community mosquito control program in your area. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+    "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.98,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
   "slug": "australian-state-to-phase-out-native-forest-263fb",
   "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
   "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
