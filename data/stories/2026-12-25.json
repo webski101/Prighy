@@ -334,5 +334,45 @@
    ]
   },
   "score": 6.99
+ },
+ {
+  "slug": "congos-endangered-gorillas-get-a-ray-of-e5ada",
+  "title": "Congo’s endangered gorillas get a ray of hope",
+  "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-25T09:22:07.000Z",
+  "firstSeenAt": "2026-12-25T13:00:45.141Z",
+  "country": "CD",
+  "category": "animals",
+  "summary": "A rescued Grauer's gorilla in Virunga National Park has successfully integrated into a wild troop and given birth after years of rehabilitation.",
+  "passItOn": {
+   "title": "Learn about wildlife protection",
+   "description": "Read an educational article about gorilla conservation efforts and share your favorite fact with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+    "title": "Congo’s endangered gorillas get a ray of hope"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.93
  }
 ]
