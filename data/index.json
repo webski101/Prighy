@@ -1,5 +1,45 @@
 [
  {
+  "slug": "catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-dcdbf",
+  "title": "Catatan Akhir Tahun: Amankah Memanfaatkan Ikan Sapu-sapu Hasil Tangkapan di Sungai Ciliwung? [2]",
+  "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-25T10:18:49.000Z",
+  "firstSeenAt": "2026-12-25T10:30:12.045Z",
+  "country": "ID",
+  "category": "environment",
+  "summary": "Jakarta authorities captured invasive suckermouth catfish from the Ciliwung River to manage populations and investigate non-food uses.",
+  "passItOn": {
+   "title": "Help clean a local waterway",
+   "description": "Join a community river cleanup event to pick up debris and help native wildlife thrive. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",
+    "title": "Catatan Akhir Tahun: Amankah Memanfaatkan Ikan Sapu-sapu Hasil Tangkapan di Sungai Ciliwung? [2]"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.8,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6
+ },
+ {
   "slug": "can-a-robot-move-like-a-snake-3fdb1",
   "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
   "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",

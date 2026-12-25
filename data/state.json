@@ -652,7 +652,7 @@
   645
  ],
  "lastEditionDate": "2026-12-25",
- "gdeltRound": 101,
+ "gdeltRound": 102,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1311,53 +1311,57 @@
   "85661831d9": "2026-12-25",
   "13e4af18c5": "2026-12-25",
   "3fdb1834aa": "2026-12-25",
-  "dbba8cae22": "2026-12-25"
+  "dbba8cae22": "2026-12-25",
+  "07f15be334": "2026-12-25",
+  "fa1bf219bd": "2026-12-25",
+  "26291c39d3": "2026-12-25",
+  "dcdbf002f0": "2026-12-25"
  },
  "lastRun": {
-  "at": "2026-12-25T10:00:45.440Z",
-  "durationSec": 66,
+  "at": "2026-12-25T10:30:12.045Z",
+  "durationSec": 250,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "The Optimist Daily": 10,
-   "Reasons to be Cheerful": 10,
    "Good Good Good": 100,
+   "Reasons to be Cheerful": 10,
    "Good News Network": 50,
    "Mongabay": 32,
    "ScienceDaily": 60,
-   "Fix the News": 20,
    "Mongabay Latam": 30,
+   "Fix the News": 20,
    "The Better India": 50,
+   "Mongabay Indonesia": 20,
    "Mongabay Brasil": 20,
    "Mongabay India": 20,
-   "Mongabay Indonesia": 20,
-   "How We Made It In Africa": 20,
    "Dialogue Earth": 10,
+   "How We Made It In Africa": 20,
    "RNZ Pacific": 17,
    "Eco-Business": 20,
    "BirdLife International": 9,
+   "Global Voices": 15,
    "gdelt": 0,
    "submissions": 0
   },
   "failedFeeds": [
-   "Positive News (https://www.positive.news/feed/): HTTP 403",
-   "Global Voices (https://globalvoices.org/feed/): The operation was aborted due to timeout"
+   "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
   "gdelt": [
    {
-    "country": "LU+RS+KZ+HN+TM",
+    "country": "RO+PE+UG+QA+RS+BJ",
     "status": "ok",
     "items": 0
    },
    {
-    "country": "AF+OM+SI",
-    "status": "ok",
+    "country": "BF+TM",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    }
   ],
-  "candidates": 498,
-  "published": 0,
+  "candidates": 513,
+  "published": 1,
   "merged": 0,
-  "rejected": 0,
+  "rejected": 3,
   "submissions": 0,
   "poidh": "ok: 646 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
