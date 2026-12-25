@@ -374,5 +374,45 @@
    ]
   },
   "score": 5.93
+ },
+ {
+  "slug": "christmas-miracle-arrives-as-viral-video-helps-8127e",
+  "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+  "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-25T13:00:43.000Z",
+  "firstSeenAt": "2026-12-25T14:00:35.364Z",
+  "country": "AU",
+  "category": "kindness",
+  "summary": "An eighty-one-year-old Australian man who labored every day was able to stop working after an online fundraiser collected support for him.",
+  "passItOn": {
+   "title": "Lend a hand to an elderly neighbor",
+   "description": "Offer to mow the lawn or do yard chores for an elderly neighbor on your street free of charge,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+    "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-flash-latest",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
  }
 ]
