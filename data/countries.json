@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:00:42.128Z",
+ "updatedAt": "2026-12-25T01:00:38.208Z",
  "windowDays": 30,
  "counts": {
   "IN": 34,
@@ -47,7 +47,8 @@
   "PT": 1,
   "NC": 1,
   "WS": 1,
-  "KR": 1
+  "KR": 1,
+  "VN": 1
  },
  "names": {
   "US": "United States",
@@ -95,6 +96,7 @@
   "NC": "NC",
   "TH": "Thailand",
   "WS": "Samoa",
-  "KR": "South Korea"
+  "KR": "South Korea",
+  "VN": "Vietnam"
  }
 }

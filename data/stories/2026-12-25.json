@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "slug": "em-giang-sinh-o-nha-tho-uc-223d8",
+  "title": "Đêm Giáng sinh ở nhà thờ Đức Bà Sài Gòn: Sống khiêm nhường, dịu dàng với nhau",
+  "url": "https://thanhnien.vn/dem-giang-sinh-o-nha-tho-duc-ba-sai-gon-song-khiem-nhuong-diu-dang-voi-nhau-185261224224421077.htm",
+  "source": "thanhnien.vn",
+  "domain": "thanhnien.vn",
+  "publishedAt": "2026-12-24T16:45:00Z",
+  "firstSeenAt": "2026-12-25T01:00:38.208Z",
+  "country": "VN",
+  "category": "community",
+  "summary": "People gathered at Notre-Dame Cathedral of Saigon on Christmas Eve to celebrate the holiday and hear messages promoting humility and mutual kindness.",
+  "passItOn": {
+   "title": "Share kind words with neighbors",
+   "description": "Take a moment to greet your neighbors warmly or offer a gentle word of encouragement to someone nearby. pics or it didn't happen"
+  },
+  "origin": "gdelt",
+  "outlets": [
+   {
+    "domain": "thanhnien.vn",
+    "source": "thanhnien.vn",
+    "url": "https://thanhnien.vn/dem-giang-sinh-o-nha-tho-duc-ba-sai-gon-song-khiem-nhuong-diu-dang-voi-nhau-185261224224421077.htm",
+    "title": "Đêm Giáng sinh ở nhà thờ Đức Bà Sài Gòn: Sống khiêm nhường, dịu dàng với nhau"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.85
+ }
+]
