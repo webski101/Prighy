@@ -652,7 +652,7 @@
   645
  ],
  "lastEditionDate": "2026-12-25",
- "gdeltRound": 106,
+ "gdeltRound": 107,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1323,31 +1323,35 @@
   "e5ada1cc25": "2026-12-25",
   "7c92d6de9b": "2026-12-25",
   "09a487dfb6": "2026-12-25",
-  "8127e078c1": "2026-12-25"
+  "8127e078c1": "2026-12-25",
+  "20e41380ae": "2026-12-25",
+  "263fb77257": "2026-12-25",
+  "53e57fe5c4": "2026-12-25",
+  "04e294fd98": "2026-12-25"
  },
  "lastRun": {
-  "at": "2026-12-25T14:00:35.364Z",
-  "durationSec": 659,
+  "at": "2026-12-25T15:00:37.446Z",
+  "durationSec": 273,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "The Optimist Daily": 10,
-   "Good News Network": 50,
    "Good Good Good": 100,
+   "Good News Network": 50,
    "Reasons to be Cheerful": 10,
    "Mongabay": 32,
    "Fix the News": 20,
-   "The Better India": 50,
    "ScienceDaily": 60,
    "Mongabay Latam": 30,
+   "The Better India": 50,
    "Mongabay Brasil": 20,
    "Mongabay India": 20,
    "Mongabay Indonesia": 20,
-   "Dialogue Earth": 10,
    "How We Made It In Africa": 20,
+   "Dialogue Earth": 10,
    "Eco-Business": 20,
-   "Global Voices": 15,
    "RNZ Pacific": 17,
    "BirdLife International": 9,
+   "Global Voices": 15,
    "gdelt": 0,
    "submissions": 0
   },
@@ -1356,30 +1360,20 @@
   ],
   "gdelt": [
    {
-    "country": "KH+TZ",
+    "country": "SS+MU+EG+XK+HN+LT",
     "status": "ok",
     "items": 0
    },
    {
-    "country": "GE+MU+ZM",
-    "status": "skipped: GDELT time budget used up",
-    "items": 0
-   },
-   {
-    "country": "NE+PA",
-    "status": "skipped: GDELT time budget used up",
-    "items": 0
-   },
-   {
-    "country": "GM",
-    "status": "skipped: GDELT time budget used up",
+    "country": "VU+KI",
+    "status": "ok",
     "items": 0
    }
   ],
   "candidates": 513,
-  "published": 1,
+  "published": 3,
   "merged": 0,
-  "rejected": 2,
+  "rejected": 1,
   "submissions": 0,
   "poidh": "ok: 646 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },

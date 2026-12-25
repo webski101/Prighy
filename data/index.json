@@ -1,5 +1,88 @@
 [
  {
+  "slug": "australian-state-to-phase-out-native-forest-263fb",
+  "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+  "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-25T14:50:45.000Z",
+  "firstSeenAt": "2026-12-25T15:00:37.446Z",
+  "country": "AU",
+  "category": "environment",
+  "summary": "New South Wales announced plans to end logging in public native hardwood forests by 2030, transitioning production to plantations.",
+  "passItOn": {
+   "title": "Learn About Local Trees",
+   "description": "Identify native trees in a nearby public park using a nature app. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+    "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
+  "slug": "17-year-old-sock-kid-collects-and-04e29",
+  "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+  "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-25T14:00:48.000Z",
+  "firstSeenAt": "2026-12-25T15:00:37.446Z",
+  "country": "US",
+  "category": "kindness",
+  "summary": "A teenager in Kentucky has completed a ten-year effort, gathering over 20,000 warm clothing items to assist people during winter.",
+  "passItOn": {
+   "title": "Donate Warm Socks",
+   "description": "Drop off a new pair of warm winter socks at a local shelter. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+    "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.98
+ },
+ {
   "slug": "christmas-miracle-arrives-as-viral-video-helps-8127e",
   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
@@ -334,6 +417,49 @@
    ]
   },
   "score": 5.98
+ },
+ {
+  "slug": "giant-dung-beetles-help-chimpanzees-regenerate-rainforests-53e57",
+  "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+  "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-25T04:26:48.000Z",
+  "firstSeenAt": "2026-12-25T15:00:37.446Z",
+  "country": "CI",
+  "category": "science",
+  "summary": "Research shows giant dung beetles assist rainforest growth in Côte d'Ivoire by burying seeds dispersed by chimpanzees.",
+  "passItOn": {
+   "title": "Build a Bug Hotel",
+   "description": "Stack twigs and dried leaves in your garden to support helpful insects. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+    "title": "Giant dung beetles help chimpanzees regenerate rainforests"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://link.springer.com/article/10.1007/s00114-026-02196-y"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.81
  },
  {
   "slug": "what-wildlife-rangers-know-about-hungry-elephants-cd97b",

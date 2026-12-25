@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-25T14:00:35.364Z",
+ "updatedAt": "2026-12-25T15:00:37.446Z",
  "windowDays": 30,
  "counts": {
   "IN": 36,
-  "US": 33,
+  "US": 34,
   "ID": 13,
   "BR": 10,
-  "AU": 7,
+  "AU": 8,
   "GB": 4,
   "CA": 4,
   "CN": 3,
@@ -52,7 +52,8 @@
   "GP": 1,
   "DE": 1,
   "NP": 1,
-  "CD": 1
+  "CD": 1,
+  "CI": 1
  },
  "names": {
   "US": "United States",
@@ -105,6 +106,7 @@
   "GP": "GP",
   "DE": "Germany",
   "NP": "Nepal",
-  "CD": "DR Congo"
+  "CD": "DR Congo",
+  "CI": "Côte d'Ivoire"
  }
 }
