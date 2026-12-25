@@ -168,5 +168,45 @@
    ]
   },
   "score": 4.73
+ },
+ {
+  "slug": "can-a-robot-move-like-a-snake-3fdb1",
+  "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
+  "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-25T08:30:37.000Z",
+  "firstSeenAt": "2026-12-25T09:00:33.845Z",
+  "country": "IN",
+  "category": "innovation",
+  "summary": "Engineering students engineered a serpentine robot designed to navigate disaster rubble and assist rescue operations during structural collapses.",
+  "passItOn": {
+   "title": "Learn about search-and-rescue tech",
+   "description": "Read an article about disaster robotics and share an interesting fact with a colleague or friend,. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
+    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.7-flash",
+   "confidence": 0.85,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
  }
 ]
