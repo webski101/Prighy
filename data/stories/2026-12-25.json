@@ -663,5 +663,45 @@
    ]
   },
   "score": 6.99
+ },
+ {
+  "slug": "christmas-matawalle-donates-n10m-10-cows-to-d6183",
+  "title": "Christmas: Matawalle donates N10m, 10 cows to Zamfara Christians – Daily Trust",
+  "url": "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/",
+  "source": "dailytrust.com",
+  "domain": "dailytrust.com",
+  "publishedAt": "2026-12-25T12:00:00Z",
+  "firstSeenAt": "2026-12-25T18:00:41.643Z",
+  "country": "NG",
+  "category": "kindness",
+  "summary": "A Nigerian official donated ten million naira and ten cows to the local Christian community to support their holiday celebrations.",
+  "passItOn": {
+   "title": "Share a Holiday Meal",
+   "description": "Donate non-perishable food items to your local community pantry to help neighbors celebrate. pics or it didn't happen"
+  },
+  "origin": "gdelt",
+  "outlets": [
+   {
+    "domain": "dailytrust.com",
+    "source": "dailytrust.com",
+    "url": "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/",
+    "title": "Christmas: Matawalle donates N10m, 10 cows to Zamfara Christians – Daily Trust"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 4.89
  }
 ]
