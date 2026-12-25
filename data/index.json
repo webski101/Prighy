@@ -1,5 +1,91 @@
 [
  {
+  "slug": "how-the-better-india-readers-helped-2-69cb3",
+  "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners",
+  "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
+  "source": "The Better India",
+  "domain": "thebetterindia.com",
+  "publishedAt": "2026-12-25T11:30:38.000Z",
+  "firstSeenAt": "2026-12-25T12:00:33.212Z",
+  "country": "IN",
+  "category": "environment",
+  "summary": "Two mothers in Mumbai received around one hundred orders for their eco-friendly lemon peel cleaners following media coverage.",
+  "passItOn": {
+   "title": "Make citrus cleaner",
+   "description": "Soak leftover lemon peels in vinegar for two weeks to create a natural household cleaner. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "thebetterindia.com",
+    "source": "The Better India",
+    "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
+    "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6.99
+ },
+ {
+  "slug": "in-2026-tigers-grab-headlines-among-big-f39b4",
+  "title": "In 2026, tigers grab headlines among big cats in Nepal",
+  "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+  "source": "Mongabay",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-25T11:25:47.000Z",
+  "firstSeenAt": "2026-12-25T12:00:33.212Z",
+  "country": "NP",
+  "category": "animals",
+  "summary": "Nepal announced that its wild tiger population has grown to an estimated 429 individuals.",
+  "passItOn": {
+   "title": "Learn about tigers",
+   "description": "Read an article about tiger conservation efforts and share a fun fact with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+    "title": "In 2026, tigers grab headlines among big cats in Nepal"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.74206",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361975",
+    "https://doi.org/10.1002/ece3.74206",
+    "https://doi.org/10.1371/journal.pone.0361975"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.99
+ },
+ {
   "slug": "catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-dcdbf",
   "title": "Catatan Akhir Tahun: Amankah Memanfaatkan Ikan Sapu-sapu Hasil Tangkapan di Sungai Ciliwung? [2]",
   "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",

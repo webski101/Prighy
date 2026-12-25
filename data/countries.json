@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T11:00:31.996Z",
+ "updatedAt": "2026-12-25T12:00:33.212Z",
  "windowDays": 30,
  "counts": {
-  "IN": 35,
+  "IN": 36,
   "US": 33,
   "ID": 13,
   "BR": 10,
@@ -50,7 +50,8 @@
   "KR": 1,
   "VN": 1,
   "GP": 1,
-  "DE": 1
+  "DE": 1,
+  "NP": 1
  },
  "names": {
   "US": "United States",
@@ -101,6 +102,7 @@
   "KR": "South Korea",
   "VN": "Vietnam",
   "GP": "GP",
-  "DE": "Germany"
+  "DE": "Germany",
+  "NP": "Nepal"
  }
 }
