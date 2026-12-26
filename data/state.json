@@ -654,7 +654,7 @@
   647
  ],
  "lastEditionDate": "2026-12-26",
- "gdeltRound": 128,
+ "gdeltRound": 129,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1346,58 +1346,55 @@
   "801e05f2f3": "2026-12-26",
   "bfc1449fb2": "2026-12-26",
   "be9fe2334d": "2026-12-26",
-  "db5fc94c8e": "2026-12-26"
+  "db5fc94c8e": "2026-12-26",
+  "04217f743a": "2026-12-26",
+  "2ede5f33ec": "2026-12-26"
  },
  "lastRun": {
-  "at": "2026-12-26T09:00:31.542Z",
-  "durationSec": 330,
+  "at": "2026-12-26T09:57:36.573Z",
+  "durationSec": 332,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
    "The Optimist Daily": 10,
-   "Good News Network": 50,
+   "Reasons to be Cheerful": 10,
    "Good Good Good": 100,
+   "Good News Network": 50,
    "Mongabay": 32,
-   "ScienceDaily": 60,
    "Fix the News": 20,
-   "Mongabay Latam": 30,
+   "ScienceDaily": 60,
    "Mongabay Brasil": 20,
    "The Better India": 50,
-   "Reasons to be Cheerful": 10,
+   "Mongabay Latam": 30,
    "Mongabay India": 20,
-   "Mongabay Indonesia": 20,
    "Dialogue Earth": 10,
+   "Mongabay Indonesia": 20,
    "How We Made It In Africa": 20,
-   "RNZ Pacific": 17,
    "Eco-Business": 20,
+   "RNZ Pacific": 17,
+   "Global Voices": 15,
    "BirdLife International": 9,
-   "gdelt": 0,
+   "gdelt": 1,
    "submissions": 0
   },
   "failedFeeds": [
-   "Positive News (https://www.positive.news/feed/): HTTP 403",
-   "Global Voices (https://globalvoices.org/feed/): The operation was aborted due to timeout"
+   "Positive News (https://www.positive.news/feed/): HTTP 403"
   ],
   "gdelt": [
    {
-    "country": "MX+BI",
-    "status": "429 (gave up after 3 retries)",
-    "items": 0
+    "country": "TG+IL+HR+RS+JM+LS",
+    "status": "ok",
+    "items": 1
    },
    {
-    "country": "MD+SK+LU",
-    "status": "429 (gave up after 3 retries)",
-    "items": 0
-   },
-   {
-    "country": "UY+JM+CL",
-    "status": "skipped: GDELT time budget used up",
+    "country": "TN+BI",
+    "status": "ok",
     "items": 0
    }
   ],
-  "candidates": 498,
+  "candidates": 514,
   "published": 0,
   "merged": 0,
-  "rejected": 0,
+  "rejected": 2,
   "submissions": 0,
   "poidh": "ok: 648 bounties, 11 kindness (0 llm-checked), 2 proven, 8 open"
  },
