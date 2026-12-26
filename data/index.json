@@ -1,5 +1,45 @@
 [
  {
+  "slug": "togolese-entrepreneur-expands-from-handmade-shoes-to-ec9a3",
+  "title": "Togolese entrepreneur expands from handmade shoes to military boots",
+  "url": "https://www.howwemadeitinafrica.com/p/togolese-entrepreneur-expands-from",
+  "source": "How We Made It In Africa",
+  "domain": "howwemadeitinafrica.com",
+  "publishedAt": "2026-12-26T11:44:41.000Z",
+  "firstSeenAt": "2026-12-26T12:00:41.077Z",
+  "country": "TG",
+  "category": "achievement",
+  "summary": "A Togolese businesswoman is constructing a new manufacturing plant in Lomé to broaden her company's footwear output.",
+  "passItOn": {
+   "title": "Support an independent artisan",
+   "description": "Visit a local cobbler or independent craftsperson to repair or purchase handcrafted footwear. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "howwemadeitinafrica.com",
+    "source": "How We Made It In Africa",
+    "url": "https://www.howwemadeitinafrica.com/p/togolese-entrepreneur-expands-from",
+    "title": "Togolese entrepreneur expands from handmade shoes to military boots"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.7-flash",
+   "confidence": 0.9,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 6
+ },
+ {
   "slug": "catatan-akhir-tahun-badak-jawa-bertahan-di-92a22",
   "title": "Catatan Akhir Tahun: Badak Jawa Bertahan di Ujung Ancaman Kepunahan",
   "url": "https://mongabay.co.id/2026/12/26/catatan-akhir-tahun-badak-jawa-bertahan-di-ujung-ancaman-kepunahan/",
