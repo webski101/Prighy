@@ -1,5 +1,48 @@
 [
  {
+  "slug": "eating-hard-cheeses-can-be-good-for-4a2b2",
+  "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+  "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-26T14:51:38.000Z",
+  "firstSeenAt": "2026-12-26T15:00:35.261Z",
+  "country": null,
+  "category": "health",
+  "summary": "A review of existing research indicates that consuming moderate amounts of firm dairy products can support cardiovascular health as part of a balanced diet.",
+  "passItOn": {
+   "title": "Enjoy a balanced meal",
+   "description": "Prepare a nutritious snack featuring a small portion of aged cheese along with fresh fruit or whole grains. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+    "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://www.psu.edu/news/research/story/hard-cheeses-can-be-part-heart-healthy-diet"
+   ],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 9
+ },
+ {
   "slug": "peru-cientificos-y-recolectores-se-unen-para-be599",
   "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
   "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
@@ -42,6 +85,46 @@
    ]
   },
   "score": 7.98
+ },
+ {
+  "slug": "un-felino-confundido-con-un-gato-domestico-e854c",
+  "title": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+  "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-26T11:52:30.000Z",
+  "firstSeenAt": "2026-12-26T15:00:35.261Z",
+  "country": null,
+  "category": "science",
+  "summary": "Researchers identified six new animal species across Latin America in 2026, including a unique wild feline, a blind snake, and a poison frog.",
+  "passItOn": {
+   "title": "Learn about regional wildlife",
+   "description": "Look up a local conservation group online to learn more about native species in your area. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
+    "title": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.5-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 5.94
  },
  {
   "slug": "togolese-entrepreneur-expands-from-handmade-shoes-to-ec9a3",
