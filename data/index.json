@@ -1,5 +1,45 @@
 [
  {
+  "slug": "he-bought-a-pool-table-after-winning-bbe48",
+  "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+  "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+  "source": "Good News Network",
+  "domain": "goodnewsnetwork.org",
+  "publishedAt": "2026-12-26T16:18:55.000Z",
+  "firstSeenAt": "2026-12-26T16:24:48.423Z",
+  "country": "ZA",
+  "category": "achievement",
+  "summary": "Years after buying a billiards table with his lottery prize, a former tradesman captured a title at the World Blackball Championships.",
+  "passItOn": {
+   "title": "Dust off an old hobby",
+   "description": "Dedicate an hour this week to practicing a game or sport you love, just for the joy of getting better. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "goodnewsnetwork.org",
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+    "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [],
+   "judge": "llm:gemini-3.8-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive"
+   ]
+  },
+  "score": 7
+ },
+ {
   "slug": "eating-hard-cheeses-can-be-good-for-4a2b2",
   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
