@@ -656,7 +656,7 @@
   649
  ],
  "lastEditionDate": "2026-12-26",
- "gdeltRound": 139,
+ "gdeltRound": 140,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1368,18 +1368,18 @@
   "21c0b61ada": "2026-12-26"
  },
  "lastRun": {
-  "at": "2026-12-26T18:00:36.477Z",
-  "durationSec": 467,
+  "at": "2026-12-26T19:00:41.613Z",
+  "durationSec": 122,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "Good News Network": 50,
    "The Optimist Daily": 10,
+   "Reasons to be Cheerful": 10,
    "Good Good Good": 100,
    "Mongabay": 32,
-   "Reasons to be Cheerful": 10,
    "Fix the News": 20,
-   "ScienceDaily": 60,
    "Mongabay Latam": 30,
+   "ScienceDaily": 60,
+   "Good News Network": 50,
    "Mongabay Brasil": 20,
    "The Better India": 50,
    "Mongabay India": 20,
@@ -1398,18 +1398,18 @@
   ],
   "gdelt": [
    {
-    "country": "ZM+CL+DK+FJ+YE+PR",
-    "status": "429 (gave up after 3 retries)",
+    "country": "UZ+BO+TT+NE+NI",
+    "status": "ok",
     "items": 0
    },
    {
-    "country": "QA+KG",
+    "country": "IQ+SI+WS",
     "status": "ok",
     "items": 0
    }
   ],
   "candidates": 493,
-  "published": 4,
+  "published": 0,
   "merged": 0,
   "rejected": 0,
   "submissions": 0,
