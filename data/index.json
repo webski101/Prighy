@@ -1,5 +1,51 @@
 [
  {
+  "slug": "catatan-akhir-tahun-badak-jawa-bertahan-di-92a22",
+  "title": "Catatan Akhir Tahun: Badak Jawa Bertahan di Ujung Ancaman Kepunahan",
+  "url": "https://mongabay.co.id/2026/12/26/catatan-akhir-tahun-badak-jawa-bertahan-di-ujung-ancaman-kepunahan/",
+  "source": "Mongabay Indonesia",
+  "domain": "mongabay.co.id",
+  "publishedAt": "2026-12-26T10:00:02.000Z",
+  "firstSeenAt": "2026-12-26T11:00:36.524Z",
+  "country": "ID",
+  "category": "animals",
+  "summary": "Camera traps in Ujung Kulon National Park captured rare video of a critically endangered Javan rhino mother and her young calf.",
+  "passItOn": {
+   "title": "Support Local Wildlife Conservation",
+   "description": "Learn about native endangered species in your region and share an educational fact online. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.co.id",
+    "source": "Mongabay Indonesia",
+    "url": "https://mongabay.co.id/2026/12/26/catatan-akhir-tahun-badak-jawa-bertahan-di-ujung-ancaman-kepunahan/",
+    "title": "Catatan Akhir Tahun: Badak Jawa Bertahan di Ujung Ancaman Kepunahan"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://tnujungkulon.ksdae.kehutanan.go.id/berita/detail/351",
+    "https://www.kehutanan.go.id/news/tahapan-penting-penguatan-konservasi-badak-jawa-di-jrsca-ujung-kulon",
+    "https://www.kehutanan.go.id/news/fakta-penting-kondisi-badak-jawa-dan-penguatan-konservasi-di-jrsca-ujung-kulon?utm_source=chatgpt.com",
+    "https://www.kehutanan.go.id/pers/pemerintah-dan-dpr-komit-fokus-konservasi-badak-jawa"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
+ },
+ {
   "slug": "how-one-researcher-and-15-villages-are-db5fc",
   "title": "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
   "url": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942",
