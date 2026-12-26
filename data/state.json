@@ -656,7 +656,7 @@
   649
  ],
  "lastEditionDate": "2026-12-26",
- "gdeltRound": 140,
+ "gdeltRound": 141,
  "seen": {
   "1989790723": "2026-12-21",
   "2509556271": "2026-12-21",
@@ -1368,19 +1368,19 @@
   "21c0b61ada": "2026-12-26"
  },
  "lastRun": {
-  "at": "2026-12-26T19:00:41.613Z",
-  "durationSec": 122,
+  "at": "2026-12-26T20:00:52.370Z",
+  "durationSec": 236,
   "judge": "llm:gemini-3.8-flash",
   "fetched": {
-   "The Optimist Daily": 10,
    "Reasons to be Cheerful": 10,
+   "The Optimist Daily": 10,
+   "Good News Network": 50,
    "Good Good Good": 100,
    "Mongabay": 32,
    "Fix the News": 20,
    "Mongabay Latam": 30,
-   "ScienceDaily": 60,
-   "Good News Network": 50,
    "Mongabay Brasil": 20,
+   "ScienceDaily": 60,
    "The Better India": 50,
    "Mongabay India": 20,
    "Dialogue Earth": 10,
@@ -1398,13 +1398,18 @@
   ],
   "gdelt": [
    {
-    "country": "UZ+BO+TT+NE+NI",
-    "status": "ok",
+    "country": "SR+LA+XK+GM+BO+TO",
+    "status": "429 (gave up after 3 retries)",
     "items": 0
    },
    {
-    "country": "IQ+SI+WS",
-    "status": "ok",
+    "country": "NI",
+    "status": "skipped: GDELT time budget used up",
+    "items": 0
+   },
+   {
+    "country": "BS",
+    "status": "skipped: GDELT time budget used up",
     "items": 0
    }
   ],
