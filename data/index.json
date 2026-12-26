@@ -1,5 +1,48 @@
 [
  {
+  "slug": "ai-may-have-solved-one-of-maths-acf1d",
+  "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-26T17:47:54.000Z",
+  "firstSeenAt": "2026-12-26T18:00:36.477Z",
+  "country": "US",
+  "category": "science",
+  "summary": "A mathematician utilized artificial intelligence to generate a massive proof for the generalized Riemann hypothesis, which experts deem likely accurate.",
+  "passItOn": {
+   "title": "Solve a puzzle",
+   "description": "Spend some time tackling a challenging math puzzle or logic game today. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+    "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://arxiv.org/abs/2004.09765"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 8
+ },
+ {
   "slug": "he-bought-a-pool-table-after-winning-bbe48",
   "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
@@ -81,6 +124,49 @@
    ]
   },
   "score": 9
+ },
+ {
+  "slug": "no-colonoscopy-needed-new-stool-test-detects-21c0b",
+  "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-26T13:54:53.000Z",
+  "firstSeenAt": "2026-12-26T18:00:36.477Z",
+  "country": null,
+  "category": "health",
+  "summary": "Researchers developed a machine learning stool test that accurately detects ninety percent of colorectal cancer cases, offering non-invasive early screening.",
+  "passItOn": {
+   "title": "Schedule a health check",
+   "description": "Check your medical calendar and book your next routine health screening or checkup. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1016/j.chom.2025.07.015"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.93
  },
  {
   "slug": "peru-cientificos-y-recolectores-se-unen-para-be599",
@@ -291,6 +377,92 @@
    ]
   },
   "score": 6.97
+ },
+ {
+  "slug": "arctic-sea-ice-is-hiding-far-more-bc280",
+  "title": "Arctic sea ice is hiding far more life than scientists expected",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-26T06:29:17.000Z",
+  "firstSeenAt": "2026-12-26T18:00:36.477Z",
+  "country": null,
+  "category": "environment",
+  "summary": "Researchers discovered that Arctic sea ice supports a surprisingly thriving ecosystem of small marine animals that use it as a winter refuge.",
+  "passItOn": {
+   "title": "Learn about marine life",
+   "description": "Read an educational article about polar ecosystems and share a fun fact with a friend. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+    "title": "Arctic sea ice is hiding far more life than scientists expected"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1038/s41559-026-03220-0"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.79
+ },
+ {
+  "slug": "scientists-accidentally-discover-a-100-million-year-00abb",
+  "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "source": "ScienceDaily",
+  "domain": "sciencedaily.com",
+  "publishedAt": "2026-12-26T04:28:36.000Z",
+  "firstSeenAt": "2026-12-26T18:00:36.477Z",
+  "country": null,
+  "category": "science",
+  "summary": "Scientists using X-ray scans discovered a exceptionally preserved 100-million-year-old flower fossil inside an old museum rock specimen.",
+  "passItOn": {
+   "title": "Visit a local museum",
+   "description": "Explore a local natural history museum or view an online exhibit about ancient fossils. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "sciencedaily.com",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+    "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "http://dx.doi.org/10.1002/ajb2.70286"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.76
  },
  {
   "slug": "buddhist-kingdom-becomes-48th-nation-to-eradicate-6525e",
