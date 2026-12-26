@@ -124,5 +124,49 @@
    ]
   },
   "score": 6
+ },
+ {
+  "slug": "peru-cientificos-y-recolectores-se-unen-para-be599",
+  "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
+  "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
+  "source": "Mongabay Latam",
+  "domain": "mongabay.com",
+  "publishedAt": "2026-12-26T12:42:34.000Z",
+  "firstSeenAt": "2026-12-26T14:00:35.131Z",
+  "country": "PE",
+  "category": "environment",
+  "summary": "Scientists and local sea kelp gatherers in Peru have partnered to monitor and protect macroalgae beds impacted by El Nino weather patterns.",
+  "passItOn": {
+   "title": "Participate in Coastal Cleanups",
+   "description": "Join a local beach or riverbank cleanup group to help protect coastal ecosystems near you. pics or it didn't happen"
+  },
+  "origin": "rss",
+  "outlets": [
+   {
+    "domain": "mongabay.com",
+    "source": "Mongabay Latam",
+    "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
+    "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño"
+   }
+  ],
+  "receipts": {
+   "outlets": 1,
+   "primarySources": [
+    "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/",
+    "https://divulga.cientifica.edu.pe/nuestra-ciencia/como-mejorar-las-algas-pardas-para-hacerlas-mas-resistentes-a-eventos-climaticos/"
+   ],
+   "judge": "llm:gemini-3.6-flash",
+   "confidence": 0.95,
+   "checks": [
+    "dedupe",
+    "blocklist",
+    "bait",
+    "freshness",
+    "llm-judge",
+    "link-alive",
+    "primary-source"
+   ]
+  },
+  "score": 7.98
  }
 ]
